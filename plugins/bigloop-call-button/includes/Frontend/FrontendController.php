@@ -18,7 +18,8 @@ defined( 'ABSPATH' ) || exit;
 
 /**
  * Flow: `wp` → choose widgets (filterable, so display rules can plug in) → enqueue assets only if something renders
- * → `wp_footer` prints one scoped <style> block and the widget markup.
+ * → `wp_footer` adds the widgets' scoped CSS with wp_add_inline_style() (printed by WordPress with the late styles)
+ * and prints the widget markup.
  *
  * Preview: administrators can add `?blcb_preview={widget id}` to any front-end URL to see one widget, even disabled.
  */
@@ -26,6 +27,7 @@ final class FrontendController {
 
 	public const STYLE_HANDLE  = 'bigloop-call-button';
 	public const SCRIPT_HANDLE = 'bigloop-call-button';
+	public const WIDGET_STYLE  = 'bigloop-call-button-widgets';
 
 	/**
 	 * Compiler.
@@ -175,6 +177,8 @@ final class FrontendController {
 		add_action( 'init', array( $this, 'register_assets' ) );
 		add_action( 'wp', array( $this, 'prepare' ) );
 		add_action( 'wp_enqueue_scripts', array( $this, 'enqueue' ) );
+		// Before wp_print_footer_scripts (priority 20), which prints late-enqueued styles.
+		add_action( 'wp_footer', array( $this, 'add_inline_css' ), 19 );
 		add_action( 'wp_footer', array( $this, 'print_footer' ), 20 );
 	}
 
@@ -190,6 +194,8 @@ final class FrontendController {
 		);
 		wp_register_style( self::STYLE_HANDLE, BLCB_URL . 'assets/build/frontend.css', array(), $asset['version'] );
 		wp_style_add_data( self::STYLE_HANDLE, 'rtl', 'replace' );
+		// Holds only the per-widget CSS (colours, sizes, positions), added with wp_add_inline_style().
+		wp_register_style( self::WIDGET_STYLE, false, array( self::STYLE_HANDLE ), $asset['version'] );
 		wp_register_script(
 			self::SCRIPT_HANDLE,
 			BLCB_URL . 'assets/build/frontend.js',
@@ -304,7 +310,24 @@ final class FrontendController {
 	}
 
 	/**
-	 * Prints scoped CSS and markup.
+	 * Adds the widgets' scoped CSS through the style API, so WordPress prints it.
+	 *
+	 * @return void
+	 */
+	public function add_inline_css(): void {
+		if ( $this->printed || ! $this->queue ) {
+			return;
+		}
+		$css = $this->renderer->css( array_values( $this->queue ) );
+		if ( '' === $css ) {
+			return;
+		}
+		wp_enqueue_style( self::WIDGET_STYLE );
+		wp_add_inline_style( self::WIDGET_STYLE, $css );
+	}
+
+	/**
+	 * Prints the widget markup.
 	 *
 	 * @return void
 	 */
@@ -315,8 +338,7 @@ final class FrontendController {
 		$this->printed = true;
 
 		$widgets = array_values( $this->queue );
-		$html    = '<style id="blcb-inline-css">' . $this->renderer->css( $widgets ) . '</style>';
-		$html   .= '<div id="blcb-root" class="blcb-root">';
+		$html    = '<div id="blcb-root" class="blcb-root">';
 		foreach ( $widgets as $widget ) {
 			$html .= $this->renderer->floating( $widget );
 		}
@@ -324,7 +346,7 @@ final class FrontendController {
 			$html .= '<div class="blcb-preview-badge" role="status">' . esc_html(
 				sprintf(
 					/* translators: %s: widget name */
-					__( 'Preview: %s', 'bigloop-call-button' ),
+					__( 'Preview: %s', 'bigloop-call-button-contact-bar' ),
 					(string) $this->queue[ $this->preview ]['title']
 				)
 			) . '</div>';

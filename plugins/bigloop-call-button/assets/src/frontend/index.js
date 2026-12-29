@@ -2,14 +2,90 @@
  * Bigloop Contact front-end runtime (no dependencies).
  *
  * - Expandable menus use native <details>; this script adds Escape-to-close (returning focus to the toggle),
- *   closing on outside click, and keeps only one menu open at a time.
+ *   closing on outside click, keeps only one menu open at a time, and plays the closing animation before
+ *   the menu actually closes (without JavaScript the menu still opens and closes, just without that animation).
  * - Dispatches `bigloop:contact-click` on document for every action click: detail = { widget, action, type, href, label },
  *   sends the anonymous statistics beacon, and pushes a Google Analytics event when the site already uses gtag or GTM.
  */
 import './frontend.scss';
 
+/* eslint-disable camelcase -- new functions use snake_case names (project convention). */
+
 ( function () {
 	const MENU = '.blcb-menu';
+	const CLOSING = 'blcb-menu--closing';
+	const closing = new WeakMap(); // menu => timer
+
+	/**
+	 * Longest running animation (delay + duration, in ms) among the visible items of a menu.
+	 *
+	 * @param {HTMLElement} menu Menu.
+	 * @return {number} Milliseconds; 0 when animations are off (widget setting or reduced motion).
+	 */
+	function exit_time( menu ) {
+		let longest = 0;
+		menu.querySelectorAll( '.blcb-menu__item' ).forEach( ( item ) => {
+			if ( item.hidden ) {
+				return;
+			}
+			const style = window.getComputedStyle( item );
+			if ( style.animationName === 'none' ) {
+				return;
+			}
+			const ms = ( value ) =>
+				( value.indexOf( 'ms' ) > -1
+					? parseFloat( value )
+					: parseFloat( value ) * 1000 ) || 0;
+			longest = Math.max(
+				longest,
+				ms( style.animationDelay ) + ms( style.animationDuration )
+			);
+		} );
+		return longest;
+	}
+
+	/**
+	 * Closes a menu, after its closing animation unless `instant`.
+	 *
+	 * @param {HTMLDetailsElement} menu    Menu.
+	 * @param {boolean}            instant Skip the animation.
+	 */
+	function close_menu( menu, instant ) {
+		if ( ! menu.open ) {
+			return;
+		}
+		const finish = () => {
+			window.clearTimeout( closing.get( menu ) );
+			closing.delete( menu );
+			menu.classList.remove( CLOSING );
+			menu.open = false;
+		};
+		if ( instant ) {
+			finish();
+			return;
+		}
+		if ( closing.has( menu ) ) {
+			return; // Already on its way.
+		}
+		menu.classList.add( CLOSING );
+		const wait = exit_time( menu );
+		if ( ! wait ) {
+			finish();
+			return;
+		}
+		closing.set( menu, window.setTimeout( finish, wait + 20 ) );
+	}
+
+	/**
+	 * Stops a closing animation and keeps the menu open (the toggle was pressed again).
+	 *
+	 * @param {HTMLDetailsElement} menu Menu.
+	 */
+	function cancel_close( menu ) {
+		window.clearTimeout( closing.get( menu ) );
+		closing.delete( menu );
+		menu.classList.remove( CLOSING );
+	}
 
 	// ---------- Gates: schedule, browser-side rules, reveal ----------
 	const parse = ( el, attr ) => {
@@ -125,7 +201,7 @@ import './frontend.scss';
 				if ( ! ok ) {
 					const menu = el.querySelector( MENU + '[open]' );
 					if ( menu ) {
-						menu.open = false;
+						close_menu( menu, true );
 					}
 				}
 			}
@@ -217,7 +293,7 @@ import './frontend.scss';
 	function closeAll( except ) {
 		document.querySelectorAll( MENU + '[open]' ).forEach( ( menu ) => {
 			if ( menu !== except ) {
-				menu.open = false;
+				close_menu( menu, false );
 			}
 		} );
 	}
@@ -237,9 +313,9 @@ import './frontend.scss';
 		if ( event.key !== 'Escape' ) {
 			return;
 		}
-		const open = document.querySelector( MENU + '[open]' );
+		const open = document.querySelector( MENU + '[open]:not(.' + CLOSING + ')' );
 		if ( open ) {
-			open.open = false;
+			close_menu( open, false );
 			const summary = open.querySelector( 'summary' );
 			if ( summary ) {
 				summary.focus();
@@ -255,6 +331,20 @@ import './frontend.scss';
 
 		if ( ! target.closest( MENU ) ) {
 			closeAll( null );
+		}
+
+		// The toggle: animate closing instead of letting <details> hide the items at once.
+		const summary = target.closest( MENU + ' > summary' );
+		if ( summary ) {
+			const menu = summary.parentElement;
+			if ( closing.has( menu ) ) {
+				event.preventDefault();
+				cancel_close( menu );
+			} else if ( menu.open ) {
+				event.preventDefault();
+				close_menu( menu, false );
+			}
+			return;
 		}
 
 		const link = target.closest( 'a[data-blcb-action]' );
@@ -274,7 +364,7 @@ import './frontend.scss';
 		// Close the menu after choosing an action that stays on this page (tel:, mailto:, etc.).
 		const menu = link.closest( MENU );
 		if ( menu && link.getAttribute( 'target' ) !== '_blank' ) {
-			setTimeout( () => ( menu.open = false ), 0 );
+			setTimeout( () => close_menu( menu, false ), 0 );
 		}
 	} );
 } )();

@@ -8,15 +8,15 @@ import { __ } from '@wordpress/i18n';
  */
 export function actionTypeLabel( type ) {
 	const map = {
-		phone: __( 'Phone call', 'bigloop-call-button' ),
-		sms: __( 'SMS', 'bigloop-call-button' ),
-		whatsapp: __( 'WhatsApp', 'bigloop-call-button' ),
-		email: __( 'Email', 'bigloop-call-button' ),
-		map: __( 'Map location', 'bigloop-call-button' ),
-		directions: __( 'Directions', 'bigloop-call-button' ),
-		url: __( 'Website link', 'bigloop-call-button' ),
-		booking: __( 'Appointment booking', 'bigloop-call-button' ),
-		custom: __( 'Custom action', 'bigloop-call-button' ),
+		phone: __( 'Phone call', 'bigloop-call-button-contact-bar' ),
+		sms: __( 'SMS', 'bigloop-call-button-contact-bar' ),
+		whatsapp: __( 'WhatsApp', 'bigloop-call-button-contact-bar' ),
+		email: __( 'Email', 'bigloop-call-button-contact-bar' ),
+		map: __( 'Map location', 'bigloop-call-button-contact-bar' ),
+		directions: __( 'Directions', 'bigloop-call-button-contact-bar' ),
+		url: __( 'Website link', 'bigloop-call-button-contact-bar' ),
+		booking: __( 'Appointment booking', 'bigloop-call-button-contact-bar' ),
+		custom: __( 'Custom action', 'bigloop-call-button-contact-bar' ),
 	};
 	return map[ type ] || type;
 }
@@ -24,10 +24,10 @@ export function actionTypeLabel( type ) {
 export function deviceLabel( device ) {
 	return (
 		{
-			1: __( 'Desktop', 'bigloop-call-button' ),
-			2: __( 'Tablet', 'bigloop-call-button' ),
-			3: __( 'Mobile', 'bigloop-call-button' ),
-		}[ device ] || __( 'Unknown device', 'bigloop-call-button' )
+			1: __( 'Desktop', 'bigloop-call-button-contact-bar' ),
+			2: __( 'Tablet', 'bigloop-call-button-contact-bar' ),
+			3: __( 'Mobile', 'bigloop-call-button-contact-bar' ),
+		}[ device ] || __( 'Unknown device', 'bigloop-call-button-contact-bar' )
 	);
 }
 

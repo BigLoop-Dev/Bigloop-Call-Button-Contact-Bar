@@ -2,7 +2,9 @@
 
 Floating call, WhatsApp, email and contact buttons for WordPress, with click analytics, schedules, a block, a shortcode and an accessible, fast front end.
 
-- **Download:** [WordPress.org](https://wordpress.org/plugins/bigloop-call-button/)
+Ships translated into German, Spanish, Hindi, Armenian, Japanese and Russian, and works with WPML and Polylang.
+
+- **Download:** [WordPress.org](https://wordpress.org/plugins/bigloop-call-button-contact-bar/)
 - **Made by:** [BigLoop](https://bigloop.dev/)
 - **License:** GPL-2.0-or-later
 
@@ -12,7 +14,7 @@ This repository is where the free plugin is developed. Bug reports and pull requ
 |---|---|
 | `plugins/bigloop-call-button/` | The plugin (this is what ships to WordPress.org) |
 | `packages/ui/` | `@bigloop/ui`: the admin design system (tokens + React components) the plugin's settings app is built with |
-| `tools/` | Icon library builder and PHP lint script |
+| `tools/` | Icon library builder, PHP lint, translation toolchain (`tools/i18n`) and the WordPress.org release zip builder |
 
 ## Requirements
 - WordPress 6.5+, PHP 7.4+
@@ -41,6 +43,19 @@ Symlink or copy `plugins/bigloop-call-button` into `wp-content/plugins/`, run `n
 Runs against a real, throwaway WordPress install (it resets the plugin's data there):
 ```bash
 php plugins/bigloop-call-button/tests/integration/smoke.php /path/to/wordpress
+```
+
+## Translations
+Translation sources live in `plugins/bigloop-call-button/languages/src/<locale>.json`. After changing strings or translations, rebuild the POT, `.po`, `.mo`, `.l10n.php` and script JSON files:
+```bash
+npm run build                          # the script JSON names depend on the built files
+node tools/i18n/build.mjs free --pot
+```
+Bundled translations are used only when WordPress.org has no language pack for the site's language.
+
+## Release zip
+```bash
+bash tools/build-wporg-zip.sh          # writes dist/bigloop-call-button-contact-bar-<version>.zip
 ```
 
 ## Extending

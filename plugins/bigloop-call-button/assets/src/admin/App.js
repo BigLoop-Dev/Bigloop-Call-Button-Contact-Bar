@@ -1,6 +1,7 @@
 /**
  * App shell: brand header, section navigation and routed screens.
  */
+/* eslint-disable camelcase -- Pro helpers use snake_case names (project convention). */
 import { __ } from '@wordpress/i18n';
 import { applyFilters } from '@wordpress/hooks';
 import { ToastProvider, Badge, cx } from '@bigloop/ui';
@@ -16,8 +17,17 @@ import Actions from './screens/Actions';
 import Schedules from './screens/Schedules';
 import Analytics from './screens/Analytics';
 import PluginNotice from './components/PluginNotice';
+import { Crown } from 'lucide-react';
+import { useEffect } from '@wordpress/element';
+import { set_pro_navigator, open_pro, pro_active } from './lib/pro';
 
 const NAV = [ 'overview', 'widgets', 'actions', 'schedules', 'analytics', 'settings', 'help' ];
+
+// Pro sections shown in the navigation with a crown while Pro (or its module) is not there.
+const LOCKED_NAV = () => [
+	{ id: 'leads', label: __( 'Leads', 'bigloop-call-button-contact-bar' ) },
+	{ id: 'campaigns', label: __( 'Campaigns', 'bigloop-call-button-contact-bar' ) },
+];
 
 function BrandMark() {
 	return (
@@ -34,6 +44,9 @@ function BrandMark() {
 export default function App( { boot } ) {
 	const { route, params, navigate } = useRouter( boot.pages, boot.route );
 	const ctx = { boot, navigate, params };
+	useEffect( () => set_pro_navigator( navigate, boot.pages ), [ navigate, boot.pages ] );
+	const nav = applyFilters( 'bigloop.admin.nav', NAV, boot ).filter( ( r ) => boot.pages[ r ] );
+	const locked = LOCKED_NAV().filter( ( l ) => ! boot.pages[ l.id ] && boot.pages.pro );
 
 	let screen;
 	switch ( route ) {
@@ -75,16 +88,16 @@ export default function App( { boot } ) {
 	}
 
 	return (
-		<ToastProvider dismissLabel={ __( 'Dismiss notification', 'bigloop-call-button' ) }>
+		<ToastProvider dismissLabel={ __( 'Dismiss notification', 'bigloop-call-button-contact-bar' ) }>
 			<div className="blcb-shell">
 				<header className="blcb-topbar">
 					<div className="blcb-brand">
 						<BrandMark />
-						<span className="blcb-brand__name">{ __( 'Bigloop Contact', 'bigloop-call-button' ) }</span>
+						<span className="blcb-brand__name">{ __( 'Bigloop Contact', 'bigloop-call-button-contact-bar' ) }</span>
 						<Badge tone="neutral">v{ boot.version }</Badge>
 					</div>
-					<nav className="blcb-nav" aria-label={ __( 'Bigloop Contact sections', 'bigloop-call-button' ) }>
-						{ applyFilters( 'bigloop.admin.nav', NAV, boot ).filter( ( r ) => boot.pages[ r ] ).map( ( r ) => (
+					<nav className="blcb-nav" aria-label={ __( 'Bigloop Contact sections', 'bigloop-call-button-contact-bar' ) }>
+						{ nav.map( ( r ) => [
 							<a
 								key={ r }
 								href={ boot.pages[ r ].url }
@@ -93,13 +106,28 @@ export default function App( { boot } ) {
 								onClick={ linkHandler( navigate, r ) }
 							>
 								{ boot.pages[ r ].title }
-							</a>
-						) ) }
+							</a>,
+							...( r === 'analytics' ? locked : [] ).map( ( l ) => (
+								<a
+									key={ l.id }
+									href={ boot.pages.pro.url + '&feature=' + l.id }
+									className="blcb-nav__link blcb-nav__link--locked"
+									title={ __( 'Available in Pro: see what it adds', 'bigloop-call-button-contact-bar' ) }
+									onClick={ ( e ) => {
+										e.preventDefault();
+										open_pro( l.id );
+									} }
+								>
+									{ l.label } <Crown size={ 12 } aria-label={ __( '(Pro)', 'bigloop-call-button-contact-bar' ) } />
+								</a>
+							) ),
+						] ) }
 					</nav>
 					<div className="blcb-topbar__end">
 						{ boot.pages.pro && (
-							<a href={ boot.pages.pro.url } className={ cx( 'blcb-pro-link', route === 'pro' && 'is-active' ) } onClick={ linkHandler( navigate, 'pro' ) }>
-								{ boot.pages.pro.nav || __( 'Pro', 'bigloop-call-button' ) }
+							<a href={ boot.pages.pro.url } className={ cx( 'blcb-pro-link', route === 'pro' && 'is-active', ! pro_active( boot ) && 'blcb-pro-link--get' ) } onClick={ linkHandler( navigate, 'pro' ) }>
+								{ ! pro_active( boot ) && <Crown size={ 14 } aria-hidden="true" /> }
+								{ pro_active( boot ) ? boot.pages.pro.nav || __( 'Pro', 'bigloop-call-button-contact-bar' ) : __( 'Get Pro', 'bigloop-call-button-contact-bar' ) }
 							</a>
 						) }
 					</div>

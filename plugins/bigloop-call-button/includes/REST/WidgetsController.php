@@ -394,7 +394,7 @@ final class WidgetsController extends Controller {
 		}
 		$enabled = (bool) rest_sanitize_boolean( $request->get_param( 'enabled' ) );
 		if ( $enabled && empty( $doc['config']['actions'] ) ) {
-			return $this->invalid( array( 'actions' => __( 'Add at least one action before enabling this widget.', 'bigloop-call-button' ) ) );
+			return $this->invalid( array( 'actions' => __( 'Add at least one action before enabling this widget.', 'bigloop-call-button-contact-bar' ) ) );
 		}
 		$this->widgets->set_enabled( $id, $enabled );
 		return rest_ensure_response( $this->present( (array) $this->widgets->find( $id ), $this->stats->clicks_by_widget()[ $id ] ?? 0 ) );
@@ -409,7 +409,7 @@ final class WidgetsController extends Controller {
 	public function reorder( \WP_REST_Request $request ) {
 		$ids = $request->get_param( 'ids' );
 		if ( ! is_array( $ids ) ) {
-			return $this->invalid( array( 'ids' => __( 'Provide the widget ids in order.', 'bigloop-call-button' ) ) );
+			return $this->invalid( array( 'ids' => __( 'Provide the widget ids in order.', 'bigloop-call-button-contact-bar' ) ) );
 		}
 		$this->widgets->reorder( array_map( 'absint', $ids ) );
 		return rest_ensure_response( array( 'reordered' => true ) );
@@ -447,7 +447,7 @@ final class WidgetsController extends Controller {
 	 * @return \WP_Error
 	 */
 	private function not_found(): \WP_Error {
-		return new \WP_Error( 'blcb_not_found', __( 'Widget not found.', 'bigloop-call-button' ), array( 'status' => 404 ) );
+		return new \WP_Error( 'blcb_not_found', __( 'Widget not found.', 'bigloop-call-button-contact-bar' ), array( 'status' => 404 ) );
 	}
 
 	/**
@@ -459,7 +459,7 @@ final class WidgetsController extends Controller {
 	private function invalid( array $errors ): \WP_Error {
 		return new \WP_Error(
 			'blcb_invalid_widget',
-			__( 'Please fix the highlighted fields.', 'bigloop-call-button' ),
+			__( 'Please fix the highlighted fields.', 'bigloop-call-button-contact-bar' ),
 			array(
 				'status' => 400,
 				'errors' => $errors,

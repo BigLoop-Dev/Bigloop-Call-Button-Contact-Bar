@@ -53,7 +53,7 @@ function fetch( $url ) {
 	return (string) @file_get_contents( $url, false, $ctx );
 }
 
-$plugin = 'bigloop-call-button/bigloop-call-button.php';
+$plugin = plugin_basename( BLCB_FILE ); // The folder is bigloop-call-button-contact-bar on WordPress.org.
 if ( ! is_plugin_active( $plugin ) ) {
 	activate_plugin( $plugin );
 }
@@ -156,9 +156,9 @@ check( 'icon svg resolved', $m && 0 === strpos( $m['actions'][0]['icon'], '<svg'
 echo "Front end (HTTP)\n";
 $html = fetch( $url . '/' );
 check( 'home page fetched', '' !== $html && false !== stripos( $html, '</html>' ), substr( $html, 0, 200 ) );
-check( 'frontend.css enqueued', false !== strpos( $html, 'bigloop-call-button/assets/build/frontend.css' ) );
-check( 'frontend.js enqueued deferred', (bool) preg_match( '#<script[^>]+bigloop-call-button/assets/build/frontend\.js[^>]*defer#', $html ) || (bool) preg_match( '#<script[^>]+defer[^>]+bigloop-call-button/assets/build/frontend\.js#', $html ) );
-check( 'inline css printed', false !== strpos( $html, '<style id="blcb-inline-css">' ) );
+check( 'frontend.css enqueued', (bool) preg_match( '#bigloop-call-button(-contact-bar)?/assets/build/frontend\.css#', $html ) );
+check( 'frontend.js enqueued deferred', (bool) preg_match( '#<script[^>]+bigloop-call-button(-contact-bar)?/assets/build/frontend\.js[^>]*defer#', $html ) || (bool) preg_match( '#<script[^>]+defer[^>]+bigloop-call-button(-contact-bar)?/assets/build/frontend\.js#', $html ) );
+check( 'inline css printed', (bool) preg_match( '#<style id=["\']bigloop-call-button-widgets-inline-css["\']#', $html ) );
 check( 'menu markup with details', false !== strpos( $html, 'id="blcb-w-' . $menu['id'] . '"' ) && false !== strpos( $html, '<details class="blcb-menu">' ) );
 check( 'bar markup', false !== strpos( $html, '<nav id="blcb-w-' . $bar['id'] . '"' ) && false !== strpos( $html, 'blcb-bar--action-colors' ) );
 check( 'disabled widget not rendered', false === strpos( $html, 'id="blcb-w-' . $btn['id'] . '"' ) );
@@ -169,7 +169,7 @@ check( 'quotes in names escaped', false === strpos( $html, 'Email "us"' ) || fal
 check( 'squircle + pulse + anchor-left classes', (bool) preg_match( '#class="blcb blcb-w blcb-w--menu blcb-shape--squircle[^"]*blcb-anchor-left[^"]*blcb-pulse#', $html ) );
 check( 'desktop position css', false !== strpos( $html, '#blcb-w-' . $menu['id'] . '{top:auto;bottom:auto;left:auto;right:auto;transform:none;bottom:calc(40px' ) );
 check( 'bar hidden on desktop + body space reserved', false !== strpos( $html, '@media (min-width:1025px){#blcb-w-' . $bar['id'] . '{display:none!important}}' ) && false !== strpos( $html, ':not([hidden])){padding-bottom:calc(60px' ) );
-check( 'no front-end assets in REST responses', false === strpos( fetch( $url . '/?rest_route=/' ), 'blcb-inline-css' ) );
+check( 'no front-end assets in REST responses', false === strpos( fetch( $url . '/?rest_route=/' ), 'bigloop-call-button-widgets-inline-css' ) );
 
 echo "Disable / delete propagation\n";
 list( $s ) = req( 'POST', '/widgets/' . $bar['id'] . '/status', array( 'enabled' => false ) );

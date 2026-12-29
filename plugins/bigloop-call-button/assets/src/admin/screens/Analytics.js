@@ -8,6 +8,7 @@ import { BarChart3, MousePointer2, TrendingUp, Smartphone, RefreshCw, Trash2, Sh
 import { get, del, parseError } from '../lib/api';
 import { actionTypeLabel, formatNumber } from '../lib/labels';
 import { linkHandler } from '../lib/router';
+import { ProCard } from '../components/ProLock';
 
 const RANGES = [ 7, 30, 90, 365 ];
 
@@ -49,7 +50,7 @@ export function bucketSeries( series ) {
 		const chunk = series.slice( i, i + 7 );
 		out.push( {
 			day: chunk[ 0 ].day,
-			label: sprintf( /* translators: 1: first day, 2: last day */ __( '%1$s – %2$s', 'bigloop-call-button' ), shortDay( chunk[ 0 ].day ), shortDay( chunk[ chunk.length - 1 ].day ) ),
+			label: sprintf( /* translators: 1: first day, 2: last day */ __( '%1$s – %2$s', 'bigloop-call-button-contact-bar' ), shortDay( chunk[ 0 ].day ), shortDay( chunk[ chunk.length - 1 ].day ) ),
 			clicks: chunk.reduce( ( s, p ) => s + p.clicks, 0 ),
 		} );
 	}
@@ -82,7 +83,7 @@ function BarChart( { series } ) {
 
 	return (
 		<div className="blcb-chart" ref={ box }>
-			<svg viewBox={ `0 0 ${ W } ${ H }` } width={ W } height={ H } role="img" aria-label={ __( 'Clicks over time. The table below lists the same numbers.', 'bigloop-call-button' ) }>
+			<svg viewBox={ `0 0 ${ W } ${ H }` } width={ W } height={ H } role="img" aria-label={ __( 'Clicks over time. The table below lists the same numbers.', 'bigloop-call-button-contact-bar' ) }>
 				{ ticks.map( ( t ) => {
 					const y = pad.t + ih - ( t / nice ) * ih;
 					return (
@@ -111,15 +112,15 @@ function BarChart( { series } ) {
 				} ) }
 			</svg>
 			<p className="blcb-chart__readout" aria-live="polite">
-				{ active !== null ? sprintf( /* translators: 1: date or week, 2: number of clicks */ _n( '%1$s: %2$s click', '%1$s: %2$s clicks', bars[ active ].clicks, 'bigloop-call-button' ), bars[ active ].label, formatNumber( bars[ active ].clicks ) ) : ' ' }
+				{ active !== null ? sprintf( /* translators: 1: date or week, 2: number of clicks */ _n( '%1$s: %2$s click', '%1$s: %2$s clicks', bars[ active ].clicks, 'bigloop-call-button-contact-bar' ), bars[ active ].label, formatNumber( bars[ active ].clicks ) ) : ' ' }
 			</p>
 			<details className="blcb-chart__table">
-				<summary>{ __( 'Show as a table', 'bigloop-call-button' ) }</summary>
+				<summary>{ __( 'Show as a table', 'bigloop-call-button-contact-bar' ) }</summary>
 				<table className="blcb-table">
 					<thead>
 						<tr>
-							<th scope="col">{ bars.length === series.length ? __( 'Day', 'bigloop-call-button' ) : __( 'Week', 'bigloop-call-button' ) }</th>
-							<th scope="col" className="is-num">{ __( 'Clicks', 'bigloop-call-button' ) }</th>
+							<th scope="col">{ bars.length === series.length ? __( 'Day', 'bigloop-call-button-contact-bar' ) : __( 'Week', 'bigloop-call-button-contact-bar' ) }</th>
+							<th scope="col" className="is-num">{ __( 'Clicks', 'bigloop-call-button-contact-bar' ) }</th>
 						</tr>
 					</thead>
 					<tbody>
@@ -192,11 +193,11 @@ export default function Analytics( { boot, navigate } ) {
 	let changeHint = null;
 	if ( data ) {
 		if ( change === null ) {
-			changeHint = __( 'No clicks in the previous period', 'bigloop-call-button' );
+			changeHint = __( 'No clicks in the previous period', 'bigloop-call-button-contact-bar' );
 		} else {
 			changeHint = sprintf(
 				/* translators: 1: percentage change with sign, 2: number of days */
-				__( '%1$s vs the previous %2$d days', 'bigloop-call-button' ),
+				__( '%1$s vs the previous %2$d days', 'bigloop-call-button-contact-bar' ),
 				( change > 0 ? '+' : '' ) + change + '%',
 				data.days
 			);
@@ -206,45 +207,45 @@ export default function Analytics( { boot, navigate } ) {
 	return (
 		<div className="blcb-analytics">
 			<PageHeader
-				title={ __( 'Analytics', 'bigloop-call-button' ) }
-				description={ __( 'How visitors use your contact buttons. Statistics are stored on your own site, without cookies or personal data.', 'bigloop-call-button' ) }
+				title={ __( 'Analytics', 'bigloop-call-button-contact-bar' ) }
+				description={ __( 'How visitors use your contact buttons. Statistics are stored on your own site, without cookies or personal data.', 'bigloop-call-button-contact-bar' ) }
 				actions={
 					<div className="blcb-analytics__controls">
 						<Segmented
-							label={ __( 'Period', 'bigloop-call-button' ) }
+							label={ __( 'Period', 'bigloop-call-button-contact-bar' ) }
 							hideLabel
 							value={ String( range ) }
 							onChange={ ( v ) => setRange( Number( v ) ) }
-							options={ RANGES.map( ( r ) => ( { value: String( r ), label: r === 365 ? __( '12 months', 'bigloop-call-button' ) : sprintf( /* translators: %d: number of days */ __( '%d days', 'bigloop-call-button' ), r ) } ) ) }
+							options={ RANGES.map( ( r ) => ( { value: String( r ), label: r === 365 ? __( '12 months', 'bigloop-call-button-contact-bar' ) : sprintf( /* translators: %d: number of days */ __( '%d days', 'bigloop-call-button-contact-bar' ), r ) } ) ) }
 						/>
-						<Button variant="ghost" icon={ <RefreshCw /> } onClick={ load } aria-label={ __( 'Refresh', 'bigloop-call-button' ) } />
+						<Button variant="ghost" icon={ <RefreshCw /> } onClick={ load } aria-label={ __( 'Refresh', 'bigloop-call-button-contact-bar' ) } />
 					</div>
 				}
 			/>
 
 			{ data && ! data.tracking && (
-				<Notice tone="warning" title={ __( 'Click tracking is turned off', 'bigloop-call-button' ) } actions={ <Button size="sm" { ...settingsLink }>{ __( 'Open settings', 'bigloop-call-button' ) }</Button> }>
-					{ __( 'New clicks are not being recorded. Earlier statistics are still shown below.', 'bigloop-call-button' ) }
+				<Notice tone="warning" title={ __( 'Click tracking is turned off', 'bigloop-call-button-contact-bar' ) } actions={ <Button size="sm" { ...settingsLink }>{ __( 'Open settings', 'bigloop-call-button-contact-bar' ) }</Button> }>
+					{ __( 'New clicks are not being recorded. Earlier statistics are still shown below.', 'bigloop-call-button-contact-bar' ) }
 				</Notice>
 			) }
 			{ error && (
-				<Notice tone="danger" actions={ <Button size="sm" onClick={ load }>{ __( 'Try again', 'bigloop-call-button' ) }</Button> }>
+				<Notice tone="danger" actions={ <Button size="sm" onClick={ load }>{ __( 'Try again', 'bigloop-call-button-contact-bar' ) }</Button> }>
 					{ error }
 				</Notice>
 			) }
 
 			<div className="blcb-stats">
-				<StatCard loading={ loading && ! data } icon={ <MousePointer2 /> } label={ __( 'Clicks', 'bigloop-call-button' ) } value={ formatNumber( data?.total ) } hint={ changeHint } />
-				<StatCard loading={ loading && ! data } tone="info" icon={ <TrendingUp /> } label={ __( 'Daily average', 'bigloop-call-button' ) } value={ data ? new Intl.NumberFormat( undefined, { maximumFractionDigits: 1 } ).format( data.total / data.days ) : '' } hint={ data ? sprintf( /* translators: %d: number of days */ __( 'Over %d days', 'bigloop-call-button' ), data.days ) : null } />
-				<StatCard loading={ loading && ! data } tone="success" icon={ <BarChart3 /> } label={ __( 'Most used action', 'bigloop-call-button' ) } value={ top ? actionTypeLabel( top.action_type ) : '—' } hint={ top ? sprintf( /* translators: %s: number */ __( '%s clicks', 'bigloop-call-button' ), formatNumber( top.clicks ) ) : __( 'No clicks yet', 'bigloop-call-button' ) } />
-				<StatCard loading={ loading && ! data } tone="warning" icon={ <Smartphone /> } label={ __( 'From mobile', 'bigloop-call-button' ) } value={ deviceTotal ? Math.round( ( ( devices.mobile || 0 ) / deviceTotal ) * 100 ) + '%' : '—' } hint={ __( 'Share of clicks on phones', 'bigloop-call-button' ) } />
+				<StatCard loading={ loading && ! data } icon={ <MousePointer2 /> } label={ __( 'Clicks', 'bigloop-call-button-contact-bar' ) } value={ formatNumber( data?.total ) } hint={ changeHint } />
+				<StatCard loading={ loading && ! data } tone="info" icon={ <TrendingUp /> } label={ __( 'Daily average', 'bigloop-call-button-contact-bar' ) } value={ data ? new Intl.NumberFormat( undefined, { maximumFractionDigits: 1 } ).format( data.total / data.days ) : '' } hint={ data ? sprintf( /* translators: %d: number of days */ __( 'Over %d days', 'bigloop-call-button-contact-bar' ), data.days ) : null } />
+				<StatCard loading={ loading && ! data } tone="success" icon={ <BarChart3 /> } label={ __( 'Most used action', 'bigloop-call-button-contact-bar' ) } value={ top ? actionTypeLabel( top.action_type ) : '—' } hint={ top ? sprintf( /* translators: %s: number */ __( '%s clicks', 'bigloop-call-button-contact-bar' ), formatNumber( top.clicks ) ) : __( 'No clicks yet', 'bigloop-call-button-contact-bar' ) } />
+				<StatCard loading={ loading && ! data } tone="warning" icon={ <Smartphone /> } label={ __( 'From mobile', 'bigloop-call-button-contact-bar' ) } value={ deviceTotal ? Math.round( ( ( devices.mobile || 0 ) / deviceTotal ) * 100 ) + '%' : '—' } hint={ __( 'Share of clicks on phones', 'bigloop-call-button-contact-bar' ) } />
 			</div>
 
-			<Card title={ __( 'Clicks over time', 'bigloop-call-button' ) } description={ data ? sprintf( /* translators: %s: timezone */ __( 'Days follow your site timezone (%s).', 'bigloop-call-button' ), data.timezone ) : null }>
+			<Card title={ __( 'Clicks over time', 'bigloop-call-button-contact-bar' ) } description={ data ? sprintf( /* translators: %s: timezone */ __( 'Days follow your site timezone (%s).', 'bigloop-call-button-contact-bar' ), data.timezone ) : null }>
 				{ ! data && loading && <Skeleton height="220px" /> }
 				{ data && data.total === 0 && (
-					<EmptyState compact icon={ <BarChart3 /> } title={ __( 'No clicks in this period', 'bigloop-call-button' ) }>
-						{ __( 'Clicks appear here as soon as visitors use your contact buttons. Your own clicks are not counted while you are logged in as an administrator.', 'bigloop-call-button' ) }
+					<EmptyState compact icon={ <BarChart3 /> } title={ __( 'No clicks in this period', 'bigloop-call-button-contact-bar' ) }>
+						{ __( 'Clicks appear here as soon as visitors use your contact buttons. Your own clicks are not counted while you are logged in as an administrator.', 'bigloop-call-button-contact-bar' ) }
 					</EmptyState>
 				) }
 				{ data && data.total > 0 && <BarChart series={ data.series } /> }
@@ -252,29 +253,29 @@ export default function Analytics( { boot, navigate } ) {
 
 			{ data && data.total > 0 && (
 				<div className="blcb-analytics__grid">
-					<Card title={ __( 'By action type', 'bigloop-call-button' ) }>
+					<Card title={ __( 'By action type', 'bigloop-call-button-contact-bar' ) }>
 						<Breakdown total={ data.total } empty="" rows={ data.by_type.map( ( r ) => ( { key: r.action_type, label: actionTypeLabel( r.action_type ), clicks: r.clicks } ) ) } />
 					</Card>
-					<Card title={ __( 'By device', 'bigloop-call-button' ) }>
+					<Card title={ __( 'By device', 'bigloop-call-button-contact-bar' ) }>
 						<Breakdown
 							total={ deviceTotal }
 							empty=""
 							rows={ [
-								{ key: 'mobile', label: __( 'Mobile', 'bigloop-call-button' ), clicks: devices.mobile || 0 },
-								{ key: 'tablet', label: __( 'Tablet', 'bigloop-call-button' ), clicks: devices.tablet || 0 },
-								{ key: 'desktop', label: __( 'Desktop', 'bigloop-call-button' ), clicks: devices.desktop || 0 },
+								{ key: 'mobile', label: __( 'Mobile', 'bigloop-call-button-contact-bar' ), clicks: devices.mobile || 0 },
+								{ key: 'tablet', label: __( 'Tablet', 'bigloop-call-button-contact-bar' ), clicks: devices.tablet || 0 },
+								{ key: 'desktop', label: __( 'Desktop', 'bigloop-call-button-contact-bar' ), clicks: devices.desktop || 0 },
 							] }
 						/>
 					</Card>
-					<Card title={ __( 'By widget', 'bigloop-call-button' ) }>
-						<Breakdown total={ data.total } empty="" rows={ data.by_widget.map( ( r ) => ( { key: r.id, label: r.deleted ? sprintf( /* translators: %d: id */ __( 'Deleted widget #%d', 'bigloop-call-button' ), r.id ) : r.title, clicks: r.clicks } ) ) } />
+					<Card title={ __( 'By widget', 'bigloop-call-button-contact-bar' ) }>
+						<Breakdown total={ data.total } empty="" rows={ data.by_widget.map( ( r ) => ( { key: r.id, label: r.deleted ? sprintf( /* translators: %d: id */ __( 'Deleted widget #%d', 'bigloop-call-button-contact-bar' ), r.id ) : r.title, clicks: r.clicks } ) ) } />
 					</Card>
-					<Card title={ __( 'Top actions', 'bigloop-call-button' ) }>
-						<Breakdown total={ data.total } empty="" rows={ data.by_action.map( ( r ) => ( { key: r.id, label: `${ r.deleted ? sprintf( /* translators: %d: id */ __( 'Deleted action #%d', 'bigloop-call-button' ), r.id ) : r.title } · ${ actionTypeLabel( r.action_type ) }`, clicks: r.clicks } ) ) } />
+					<Card title={ __( 'Top actions', 'bigloop-call-button-contact-bar' ) }>
+						<Breakdown total={ data.total } empty="" rows={ data.by_action.map( ( r ) => ( { key: r.id, label: `${ r.deleted ? sprintf( /* translators: %d: id */ __( 'Deleted action #%d', 'bigloop-call-button-contact-bar' ), r.id ) : r.title } · ${ actionTypeLabel( r.action_type ) }`, clicks: r.clicks } ) ) } />
 					</Card>
 					<Card
-						title={ __( 'Top pages', 'bigloop-call-button' ) }
-						description={ data.pages.complete_since && data.pages.complete_since > data.from ? sprintf( /* translators: %s: date */ __( 'Page details are kept for the retention period, so this list covers clicks since %s.', 'bigloop-call-button' ), shortDay( data.pages.complete_since ) ) : null }
+						title={ __( 'Top pages', 'bigloop-call-button-contact-bar' ) }
+						description={ data.pages.complete_since && data.pages.complete_since > data.from ? sprintf( /* translators: %s: date */ __( 'Page details are kept for the retention period, so this list covers clicks since %s.', 'bigloop-call-button-contact-bar' ), shortDay( data.pages.complete_since ) ) : null }
 					>
 						{ data.pages.items.length ? (
 							<ol className="blcb-pages">
@@ -282,45 +283,62 @@ export default function Analytics( { boot, navigate } ) {
 									<li key={ p.id }>
 										{ p.url ? (
 											<a href={ p.url } target="_blank" rel="noreferrer">
-												{ p.title || sprintf( /* translators: %d: id */ __( 'Page #%d', 'bigloop-call-button' ), p.id ) }
+												{ p.title || sprintf( /* translators: %d: id */ __( 'Page #%d', 'bigloop-call-button-contact-bar' ), p.id ) }
 											</a>
 										) : (
-											<span>{ sprintf( /* translators: %d: id */ __( 'Deleted page #%d', 'bigloop-call-button' ), p.id ) }</span>
+											<span>{ sprintf( /* translators: %d: id */ __( 'Deleted page #%d', 'bigloop-call-button-contact-bar' ), p.id ) }</span>
 										) }
 										<span className="bl-muted">{ formatNumber( p.clicks ) }</span>
 									</li>
 								) ) }
 							</ol>
 						) : (
-							<p className="bl-muted">{ __( 'Clicks on archive pages and the home page of a blog are not linked to a page.', 'bigloop-call-button' ) }</p>
+							<p className="bl-muted">{ __( 'Clicks on archive pages and the home page of a blog are not linked to a page.', 'bigloop-call-button-contact-bar' ) }</p>
 						) }
 					</Card>
 				</div>
 			) }
 
+			{ ! boot.pages.campaigns && (
+				<ProCard
+					feature="campaigns"
+					title={ __( 'Where your calls come from', 'bigloop-call-button-contact-bar' ) }
+					description={ __( 'See which campaigns, search engines, social networks and websites bring the visitors who call, message and request callbacks.', 'bigloop-call-button-contact-bar' ) }
+				>
+					<div className="blcb-fakereport">
+						{ [ [ 'google / organic', 82 ], [ 'newsletter / email', 61 ], [ 'facebook / social', 44 ], [ 'chatgpt.com / ai', 27 ], [ '(direct)', 19 ] ].map( ( [ label, w ] ) => (
+							<div key={ label } className="blcb-fakereport__row">
+								<span>{ label }</span>
+								<i style={ { width: w + '%' } } />
+							</div>
+						) ) }
+					</div>
+				</ProCard>
+			) }
+
 			<Card className="blcb-analytics__privacy">
 				<div className="blcb-analytics__privacy-row">
 					<ShieldCheck size={ 20 } aria-hidden="true" />
-					<p>{ __( 'Each click stores the widget, the action, the device type (desktop, tablet or mobile), the page and the time. No IP addresses, cookies, browser details or personal data are stored, so no consent banner is needed for these statistics.', 'bigloop-call-button' ) }</p>
+					<p>{ __( 'Each click stores the widget, the action, the device type (desktop, tablet or mobile), the page and the time. No IP addresses, cookies, browser details or personal data are stored, so no consent banner is needed for these statistics.', 'bigloop-call-button-contact-bar' ) }</p>
 					<Button variant="ghost" icon={ <Trash2 /> } onClick={ () => setConfirmPurge( true ) }>
-						{ __( 'Delete all statistics', 'bigloop-call-button' ) }
+						{ __( 'Delete all statistics', 'bigloop-call-button-contact-bar' ) }
 					</Button>
 				</div>
 			</Card>
 
 			{ confirmPurge && (
 				<ConfirmDialog
-					title={ __( 'Delete all statistics?', 'bigloop-call-button' ) }
-					message={ __( 'All recorded clicks will be permanently deleted. Widgets and settings are not affected.', 'bigloop-call-button' ) }
-					confirmLabel={ __( 'Delete statistics', 'bigloop-call-button' ) }
-					cancelLabel={ __( 'Cancel', 'bigloop-call-button' ) }
+					title={ __( 'Delete all statistics?', 'bigloop-call-button-contact-bar' ) }
+					message={ __( 'All recorded clicks will be permanently deleted. Widgets and settings are not affected.', 'bigloop-call-button-contact-bar' ) }
+					confirmLabel={ __( 'Delete statistics', 'bigloop-call-button-contact-bar' ) }
+					cancelLabel={ __( 'Cancel', 'bigloop-call-button-contact-bar' ) }
 					destructive
 					onCancel={ () => setConfirmPurge( false ) }
 					onConfirm={ () =>
 						del( '/analytics' )
 							.then( () => {
 								setConfirmPurge( false );
-								toast.success( __( 'Statistics deleted.', 'bigloop-call-button' ) );
+								toast.success( __( 'Statistics deleted.', 'bigloop-call-button-contact-bar' ) );
 								load();
 							} )
 							.catch( ( e ) => toast.error( parseError( e ).message ) )

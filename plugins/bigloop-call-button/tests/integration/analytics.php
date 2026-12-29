@@ -82,7 +82,11 @@ r( 'PUT', '/settings', array( 'values' => array( 'analytics' => array( 'enabled'
 list( $s, $body ) = r( 'PUT', '/settings', array( 'values' => array( 'analytics' => array( 'ga_event_name' => 'contact click!' ) ) ) );
 ok( 400 === $s && false !== strpos( wp_json_encode( $body ), 'analytics.ga_event_name' ), 'invalid GA event name rejected with field error', (string) $s );
 $html = fetch( $url . '/?page_id=' . $page );
-ok( (bool) preg_match( '#window\.blcbConfig=\{"track":"[^"]+track","ga":"bigloop_contact_click","obj":' . $page . '\}#', str_replace( '\\/', '/', $html ) ), 'front end: beacon URL, GA event and page id', substr( strstr( $html, 'blcbConfig' ) ?: '', 0, 160 ) );
+ok( (bool) preg_match( '#window\.blcbConfig=\{"track":"[^"]+track","ga":"","obj":' . $page . '\}#', str_replace( '\\/', '/', $html ) ), 'front end: GA events off by default (opt-in)', substr( strstr( $html, 'blcbConfig' ) ?: '', 0, 160 ) );
+r( 'PUT', '/settings', array( 'values' => array( 'analytics' => array( 'ga_events' => true ) ) ) );
+$html = fetch( $url . '/?page_id=' . $page );
+ok( (bool) preg_match( '#window\.blcbConfig=\{"track":"[^"]+track","ga":"bigloop_contact_click","obj":' . $page . '\}#', str_replace( '\\/', '/', $html ) ), 'front end: beacon URL, GA event (once turned on) and page id', substr( strstr( $html, 'blcbConfig' ) ?: '', 0, 160 ) );
+r( 'PUT', '/settings', array( 'values' => array( 'analytics' => array( 'ga_events' => false ) ) ) );
 
 echo "Report\n";
 // Backdate: 4 clicks 3 days ago, 2 clicks 40 days ago (previous period for a 30-day range is 30–59 days ago).

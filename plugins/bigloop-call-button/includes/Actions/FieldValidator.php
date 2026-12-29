@@ -42,10 +42,10 @@ final class FieldValidator {
 		$max      = (int) ( $field['max_length'] ?? 200 );
 
 		if ( null === $raw || ( is_string( $raw ) && '' === trim( $raw ) ) ) {
-			return $required ? self::fail( __( 'This field is required.', 'bigloop-call-button' ) ) : self::ok( '' );
+			return $required ? self::fail( __( 'This field is required.', 'bigloop-call-button-contact-bar' ) ) : self::ok( '' );
 		}
 		if ( ! is_scalar( $raw ) ) {
-			return self::fail( __( 'Invalid value.', 'bigloop-call-button' ) );
+			return self::fail( __( 'Invalid value.', 'bigloop-call-button-contact-bar' ) );
 		}
 		$raw = trim( (string) $raw );
 
@@ -56,40 +56,40 @@ final class FieldValidator {
 			case 'intl_phone':
 				$digits = preg_replace( '/\D+/', '', preg_replace( '/^00/', '', $raw ) ?? '' ) ?? '';
 				if ( strlen( $digits ) < 7 || strlen( $digits ) > 15 || '0' === $digits[0] ) {
-					return self::fail( __( 'Enter the full international number including the country code, e.g. +1 555 123 4567.', 'bigloop-call-button' ) );
+					return self::fail( __( 'Enter the full international number including the country code, e.g. +1 555 123 4567.', 'bigloop-call-button-contact-bar' ) );
 				}
 				return self::ok( $digits );
 
 			case 'email':
 				if ( strlen( $raw ) > 254 || false === filter_var( $raw, FILTER_VALIDATE_EMAIL ) ) {
-					return self::fail( __( 'Enter a valid email address.', 'bigloop-call-button' ) );
+					return self::fail( __( 'Enter a valid email address.', 'bigloop-call-button-contact-bar' ) );
 				}
 				return self::ok( $raw );
 
 			case 'url':
 				$url = Sanitize::url( $raw );
-				return null === $url ? self::fail( __( 'Enter a full web address starting with https:// or http://.', 'bigloop-call-button' ) ) : self::ok( $url );
+				return null === $url ? self::fail( __( 'Enter a full web address starting with https:// or http://.', 'bigloop-call-button-contact-bar' ) ) : self::ok( $url );
 
 			case 'custom_url':
 				$url = Sanitize::url( $raw, $protocols ?? self::CUSTOM_PROTOCOLS );
-				return null === $url ? self::fail( __( 'Enter a full link with an allowed protocol (for example https://, tel:, sms: or mailto:).', 'bigloop-call-button' ) ) : self::ok( $url );
+				return null === $url ? self::fail( __( 'Enter a full link with an allowed protocol (for example https://, tel:, sms: or mailto:).', 'bigloop-call-button-contact-bar' ) ) : self::ok( $url );
 
 			case 'textarea':
 				$text = Sanitize::textarea( $raw, $max );
-				return null === $text ? self::fail( sprintf( /* translators: %d: max characters */ __( 'Use %d characters or fewer.', 'bigloop-call-button' ), $max ) ) : self::ok( $text );
+				return null === $text ? self::fail( sprintf( /* translators: %d: max characters */ __( 'Use %d characters or fewer.', 'bigloop-call-button-contact-bar' ), $max ) ) : self::ok( $text );
 
 			case 'handle':
 				$handle  = ltrim( $raw, '@' );
 				$pattern = (string) ( $field['pattern'] ?? '/^[A-Za-z0-9_.]{1,64}$/' );
-				return preg_match( $pattern, $handle ) ? self::ok( $handle ) : self::fail( (string) ( $field['pattern_error'] ?? __( 'Enter a valid username.', 'bigloop-call-button' ) ) );
+				return preg_match( $pattern, $handle ) ? self::ok( $handle ) : self::fail( (string) ( $field['pattern_error'] ?? __( 'Enter a valid username.', 'bigloop-call-button-contact-bar' ) ) );
 
 			case 'place_id':
-				return preg_match( '/^[A-Za-z0-9_-]{10,300}$/', $raw ) ? self::ok( $raw ) : self::fail( __( 'This does not look like a Google Place ID.', 'bigloop-call-button' ) );
+				return preg_match( '/^[A-Za-z0-9_-]{10,300}$/', $raw ) ? self::ok( $raw ) : self::fail( __( 'This does not look like a Google Place ID.', 'bigloop-call-button-contact-bar' ) );
 
 			case 'text':
 			default:
 				$text = Sanitize::text( $raw, $max );
-				return null === $text ? self::fail( sprintf( /* translators: %d: max characters */ __( 'Use %d characters or fewer.', 'bigloop-call-button' ), $max ) ) : self::ok( $text );
+				return null === $text ? self::fail( sprintf( /* translators: %d: max characters */ __( 'Use %d characters or fewer.', 'bigloop-call-button-contact-bar' ), $max ) ) : self::ok( $text );
 		}
 	}
 
@@ -107,12 +107,12 @@ final class FieldValidator {
 			$ext = preg_replace( '/\D+/', '', $parts[1] ) ?? '';
 		}
 		if ( preg_match( '/[^0-9+\s().\-\/]/', $main ) ) {
-			return self::fail( __( 'Phone numbers may contain digits, spaces, +, -, ( ) and an extension.', 'bigloop-call-button' ) );
+			return self::fail( __( 'Phone numbers may contain digits, spaces, +, -, ( ) and an extension.', 'bigloop-call-button-contact-bar' ) );
 		}
 		$plus   = 0 === strpos( ltrim( $main ), '+' );
 		$digits = preg_replace( '/\D+/', '', $main ) ?? '';
 		if ( strlen( $digits ) < 3 || strlen( $digits ) > 17 ) {
-			return self::fail( __( 'Enter a phone number with 3 to 17 digits.', 'bigloop-call-button' ) );
+			return self::fail( __( 'Enter a phone number with 3 to 17 digits.', 'bigloop-call-button-contact-bar' ) );
 		}
 		return self::ok( ( $plus ? '+' : '' ) . $digits . ( '' !== $ext ? ',' . $ext : '' ) );
 	}

@@ -7,6 +7,7 @@
 
 namespace Bigloop\CallButton\Domain;
 
+use Bigloop\CallButton\Rendering\MenuStyles;
 use Bigloop\CallButton\Support\Sanitize;
 
 defined( 'ABSPATH' ) || exit;
@@ -64,6 +65,7 @@ final class WidgetSanitizer {
 				'shadow'           => array( 'enum', array( 'none', 'sm', 'md', 'lg' ) ),
 				'pulse'            => array( 'bool' ),
 				'item_labels'      => array( 'enum', array( 'always', 'never' ) ),
+				'menu_layout'      => array( 'enum', MenuStyles::LAYOUTS ),
 				'size_tablet'      => array( 'intn', 32, 120 ),
 				'size_mobile'      => array( 'intn', 32, 120 ),
 				'icon_size_tablet' => array( 'intn', 12, 64 ),
@@ -95,11 +97,12 @@ final class WidgetSanitizer {
 				'align'          => array( 'enum', array( 'left', 'center', 'right' ) ),
 			),
 			'effects'    => array(
-				'hover'       => array( 'enum', array( 'lift', 'grow', 'glow', 'none' ) ),
-				'entrance'    => array( 'enum', array( 'none', 'fade', 'slide', 'zoom', 'bounce' ) ),
-				'rotate_icon' => array( 'bool' ),
-				'attention'   => array( 'enum', array( 'none', 'pulse', 'bounce', 'shake' ) ),
-				'animations'  => array( 'bool' ),
+				'hover'          => array( 'enum', array( 'lift', 'grow', 'glow', 'none' ) ),
+				'entrance'       => array( 'enum', array( 'none', 'fade', 'slide', 'zoom', 'bounce' ) ),
+				'rotate_icon'    => array( 'bool' ),
+				'attention'      => array( 'enum', array( 'none', 'pulse', 'bounce', 'shake' ) ),
+				'animations'     => array( 'bool' ),
+				'menu_animation' => array( 'enum', MenuStyles::ANIMATIONS ),
 			),
 			'position'   => array(
 				'desktop'       => $pos,
@@ -174,6 +177,7 @@ final class WidgetSanitizer {
 				'shadow'           => 'md',
 				'pulse'            => false,
 				'item_labels'      => 'always',
+				'menu_layout'      => 'stack',
 				'size_tablet'      => null,
 				'size_mobile'      => null,
 				'icon_size_tablet' => null,
@@ -205,11 +209,12 @@ final class WidgetSanitizer {
 				'align'          => 'center',
 			),
 			'effects'    => array(
-				'hover'       => 'lift',
-				'entrance'    => 'fade',
-				'rotate_icon' => true,
-				'attention'   => 'none',
-				'animations'  => true,
+				'hover'          => 'lift',
+				'entrance'       => 'fade',
+				'rotate_icon'    => true,
+				'attention'      => 'none',
+				'animations'     => true,
+				'menu_animation' => 'fold',
 			),
 			'position'   => array(
 				'desktop'       => array(
@@ -375,22 +380,22 @@ final class WidgetSanitizer {
 
 		$type = Sanitize::enum( $raw['type'] ?? '', self::TYPES );
 		if ( null === $type ) {
-			$errors['type'] = __( 'Choose a widget type.', 'bigloop-call-button' );
+			$errors['type'] = __( 'Choose a widget type.', 'bigloop-call-button-contact-bar' );
 			$type           = 'menu';
 		}
 		$config = self::defaults( $type );
 
 		$title = Sanitize::text( $in['title'] ?? '', 100 );
 		if ( null === $title ) {
-			$errors['title'] = __( 'Use 100 characters or fewer.', 'bigloop-call-button' );
+			$errors['title'] = __( 'Use 100 characters or fewer.', 'bigloop-call-button-contact-bar' );
 			$title           = '';
 		} elseif ( '' === $title ) {
-			$errors['title'] = __( 'Give the widget a name so you can find it later.', 'bigloop-call-button' );
+			$errors['title'] = __( 'Give the widget a name so you can find it later.', 'bigloop-call-button-contact-bar' );
 		}
 
 		$enabled = Sanitize::bool( $in['enabled'] ?? false );
 		if ( null === $enabled ) {
-			$errors['enabled'] = __( 'Must be true or false.', 'bigloop-call-button' );
+			$errors['enabled'] = __( 'Must be true or false.', 'bigloop-call-button-contact-bar' );
 			$enabled           = false;
 		}
 
@@ -406,7 +411,7 @@ final class WidgetSanitizer {
 		foreach ( $list as $i => $ref ) {
 			$id = Sanitize::int( is_array( $ref ) ? ( $ref['id'] ?? null ) : $ref, 1, PHP_INT_MAX );
 			if ( null === $id || ! ( $this->action_exists )( $id ) ) {
-				$errors[ "actions.{$i}" ] = __( 'This action no longer exists. Remove it from the widget.', 'bigloop-call-button' );
+				$errors[ "actions.{$i}" ] = __( 'This action no longer exists. Remove it from the widget.', 'bigloop-call-button-contact-bar' );
 				continue;
 			}
 			if ( isset( $seen[ $id ] ) ) {
@@ -415,12 +420,12 @@ final class WidgetSanitizer {
 			$seen[ $id ] = true;
 			$label       = Sanitize::text( is_array( $ref ) ? ( $ref['label'] ?? '' ) : '', 60 );
 			if ( null === $label ) {
-				$errors[ "actions.{$i}.label" ] = __( 'Use 60 characters or fewer.', 'bigloop-call-button' );
+				$errors[ "actions.{$i}.label" ] = __( 'Use 60 characters or fewer.', 'bigloop-call-button-contact-bar' );
 				$label                          = '';
 			}
 			$when = Sanitize::enum( is_array( $ref ) ? ( $ref['when'] ?? 'always' ) : 'always', array( 'always', 'open', 'closed' ) );
 			if ( null === $when ) {
-				$errors[ "actions.{$i}.when" ] = __( 'Choose when this action is shown.', 'bigloop-call-button' );
+				$errors[ "actions.{$i}.when" ] = __( 'Choose when this action is shown.', 'bigloop-call-button-contact-bar' );
 				$when                          = 'always';
 			}
 			$config['actions'][] = array(
@@ -433,15 +438,15 @@ final class WidgetSanitizer {
 		// Schedule reference.
 		$schedule_id = Sanitize::int( $raw['schedule']['schedule_id'] ?? 0, 0, PHP_INT_MAX );
 		if ( null === $schedule_id ) {
-			$errors['schedule.schedule_id'] = __( 'Choose a schedule.', 'bigloop-call-button' );
+			$errors['schedule.schedule_id'] = __( 'Choose a schedule.', 'bigloop-call-button-contact-bar' );
 			$schedule_id                    = 0;
 		} elseif ( $schedule_id && $this->schedule_exists && ! ( $this->schedule_exists )( $schedule_id ) ) {
-			$errors['schedule.schedule_id'] = __( 'This schedule no longer exists. Choose another one.', 'bigloop-call-button' );
+			$errors['schedule.schedule_id'] = __( 'This schedule no longer exists. Choose another one.', 'bigloop-call-button-contact-bar' );
 			$schedule_id                    = 0;
 		}
 		$config['schedule']['schedule_id'] = $schedule_id;
 		if ( $config['schedule']['enabled'] && ! $schedule_id ) {
-			$errors['schedule.schedule_id'] = __( 'Choose which schedule this widget follows.', 'bigloop-call-button' );
+			$errors['schedule.schedule_id'] = __( 'Choose which schedule this widget follows.', 'bigloop-call-button-contact-bar' );
 		}
 
 		// Display rules.
@@ -452,10 +457,10 @@ final class WidgetSanitizer {
 		}
 
 		if ( 'button' === $type && count( $config['actions'] ) > 1 ) {
-			$errors['actions'] = __( 'A single button opens one action. Choose "Expandable menu" or "Contact bar" to show several.', 'bigloop-call-button' );
+			$errors['actions'] = __( 'A single button opens one action. Choose "Expandable menu" or "Contact bar" to show several.', 'bigloop-call-button-contact-bar' );
 		}
 		if ( $enabled && ! $config['actions'] ) {
-			$errors['actions'] = __( 'Add at least one action before enabling this widget.', 'bigloop-call-button' );
+			$errors['actions'] = __( 'Add at least one action before enabling this widget.', 'bigloop-call-button-contact-bar' );
 		}
 
 		// Back-compat: schema-1 clients send appearance.pulse; schema 2 uses effects.attention.
@@ -591,21 +596,21 @@ final class WidgetSanitizer {
 		switch ( $rule[0] ) {
 			case 'text':
 				/* translators: %d: max characters */
-				return sprintf( __( 'Use %d characters or fewer.', 'bigloop-call-button' ), (int) $rule[1] );
+				return sprintf( __( 'Use %d characters or fewer.', 'bigloop-call-button-contact-bar' ), (int) $rule[1] );
 			case 'font':
-				return __( 'Enter a font family name only, e.g. Inter or Open Sans.', 'bigloop-call-button' );
+				return __( 'Enter a font family name only, e.g. Inter or Open Sans.', 'bigloop-call-button-contact-bar' );
 			case 'int':
 			case 'intn':
 				/* translators: 1: minimum, 2: maximum */
-				return sprintf( __( 'Enter a whole number between %1$d and %2$d.', 'bigloop-call-button' ), (int) $rule[1], (int) $rule[2] );
+				return sprintf( __( 'Enter a whole number between %1$d and %2$d.', 'bigloop-call-button-contact-bar' ), (int) $rule[1], (int) $rule[2] );
 			case 'color':
-				return __( 'Use a hex colour such as #1a73e8.', 'bigloop-call-button' );
+				return __( 'Use a hex colour such as #1a73e8.', 'bigloop-call-button-contact-bar' );
 			case 'icon':
-				return __( 'Choose an icon from the library.', 'bigloop-call-button' );
+				return __( 'Choose an icon from the library.', 'bigloop-call-button-contact-bar' );
 			case 'enum':
-				return __( 'Choose one of the available options.', 'bigloop-call-button' );
+				return __( 'Choose one of the available options.', 'bigloop-call-button-contact-bar' );
 			default:
-				return __( 'Invalid value.', 'bigloop-call-button' );
+				return __( 'Invalid value.', 'bigloop-call-button-contact-bar' );
 		}
 	}
 

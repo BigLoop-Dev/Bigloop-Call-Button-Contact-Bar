@@ -1,0 +1,3916 @@
+# Copyright (C) 2026 Bigloop
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Bigloop Call Button & Contact Bar\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bigloop-call-button-contact-bar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: bigloop-call-button-contact-bar\n"
+"Language: de_DE\n"
+"Language-Team: German\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: assets/src/admin/App.js:115 assets/src/admin/components/ProLock.js:37
+msgid "Available in Pro: see what it adds"
+msgstr "In Pro verfügbar: sieh dir an, was es bietet"
+
+#: assets/src/admin/App.js:121
+msgid "(Pro)"
+msgstr "(Pro)"
+
+#: assets/src/admin/App.js:130 assets/src/admin/components/ProLock.js:22 assets/src/admin/screens/Pro.js:542
+msgid "Pro"
+msgstr "Pro"
+
+#: assets/src/admin/App.js:28 assets/src/admin/screens/Pro.js:196
+msgid "Leads"
+msgstr "Leads"
+
+#: assets/src/admin/App.js:29
+msgid "Campaigns"
+msgstr "Kampagnen"
+
+#: assets/src/admin/App.js:91
+msgid "Dismiss notification"
+msgstr "Hinweis schließen"
+
+#: assets/src/admin/App.js:99
+msgid "Bigloop Contact sections"
+msgstr "Bereiche von Bigloop Contact"
+
+#: assets/src/admin/components/ActionEditor.js:108
+msgid "Action created."
+msgstr "Aktion erstellt."
+
+#: assets/src/admin/components/ActionEditor.js:108
+msgid "Action saved."
+msgstr "Aktion gespeichert."
+
+#: assets/src/admin/components/ActionEditor.js:123
+msgid "New contact action"
+msgstr "Neue Kontaktaktion"
+
+#: assets/src/admin/components/ActionEditor.js:123
+msgid "What should happen when a visitor taps this action?"
+msgstr "Was soll passieren, wenn ein Besucher auf diese Aktion tippt?"
+
+#: assets/src/admin/components/ActionEditor.js:123 assets/src/admin/components/ActionEditor.js:182 assets/src/admin/components/IconPicker.js:27 assets/src/admin/components/PresetsModal.js:107 assets/src/admin/screens/Schedules.js:97
+msgid "Close"
+msgstr "Schließen"
+
+#: assets/src/admin/components/ActionEditor.js:158
+msgid "Callback request"
+msgstr "Rückrufanfrage"
+
+#: assets/src/admin/components/ActionEditor.js:16
+msgid "Call, text & email"
+msgstr "Anruf, SMS und E-Mail"
+
+#: assets/src/admin/components/ActionEditor.js:160
+msgid "Visitors leave their number in a short form and you call them back."
+msgstr "Besucher hinterlassen ihre Nummer in einem kurzen Formular und du rufst sie zurück."
+
+#: assets/src/admin/components/ActionEditor.js:17
+msgid "Messaging apps"
+msgstr "Messenger-Apps"
+
+#. translators: %s: action type
+#: assets/src/admin/components/ActionEditor.js:179
+#, php-format
+msgid "New %s action"
+msgstr "Neue Aktion: %s"
+
+#: assets/src/admin/components/ActionEditor.js:179
+msgid "Edit action"
+msgstr "Aktion bearbeiten"
+
+#: assets/src/admin/components/ActionEditor.js:18
+msgid "Location"
+msgstr "Standort"
+
+#: assets/src/admin/components/ActionEditor.js:187
+msgid "Change type"
+msgstr "Typ ändern"
+
+#: assets/src/admin/components/ActionEditor.js:19
+msgid "Links & booking"
+msgstr "Links und Buchung"
+
+#: assets/src/admin/components/ActionEditor.js:191 assets/src/admin/screens/Actions.js:222 assets/src/admin/screens/Analytics.js:334 assets/src/admin/screens/Schedules.js:101 assets/src/admin/screens/Schedules.js:298 assets/src/admin/screens/Settings.js:236
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: assets/src/admin/components/ActionEditor.js:194
+msgid "Create action"
+msgstr "Aktion erstellen"
+
+#: assets/src/admin/components/ActionEditor.js:194
+msgid "Save action"
+msgstr "Aktion speichern"
+
+#: assets/src/admin/components/ActionEditor.js:207
+msgid "Destination"
+msgstr "Ziel"
+
+#: assets/src/admin/components/ActionEditor.js:228
+msgid "Link visitors will open"
+msgstr "Link, den Besucher öffnen"
+
+#: assets/src/admin/components/ActionEditor.js:234
+msgid "Test"
+msgstr "Testen"
+
+#: assets/src/admin/components/ActionEditor.js:235 assets/src/admin/screens/Help.js:19 assets/src/admin/screens/Help.js:34 assets/src/admin/screens/Overview.js:231 assets/src/admin/screens/Overview.js:237 assets/src/admin/screens/Pro.js:51
+msgid "(opens in a new tab)"
+msgstr "(öffnet in einem neuen Tab)"
+
+#: assets/src/admin/components/ActionEditor.js:240
+msgid "Fill in the required fields to see the link."
+msgstr "Fülle die Pflichtfelder aus, um den Link zu sehen."
+
+#: assets/src/admin/components/ActionEditor.js:244
+msgid "Text"
+msgstr "Text"
+
+#: assets/src/admin/components/ActionEditor.js:245
+msgid "Button label"
+msgstr "Button-Beschriftung"
+
+#: assets/src/admin/components/ActionEditor.js:245
+msgid "Shown next to the icon in menus and contact bars."
+msgstr "Wird in Menüs und Kontaktleisten neben dem Symbol angezeigt."
+
+#: assets/src/admin/components/ActionEditor.js:246
+msgid "Tooltip (optional)"
+msgstr "Tooltip (optional)"
+
+#: assets/src/admin/components/ActionEditor.js:246
+msgid "Appears on hover on desktop, e.g. \"Mon–Fri, 9am–5pm\"."
+msgstr "Erscheint auf dem Desktop beim Darüberfahren, z. B. „Mo–Fr, 9–17 Uhr“."
+
+#: assets/src/admin/components/ActionEditor.js:247
+msgid "Screen reader label (optional)"
+msgstr "Beschriftung für Screenreader (optional)"
+
+#: assets/src/admin/components/ActionEditor.js:247
+msgid "Read aloud instead of the label, e.g. \"Call our office on 555 123 4567\"."
+msgstr "Wird statt der Beschriftung vorgelesen, z. B. „Unser Büro unter 555 123 4567 anrufen“."
+
+#: assets/src/admin/components/ActionEditor.js:248
+msgid "Internal name"
+msgstr "Interner Name"
+
+#: assets/src/admin/components/ActionEditor.js:248
+msgid "Only shown in the dashboard, to tell similar actions apart."
+msgstr "Wird nur im Dashboard angezeigt, um ähnliche Aktionen zu unterscheiden."
+
+#: assets/src/admin/components/ActionEditor.js:252
+msgid "Look"
+msgstr "Aussehen"
+
+#: assets/src/admin/components/ActionEditor.js:260 assets/src/admin/screens/WidgetEditor.js:658
+msgid "Icon"
+msgstr "Symbol"
+
+#: assets/src/admin/components/ActionEditor.js:262
+msgid "Default icon"
+msgstr "Standardsymbol"
+
+#: assets/src/admin/components/ActionEditor.js:266
+msgid "Background colour"
+msgstr "Hintergrundfarbe"
+
+#: assets/src/admin/components/ActionEditor.js:266 assets/src/admin/components/ActionEditor.js:267 assets/src/admin/screens/WidgetEditor.js:270
+msgid "Reset"
+msgstr "Zurücksetzen"
+
+#: assets/src/admin/components/ActionEditor.js:267 assets/src/admin/screens/WidgetEditor.js:536
+msgid "Icon & text colour"
+msgstr "Symbol- und Textfarbe"
+
+#: assets/src/admin/components/ActionEditor.js:269
+msgid "Open in a new tab"
+msgstr "In neuem Tab öffnen"
+
+#: assets/src/admin/components/ActionEditor.js:270
+msgid "Phone, SMS and email links always open in the visitor's app."
+msgstr "Telefon-, SMS- und E-Mail-Links öffnen sich immer in der App des Besuchers."
+
+#: assets/src/admin/components/ActionEditor.js:274
+msgid "Default (yes)"
+msgstr "Standard (ja)"
+
+#: assets/src/admin/components/ActionEditor.js:274
+msgid "Default (no)"
+msgstr "Standard (nein)"
+
+#: assets/src/admin/components/ActionEditor.js:275
+msgid "Yes"
+msgstr "Ja"
+
+#: assets/src/admin/components/ActionEditor.js:276
+msgid "No"
+msgstr "Nein"
+
+#: assets/src/admin/components/ActionEditor.js:279 assets/src/admin/screens/Overview.js:151 assets/src/admin/screens/WidgetEditor.js:306 assets/src/admin/screens/Widgets.js:176
+msgid "Enabled"
+msgstr "Aktiviert"
+
+#: assets/src/admin/components/ActionEditor.js:279
+msgid "Disabled actions are hidden from every widget."
+msgstr "Deaktivierte Aktionen werden in allen Widgets ausgeblendet."
+
+#: assets/src/admin/components/AnchorPicker.js:18
+msgid "Top left"
+msgstr "Oben links"
+
+#: assets/src/admin/components/AnchorPicker.js:19
+msgid "Top right"
+msgstr "Oben rechts"
+
+#: assets/src/admin/components/AnchorPicker.js:20
+msgid "Middle left"
+msgstr "Mitte links"
+
+#: assets/src/admin/components/AnchorPicker.js:21
+msgid "Middle right"
+msgstr "Mitte rechts"
+
+#: assets/src/admin/components/AnchorPicker.js:22
+msgid "Bottom left"
+msgstr "Unten links"
+
+#: assets/src/admin/components/AnchorPicker.js:23
+msgid "Bottom centre"
+msgstr "Unten mittig"
+
+#: assets/src/admin/components/AnchorPicker.js:24
+msgid "Bottom right"
+msgstr "Unten rechts"
+
+#: assets/src/admin/components/IconPicker.js:24
+msgid "All"
+msgstr "Alle"
+
+#: assets/src/admin/components/IconPicker.js:27
+msgid "Choose an icon"
+msgstr "Symbol auswählen"
+
+#: assets/src/admin/components/IconPicker.js:33
+msgid "Search icons…"
+msgstr "Symbole suchen …"
+
+#: assets/src/admin/components/IconPicker.js:34
+msgid "Search icons"
+msgstr "Symbole suchen"
+
+#: assets/src/admin/components/IconPicker.js:47
+msgid "Use default icon"
+msgstr "Standardsymbol verwenden"
+
+#: assets/src/admin/components/IconPicker.js:51
+msgid "Categories"
+msgstr "Kategorien"
+
+#: assets/src/admin/components/IconPicker.js:58 assets/src/admin/screens/WidgetEditor.js:249
+msgid "Icons"
+msgstr "Symbole"
+
+#: assets/src/admin/components/IconPicker.js:79
+msgid "No icons match your search."
+msgstr "Keine Symbole passen zu deiner Suche."
+
+#: assets/src/admin/components/MultiPicker.js:103
+msgid "Type to search…"
+msgstr "Tippen, um zu suchen …"
+
+#: assets/src/admin/components/MultiPicker.js:103
+msgid "No matches"
+msgstr "Keine Treffer"
+
+#: assets/src/admin/components/MultiPicker.js:65
+msgid "Selected"
+msgstr "Ausgewählt"
+
+#. translators: %s: item
+#: assets/src/admin/components/MultiPicker.js:69
+#, php-format
+msgid "Remove %s"
+msgstr "%s entfernen"
+
+#: assets/src/admin/components/MultiPicker.js:82
+msgid "Search…"
+msgstr "Suchen …"
+
+#: assets/src/admin/components/PluginNotice.js:23
+msgid "Review request"
+msgstr "Bitte um Bewertung"
+
+#: assets/src/admin/components/PluginNotice.js:23
+msgid "Support the plugin"
+msgstr "Das Plugin unterstützen"
+
+#. translators: %s: number of clicks
+#: assets/src/admin/components/PluginNotice.js:30
+#, php-format
+msgid "Your contact buttons have been used %s times."
+msgstr "Deine Kontakt-Buttons wurden %s-mal genutzt."
+
+#: assets/src/admin/components/PluginNotice.js:31
+msgid "Enjoying Bigloop Contact?"
+msgstr "Gefällt dir Bigloop Contact?"
+
+#: assets/src/admin/components/PluginNotice.js:35
+msgid "If the plugin helps your business, a short review on WordPress.org helps others find it. It only takes a minute."
+msgstr "Wenn das Plugin deinem Unternehmen hilft, hilft eine kurze Bewertung auf WordPress.org anderen, es zu finden. Das dauert nur eine Minute."
+
+#: assets/src/admin/components/PluginNotice.js:36
+msgid "The free version is built and maintained by a small team. If it saves you time, you can buy us a coffee."
+msgstr "Die kostenlose Version wird von einem kleinen Team entwickelt und gepflegt. Wenn sie dir Zeit spart, kannst du uns einen Kaffee spendieren."
+
+#: assets/src/admin/components/PluginNotice.js:41 assets/src/admin/screens/Help.js:33
+msgid "Leave a review"
+msgstr "Bewertung schreiben"
+
+#: assets/src/admin/components/PluginNotice.js:41
+msgid "Buy us a coffee"
+msgstr "Spendier uns einen Kaffee"
+
+#: assets/src/admin/components/PluginNotice.js:44
+msgid "Maybe later"
+msgstr "Vielleicht später"
+
+#: assets/src/admin/components/PluginNotice.js:46 assets/src/admin/components/PluginNotice.js:46
+msgid "Don't show this again"
+msgstr "Nicht mehr anzeigen"
+
+#: assets/src/admin/components/PresetsModal.js:100
+msgid "Preset deleted."
+msgstr "Vorlage gelöscht."
+
+#: assets/src/admin/components/PresetsModal.js:104
+msgid "Built-in presets"
+msgstr "Mitgelieferte Vorlagen"
+
+#: assets/src/admin/components/PresetsModal.js:104
+msgid "Your presets"
+msgstr "Deine Vorlagen"
+
+#: assets/src/admin/components/PresetsModal.js:107
+msgid "Apply a ready-made style, then fine-tune anything. Presets change colours, shape, type and effects, never your actions or positions."
+msgstr "Wende einen fertigen Stil an und passe dann alles an. Vorlagen ändern Farben, Form, Schrift und Effekte, aber nie deine Aktionen oder Positionen."
+
+#: assets/src/admin/components/PresetsModal.js:114
+msgid "Save the current widget style below to reuse it on other widgets."
+msgstr "Speichere unten den aktuellen Widget-Stil, um ihn für andere Widgets zu verwenden."
+
+#. translators: %s: preset name
+#: assets/src/admin/components/PresetsModal.js:131
+#, php-format
+msgid "\"%s\" applied. Remember to save the widget."
+msgstr "„%s“ angewendet. Denk daran, das Widget zu speichern."
+
+#: assets/src/admin/components/PresetsModal.js:135
+msgid "Apply"
+msgstr "Anwenden"
+
+#. translators: %s: preset name
+#: assets/src/admin/components/PresetsModal.js:137 assets/src/admin/screens/Actions.js:193 assets/src/admin/screens/Schedules.js:281 assets/src/admin/screens/Widgets.js:294
+#, php-format
+msgid "Duplicate %s"
+msgstr "%s duplizieren"
+
+#. translators: %s: preset name
+#: assets/src/admin/components/PresetsModal.js:138 assets/src/admin/screens/Actions.js:196 assets/src/admin/screens/Schedules.js:284 assets/src/admin/screens/Widgets.js:297
+#, php-format
+msgid "Delete %s"
+msgstr "%s löschen"
+
+#: assets/src/admin/components/PresetsModal.js:140
+msgid "Built-in"
+msgstr "Mitgeliefert"
+
+#: assets/src/admin/components/PresetsModal.js:148
+msgid "Save this widget's current style as a preset"
+msgstr "Aktuellen Stil dieses Widgets als Vorlage speichern"
+
+#: assets/src/admin/components/PresetsModal.js:148
+msgid "Preset name"
+msgstr "Name der Vorlage"
+
+#: assets/src/admin/components/PresetsModal.js:150
+msgid "Save preset"
+msgstr "Vorlage speichern"
+
+#: assets/src/admin/components/PresetsModal.js:76
+msgid "Preset saved."
+msgstr "Vorlage gespeichert."
+
+#: assets/src/admin/components/PresetsModal.js:92
+msgid "Preset duplicated."
+msgstr "Vorlage dupliziert."
+
+#: assets/src/admin/components/PreviewPanel.js:14 assets/src/admin/lib/labels.js:27 assets/src/admin/screens/Analytics.js:266 assets/src/admin/screens/WidgetEditor.js:751 assets/src/admin/screens/WidgetEditor.js:844 assets/src/admin/screens/Widgets.js:44
+msgid "Desktop"
+msgstr "Desktop"
+
+#: assets/src/admin/components/PreviewPanel.js:15 assets/src/admin/lib/labels.js:28 assets/src/admin/screens/Analytics.js:265 assets/src/admin/screens/WidgetEditor.js:752 assets/src/admin/screens/WidgetEditor.js:845 assets/src/admin/screens/Widgets.js:45
+msgid "Tablet"
+msgstr "Tablet"
+
+#: assets/src/admin/components/PreviewPanel.js:151
+msgid "Preview device"
+msgstr "Vorschaugerät"
+
+#: assets/src/admin/components/PreviewPanel.js:16 assets/src/admin/lib/labels.js:29 assets/src/admin/screens/Analytics.js:264 assets/src/admin/screens/WidgetEditor.js:753 assets/src/admin/screens/WidgetEditor.js:846 assets/src/admin/screens/Widgets.js:46
+msgid "Mobile"
+msgstr "Mobil"
+
+#: assets/src/admin/components/PreviewPanel.js:161 assets/src/admin/components/PreviewPanel.js:163
+msgid "Show the menu open"
+msgstr "Menü geöffnet anzeigen"
+
+#: assets/src/admin/components/PreviewPanel.js:166
+msgid "Dark background"
+msgstr "Dunkler Hintergrund"
+
+#: assets/src/admin/components/PreviewPanel.js:166
+msgid "Light background"
+msgstr "Heller Hintergrund"
+
+#: assets/src/admin/components/PreviewPanel.js:168
+msgid "Toggle background"
+msgstr "Hintergrund wechseln"
+
+#: assets/src/admin/components/PreviewPanel.js:170 assets/src/admin/components/PreviewPanel.js:172
+msgid "Replay entrance animation"
+msgstr "Einblendanimation erneut abspielen"
+
+#: assets/src/admin/components/PreviewPanel.js:175
+msgid "Preview"
+msgstr "Vorschau"
+
+#. translators: %s: device
+#: assets/src/admin/components/PreviewPanel.js:180
+#, php-format
+msgid "Widget preview (%s)"
+msgstr "Widget-Vorschau (%s)"
+
+#: assets/src/admin/components/PreviewPanel.js:187
+msgid "Add at least one enabled action to see the widget."
+msgstr "Füge mindestens eine aktivierte Aktion hinzu, um das Widget zu sehen."
+
+#: assets/src/admin/components/PreviewPanel.js:191
+msgid "Updating preview"
+msgstr "Vorschau wird aktualisiert"
+
+#. translators: 1: device, 2: width
+#: assets/src/admin/components/PreviewPanel.js:196
+#, php-format
+msgid "%1$s · %2$dpx wide · Links are disabled in the preview."
+msgstr "%1$s · %2$dpx breit · Links sind in der Vorschau deaktiviert."
+
+#. translators: %s: link
+#: assets/src/admin/components/PreviewPanel.js:92
+#, php-format
+msgid "Preview only: this would open %s"
+msgstr "Nur Vorschau: Hier würde %s geöffnet"
+
+#: assets/src/admin/components/ProLock.js:79 assets/src/admin/screens/Overview.js:214 assets/src/admin/screens/WidgetEditor.js:987
+msgid "See what Pro adds"
+msgstr "Sieh dir an, was Pro bietet"
+
+#: assets/src/admin/components/Responsive.js:32
+msgid "Customised for this device"
+msgstr "Für dieses Gerät angepasst"
+
+#. translators: 1: value, 2: unit
+#: assets/src/admin/components/Responsive.js:43
+#, php-format
+msgid "Inherits %1$s%2$s from the larger screen. Type to override."
+msgstr "Übernimmt %1$s%2$s vom größeren Bildschirm. Zum Überschreiben einen Wert eingeben."
+
+#: assets/src/admin/components/Responsive.js:49
+msgid "Use larger-screen value"
+msgstr "Wert des größeren Bildschirms verwenden"
+
+#: assets/src/admin/components/RuleBuilder.js:102
+msgid "Search terms…"
+msgstr "Begriffe suchen …"
+
+#: assets/src/admin/components/RuleBuilder.js:114
+msgid "Parameter"
+msgstr "Parameter"
+
+#: assets/src/admin/components/RuleBuilder.js:115
+msgid "Value"
+msgstr "Wert"
+
+#: assets/src/admin/components/RuleBuilder.js:142
+msgid "Loading conditions…"
+msgstr "Bedingungen werden geladen …"
+
+#: assets/src/admin/components/RuleBuilder.js:157
+msgid "Shown on every page of your site."
+msgstr "Wird auf jeder Seite deiner Website angezeigt."
+
+#: assets/src/admin/components/RuleBuilder.js:160
+msgid "Show this widget when"
+msgstr "Dieses Widget anzeigen, wenn"
+
+#: assets/src/admin/components/RuleBuilder.js:164
+msgid "all conditions match"
+msgstr "alle Bedingungen zutreffen"
+
+#: assets/src/admin/components/RuleBuilder.js:165
+msgid "any condition matches"
+msgstr "eine beliebige Bedingung zutrifft"
+
+#: assets/src/admin/components/RuleBuilder.js:175
+msgid "or"
+msgstr "oder"
+
+#: assets/src/admin/components/RuleBuilder.js:175
+msgid "and"
+msgstr "und"
+
+#. translators: %d: rule number
+#: assets/src/admin/components/RuleBuilder.js:180
+#, php-format
+msgid "Condition %d"
+msgstr "Bedingung %d"
+
+#: assets/src/admin/components/RuleBuilder.js:193
+msgid "unavailable"
+msgstr "nicht verfügbar"
+
+#: assets/src/admin/components/RuleBuilder.js:200
+msgid "Operator"
+msgstr "Operator"
+
+#. translators: %d: rule number
+#: assets/src/admin/components/RuleBuilder.js:208
+#, php-format
+msgid "Remove condition %d"
+msgstr "Bedingung %d entfernen"
+
+#: assets/src/admin/components/RuleBuilder.js:214
+msgid "This condition is not available on this site."
+msgstr "Diese Bedingung ist auf dieser Website nicht verfügbar."
+
+#: assets/src/admin/components/RuleBuilder.js:223
+msgid "Add condition"
+msgstr "Bedingung hinzufügen"
+
+#: assets/src/admin/components/RuleBuilder.js:223
+msgid "Only show on certain pages…"
+msgstr "Nur auf bestimmten Seiten anzeigen …"
+
+#: assets/src/admin/components/RuleBuilder.js:28
+msgid "Front page"
+msgstr "Startseite"
+
+#: assets/src/admin/components/RuleBuilder.js:29
+msgid "Blog / posts page"
+msgstr "Blog-/Beitragsseite"
+
+#: assets/src/admin/components/RuleBuilder.js:30
+msgid "Search results"
+msgstr "Suchergebnisse"
+
+#: assets/src/admin/components/RuleBuilder.js:31
+msgid "404 not found"
+msgstr "404 – nicht gefunden"
+
+#: assets/src/admin/components/RuleBuilder.js:32
+msgid "Any archive"
+msgstr "Beliebiges Archiv"
+
+#: assets/src/admin/components/RuleBuilder.js:33
+msgid "logged in"
+msgstr "angemeldet"
+
+#: assets/src/admin/components/RuleBuilder.js:34
+msgid "logged out"
+msgstr "abgemeldet"
+
+#: assets/src/admin/components/RuleBuilder.js:35
+msgid "Shop"
+msgstr "Shop"
+
+#: assets/src/admin/components/RuleBuilder.js:36
+msgid "Any product page"
+msgstr "Beliebige Produktseite"
+
+#: assets/src/admin/components/RuleBuilder.js:37
+msgid "Cart"
+msgstr "Warenkorb"
+
+#: assets/src/admin/components/RuleBuilder.js:38
+msgid "Checkout"
+msgstr "Kasse"
+
+#: assets/src/admin/components/RuleBuilder.js:39
+msgid "My account"
+msgstr "Mein Konto"
+
+#: assets/src/admin/components/RuleBuilder.js:67
+msgid "Search by title…"
+msgstr "Nach Titel suchen …"
+
+#: assets/src/admin/components/RuleBuilder.js:74
+msgid "Choose post types…"
+msgstr "Inhaltstypen auswählen …"
+
+#: assets/src/admin/components/RuleBuilder.js:77
+msgid "Choose languages…"
+msgstr "Sprachen auswählen …"
+
+#: assets/src/admin/components/RuleBuilder.js:80
+msgid "Search countries…"
+msgstr "Länder suchen …"
+
+#: assets/src/admin/components/RuleBuilder.js:88
+msgid "Taxonomy"
+msgstr "Taxonomie"
+
+#: assets/src/admin/components/RuleBuilder.js:89
+msgid "Choose…"
+msgstr "Auswählen …"
+
+#: assets/src/admin/lib/labels.js:19
+msgid "Custom action"
+msgstr "Eigene Aktion"
+
+#: assets/src/admin/lib/labels.js:30
+msgid "Unknown device"
+msgstr "Unbekanntes Gerät"
+
+#: assets/src/admin/screens/Actions.js:103
+msgid "Your reusable contact actions. Add them to any widget; edit an action once and every widget using it updates."
+msgstr "Deine wiederverwendbaren Kontaktaktionen. Füge sie zu beliebigen Widgets hinzu; bearbeite eine Aktion einmal und jedes Widget, das sie nutzt, wird aktualisiert."
+
+#: assets/src/admin/screens/Actions.js:106
+msgid "New action"
+msgstr "Neue Aktion"
+
+#: assets/src/admin/screens/Actions.js:112
+msgid "Actions could not be loaded."
+msgstr "Aktionen konnten nicht geladen werden."
+
+#: assets/src/admin/screens/Actions.js:112 assets/src/admin/screens/Analytics.js:232 assets/src/admin/screens/Overview.js:65 assets/src/admin/screens/Schedules.js:243 assets/src/admin/screens/Settings.js:77 assets/src/admin/screens/WidgetEditor.js:211
+msgid "Try again"
+msgstr "Erneut versuchen"
+
+#: assets/src/admin/screens/Actions.js:122
+msgid "Search actions"
+msgstr "Aktionen suchen"
+
+#: assets/src/admin/screens/Actions.js:123
+msgid "Search actions…"
+msgstr "Aktionen suchen …"
+
+#: assets/src/admin/screens/Actions.js:126 assets/src/admin/screens/Widgets.js:164
+msgid "Filter by type"
+msgstr "Nach Typ filtern"
+
+#: assets/src/admin/screens/Actions.js:128 assets/src/admin/screens/Widgets.js:166
+msgid "All types"
+msgstr "Alle Typen"
+
+#. translators: %d: number of actions
+#: assets/src/admin/screens/Actions.js:137
+#, php-format
+msgid "%d action"
+msgid_plural "%d actions"
+msgstr[0] "%d Aktion"
+msgstr[1] "%d Aktionen"
+
+#: assets/src/admin/screens/Actions.js:153
+msgid "No contact actions yet"
+msgstr "Noch keine Kontaktaktionen"
+
+#: assets/src/admin/screens/Actions.js:156
+msgid "Create your first action"
+msgstr "Erstelle deine erste Aktion"
+
+#: assets/src/admin/screens/Actions.js:160
+msgid "An action is one way to reach you: a phone number, a WhatsApp chat, an email address, your location or a booking link."
+msgstr "Eine Aktion ist ein Weg, dich zu erreichen: eine Telefonnummer, ein WhatsApp-Chat, eine E-Mail-Adresse, dein Standort oder ein Buchungslink."
+
+#: assets/src/admin/screens/Actions.js:175
+msgid "Needs attention"
+msgstr "Erfordert Aufmerksamkeit"
+
+#. translators: %d: number of widgets
+#: assets/src/admin/screens/Actions.js:180
+#, php-format
+msgid "Used in %d widget"
+msgid_plural "Used in %d widgets"
+msgstr[0] "In %d Widget verwendet"
+msgstr[1] "In %d Widgets verwendet"
+
+#: assets/src/admin/screens/Actions.js:181 assets/src/admin/screens/Schedules.js:274
+msgid "Not used yet"
+msgstr "Noch nicht verwendet"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/Actions.js:184 assets/src/admin/screens/Widgets.js:270
+#, php-format
+msgid "Enable %s"
+msgstr "%s aktivieren"
+
+#: assets/src/admin/screens/Actions.js:189 assets/src/admin/screens/Schedules.js:277 assets/src/admin/screens/Widgets.js:287
+msgid "Edit"
+msgstr "Bearbeiten"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/Actions.js:190 assets/src/admin/screens/Schedules.js:278 assets/src/admin/screens/Widgets.js:288
+#, php-format
+msgid "Edit %s"
+msgstr "%s bearbeiten"
+
+#: assets/src/admin/screens/Actions.js:192 assets/src/admin/screens/Schedules.js:280 assets/src/admin/screens/Widgets.js:293
+msgid "Duplicate"
+msgstr "Duplizieren"
+
+#: assets/src/admin/screens/Actions.js:195 assets/src/admin/screens/Schedules.js:283 assets/src/admin/screens/Widgets.js:296
+msgid "Delete"
+msgstr "Löschen"
+
+#: assets/src/admin/screens/Actions.js:201
+msgid "No actions match your filters."
+msgstr "Keine Aktionen passen zu deinen Filtern."
+
+#. translators: %s: action name
+#: assets/src/admin/screens/Actions.js:210 assets/src/admin/screens/Schedules.js:295 assets/src/admin/screens/Widgets.js:334
+#, php-format
+msgid "Delete \"%s\"?"
+msgstr "„%s“ löschen?"
+
+#. translators: 1: number of widgets, 2: widget names
+#: assets/src/admin/screens/Actions.js:215
+#, php-format
+msgid "It will be removed from %1$d widget: %2$s. This cannot be undone."
+msgid_plural "It will be removed from %1$d widgets: %2$s. This cannot be undone."
+msgstr[0] "Sie wird aus %1$d Widget entfernt: %2$s. Das kann nicht rückgängig gemacht werden."
+msgstr[1] "Sie wird aus %1$d Widgets entfernt: %2$s. Das kann nicht rückgängig gemacht werden."
+
+#: assets/src/admin/screens/Actions.js:219 assets/src/admin/screens/Schedules.js:296
+msgid "This cannot be undone."
+msgstr "Das kann nicht rückgängig gemacht werden."
+
+#: assets/src/admin/screens/Actions.js:221
+msgid "Delete action"
+msgstr "Aktion löschen"
+
+#: assets/src/admin/screens/Actions.js:68
+msgid "Action enabled."
+msgstr "Aktion aktiviert."
+
+#: assets/src/admin/screens/Actions.js:68
+msgid "Action disabled. It is hidden from all widgets."
+msgstr "Aktion deaktiviert. Sie ist in allen Widgets ausgeblendet."
+
+#: assets/src/admin/screens/Actions.js:77
+msgid "Action duplicated."
+msgstr "Aktion dupliziert."
+
+#: assets/src/admin/screens/Actions.js:87
+msgid "Action deleted."
+msgstr "Aktion gelöscht."
+
+#. translators: 1: date or week, 2: number of clicks
+#: assets/src/admin/screens/Analytics.js:115
+#, php-format
+msgid "%1$s: %2$s click"
+msgid_plural "%1$s: %2$s clicks"
+msgstr[0] "%1$s: %2$s Klick"
+msgstr[1] "%1$s: %2$s Klicks"
+
+#: assets/src/admin/screens/Analytics.js:118
+msgid "Show as a table"
+msgstr "Als Tabelle anzeigen"
+
+#: assets/src/admin/screens/Analytics.js:122
+msgid "Day"
+msgstr "Tag"
+
+#: assets/src/admin/screens/Analytics.js:122
+msgid "Week"
+msgstr "Woche"
+
+#: assets/src/admin/screens/Analytics.js:123 assets/src/admin/screens/Analytics.js:238 assets/src/admin/screens/Widgets.js:229
+msgid "Clicks"
+msgstr "Klicks"
+
+#: assets/src/admin/screens/Analytics.js:196
+msgid "No clicks in the previous period"
+msgstr "Keine Klicks im vorherigen Zeitraum"
+
+#. translators: 1: percentage change with sign, 2: number of days
+#: assets/src/admin/screens/Analytics.js:200
+#, php-format
+msgid "%1$s vs the previous %2$d days"
+msgstr "%1$s im Vergleich zu den vorherigen %2$d Tagen"
+
+#: assets/src/admin/screens/Analytics.js:211
+msgid "How visitors use your contact buttons. Statistics are stored on your own site, without cookies or personal data."
+msgstr "So nutzen Besucher deine Kontakt-Buttons. Die Statistiken werden auf deiner eigenen Website gespeichert, ohne Cookies oder personenbezogene Daten."
+
+#: assets/src/admin/screens/Analytics.js:215
+msgid "Period"
+msgstr "Zeitraum"
+
+#: assets/src/admin/screens/Analytics.js:219
+msgid "12 months"
+msgstr "12 Monate"
+
+#. translators: %d: number of days
+#: assets/src/admin/screens/Analytics.js:219
+#, php-format
+msgid "%d days"
+msgstr "%d Tage"
+
+#: assets/src/admin/screens/Analytics.js:221
+msgid "Refresh"
+msgstr "Aktualisieren"
+
+#: assets/src/admin/screens/Analytics.js:227
+msgid "Click tracking is turned off"
+msgstr "Klick-Erfassung ist ausgeschaltet"
+
+#: assets/src/admin/screens/Analytics.js:227
+msgid "Open settings"
+msgstr "Einstellungen öffnen"
+
+#: assets/src/admin/screens/Analytics.js:228
+msgid "New clicks are not being recorded. Earlier statistics are still shown below."
+msgstr "Neue Klicks werden nicht erfasst. Frühere Statistiken werden weiterhin unten angezeigt."
+
+#: assets/src/admin/screens/Analytics.js:239
+msgid "Daily average"
+msgstr "Tagesdurchschnitt"
+
+#. translators: %d: number of days
+#: assets/src/admin/screens/Analytics.js:239
+#, php-format
+msgid "Over %d days"
+msgstr "In %d Tagen"
+
+#: assets/src/admin/screens/Analytics.js:240
+msgid "Most used action"
+msgstr "Meistgenutzte Aktion"
+
+#. translators: %s: number
+#: assets/src/admin/screens/Analytics.js:240
+#, php-format
+msgid "%s clicks"
+msgstr "%s Klicks"
+
+#: assets/src/admin/screens/Analytics.js:240 assets/src/admin/screens/Overview.js:114
+msgid "No clicks yet"
+msgstr "Noch keine Klicks"
+
+#: assets/src/admin/screens/Analytics.js:241
+msgid "From mobile"
+msgstr "Von Mobilgeräten"
+
+#: assets/src/admin/screens/Analytics.js:241
+msgid "Share of clicks on phones"
+msgstr "Anteil der Klicks auf Smartphones"
+
+#: assets/src/admin/screens/Analytics.js:244
+msgid "Clicks over time"
+msgstr "Klicks im Zeitverlauf"
+
+#. translators: %s: timezone
+#: assets/src/admin/screens/Analytics.js:244
+#, php-format
+msgid "Days follow your site timezone (%s)."
+msgstr "Die Tage richten sich nach der Zeitzone deiner Website (%s)."
+
+#: assets/src/admin/screens/Analytics.js:247
+msgid "No clicks in this period"
+msgstr "Keine Klicks in diesem Zeitraum"
+
+#: assets/src/admin/screens/Analytics.js:248
+msgid "Clicks appear here as soon as visitors use your contact buttons. Your own clicks are not counted while you are logged in as an administrator."
+msgstr "Klicks erscheinen hier, sobald Besucher deine Kontakt-Buttons nutzen. Deine eigenen Klicks werden nicht gezählt, solange du als Administrator angemeldet bist."
+
+#: assets/src/admin/screens/Analytics.js:256
+msgid "By action type"
+msgstr "Nach Aktionstyp"
+
+#: assets/src/admin/screens/Analytics.js:259
+msgid "By device"
+msgstr "Nach Gerät"
+
+#: assets/src/admin/screens/Analytics.js:270
+msgid "By widget"
+msgstr "Nach Widget"
+
+#. translators: %d: id
+#: assets/src/admin/screens/Analytics.js:271
+#, php-format
+msgid "Deleted widget #%d"
+msgstr "Gelöschtes Widget #%d"
+
+#: assets/src/admin/screens/Analytics.js:273
+msgid "Top actions"
+msgstr "Top-Aktionen"
+
+#. translators: %d: id
+#: assets/src/admin/screens/Analytics.js:274
+#, php-format
+msgid "Deleted action #%d"
+msgstr "Gelöschte Aktion #%d"
+
+#: assets/src/admin/screens/Analytics.js:277
+msgid "Top pages"
+msgstr "Top-Seiten"
+
+#. translators: %s: date
+#: assets/src/admin/screens/Analytics.js:278
+#, php-format
+msgid "Page details are kept for the retention period, so this list covers clicks since %s."
+msgstr "Seitendetails werden für die Aufbewahrungsdauer gespeichert, daher umfasst diese Liste Klicks seit %s."
+
+#. translators: %d: id
+#: assets/src/admin/screens/Analytics.js:286
+#, php-format
+msgid "Page #%d"
+msgstr "Seite #%d"
+
+#. translators: %d: id
+#: assets/src/admin/screens/Analytics.js:289
+#, php-format
+msgid "Deleted page #%d"
+msgstr "Gelöschte Seite #%d"
+
+#: assets/src/admin/screens/Analytics.js:296
+msgid "Clicks on archive pages and the home page of a blog are not linked to a page."
+msgstr "Klicks auf Archivseiten und auf der Startseite eines Blogs werden keiner Seite zugeordnet."
+
+#: assets/src/admin/screens/Analytics.js:305
+msgid "Where your calls come from"
+msgstr "Woher deine Anrufe kommen"
+
+#: assets/src/admin/screens/Analytics.js:306
+msgid "See which campaigns, search engines, social networks and websites bring the visitors who call, message and request callbacks."
+msgstr "Sieh, welche Kampagnen, Suchmaschinen, sozialen Netzwerke und Websites die Besucher bringen, die anrufen, schreiben und Rückrufe anfordern."
+
+#: assets/src/admin/screens/Analytics.js:322
+msgid "Each click stores the widget, the action, the device type (desktop, tablet or mobile), the page and the time. No IP addresses, cookies, browser details or personal data are stored, so no consent banner is needed for these statistics."
+msgstr "Jeder Klick speichert das Widget, die Aktion, den Gerätetyp (Desktop, Tablet oder Mobil), die Seite und die Uhrzeit. Es werden keine IP-Adressen, Cookies, Browserdetails oder personenbezogenen Daten gespeichert, daher ist für diese Statistiken kein Einwilligungsbanner nötig."
+
+#: assets/src/admin/screens/Analytics.js:324
+msgid "Delete all statistics"
+msgstr "Alle Statistiken löschen"
+
+#: assets/src/admin/screens/Analytics.js:331
+msgid "Delete all statistics?"
+msgstr "Alle Statistiken löschen?"
+
+#: assets/src/admin/screens/Analytics.js:332
+msgid "All recorded clicks will be permanently deleted. Widgets and settings are not affected."
+msgstr "Alle erfassten Klicks werden dauerhaft gelöscht. Widgets und Einstellungen sind nicht betroffen."
+
+#: assets/src/admin/screens/Analytics.js:333
+msgid "Delete statistics"
+msgstr "Statistiken löschen"
+
+#: assets/src/admin/screens/Analytics.js:341
+msgid "Statistics deleted."
+msgstr "Statistiken gelöscht."
+
+#. translators: 1: first day, 2: last day
+#: assets/src/admin/screens/Analytics.js:53
+#, php-format
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+#: assets/src/admin/screens/Analytics.js:86
+msgid "Clicks over time. The table below lists the same numbers."
+msgstr "Klicks im Zeitverlauf. Die Tabelle unten enthält dieselben Zahlen."
+
+#: assets/src/admin/screens/Help.js:11
+msgid "Answers, support and developer resources."
+msgstr "Antworten, Support und Ressourcen für Entwickler."
+
+#: assets/src/admin/screens/Help.js:14
+msgid "Get support"
+msgstr "Support erhalten"
+
+#: assets/src/admin/screens/Help.js:15
+msgid "Questions or problems? Ask in the support forum. Please include your WordPress and PHP versions from the Overview → System card."
+msgstr "Fragen oder Probleme? Frag im Support-Forum. Gib bitte deine WordPress- und PHP-Versionen aus der Karte Übersicht → System an."
+
+#: assets/src/admin/screens/Help.js:18
+msgid "Open the support forum"
+msgstr "Support-Forum öffnen"
+
+#: assets/src/admin/screens/Help.js:23
+msgid "Your privacy"
+msgstr "Deine Privatsphäre"
+
+#: assets/src/admin/screens/Help.js:24
+msgid "This plugin makes no requests to external servers, sends nothing to Bigloop, and sets no cookies. Statistics are stored in your own database."
+msgstr "Dieses Plugin stellt keine Anfragen an externe Server, sendet nichts an Bigloop und setzt keine Cookies. Die Statistiken werden in deiner eigenen Datenbank gespeichert."
+
+#: assets/src/admin/screens/Help.js:26
+msgid "No account required"
+msgstr "Kein Konto erforderlich"
+
+#: assets/src/admin/screens/Help.js:29
+msgid "Enjoying the plugin?"
+msgstr "Gefällt dir das Plugin?"
+
+#: assets/src/admin/screens/Help.js:30
+msgid "An honest review on WordPress.org helps other site owners find the plugin and helps us improve it."
+msgstr "Eine ehrliche Bewertung auf WordPress.org hilft anderen Website-Betreibern, das Plugin zu finden, und hilft uns, es zu verbessern."
+
+#: assets/src/admin/screens/Help.js:40
+msgid "For developers"
+msgstr "Für Entwickler"
+
+#: assets/src/admin/screens/Help.js:40
+msgid "Extend the plugin through its versioned public API. Avoid calling internal classes directly."
+msgstr "Erweitere das Plugin über seine versionierte öffentliche API. Rufe interne Klassen nicht direkt auf."
+
+#: assets/src/admin/screens/Help.js:53
+msgid "Public API version:"
+msgstr "Version der öffentlichen API:"
+
+#: assets/src/admin/screens/Help.js:53
+msgid "REST namespace:"
+msgstr "REST-Namensraum:"
+
+#: assets/src/admin/screens/Help.js:56
+msgid "Your own scripts can listen for the \"bigloop:contact-click\" event on document. All hooks, filters and REST routes are listed in docs/developers.md inside the plugin folder."
+msgstr "Eigene Skripte können auf das Ereignis „bigloop:contact-click“ auf document hören. Alle Hooks, Filter und REST-Routen stehen in docs/developers.md im Plugin-Ordner."
+
+#: assets/src/admin/screens/Overview.js:102
+msgid "Total clicks"
+msgstr "Klicks insgesamt"
+
+#. translators: %s: number of clicks
+#: assets/src/admin/screens/Overview.js:104
+#, php-format
+msgid "%s in the last 30 days"
+msgstr "%s in den letzten 30 Tagen"
+
+#: assets/src/admin/screens/Overview.js:112
+msgid "Most popular action"
+msgstr "Beliebteste Aktion"
+
+#. translators: %s: number of clicks
+#: assets/src/admin/screens/Overview.js:114
+#, php-format
+msgid "%s clicks · last 30 days"
+msgstr "%s Klicks · letzte 30 Tage"
+
+#: assets/src/admin/screens/Overview.js:122
+msgid "Widget status"
+msgstr "Widget-Status"
+
+#: assets/src/admin/screens/Overview.js:123
+msgid "Floating buttons, menus and contact bars on your site."
+msgstr "Schwebende Buttons, Menüs und Kontaktleisten auf deiner Website."
+
+#: assets/src/admin/screens/Overview.js:127
+msgid "View all"
+msgstr "Alle ansehen"
+
+#: assets/src/admin/screens/Overview.js:137 assets/src/admin/screens/Widgets.js:210
+msgid "No contact widgets yet"
+msgstr "Noch keine Kontakt-Widgets"
+
+#: assets/src/admin/screens/Overview.js:140 assets/src/admin/screens/Widgets.js:213
+msgid "Create your first widget"
+msgstr "Erstelle dein erstes Widget"
+
+#: assets/src/admin/screens/Overview.js:144
+msgid "Create a call button, a WhatsApp button or a full contact bar. Each widget can have as many actions as you like."
+msgstr "Erstelle einen Anruf-Button, einen WhatsApp-Button oder eine komplette Kontaktleiste. Jedes Widget kann beliebig viele Aktionen haben."
+
+#: assets/src/admin/screens/Overview.js:157 assets/src/admin/screens/WidgetEditor.js:295 assets/src/admin/screens/Widgets.js:177
+msgid "Disabled"
+msgstr "Deaktiviert"
+
+#: assets/src/admin/screens/Overview.js:165
+msgid "Recent activity"
+msgstr "Letzte Aktivitäten"
+
+#: assets/src/admin/screens/Overview.js:165
+msgid "The latest visitor clicks on your contact actions."
+msgstr "Die neuesten Klicks von Besuchern auf deine Kontaktaktionen."
+
+#: assets/src/admin/screens/Overview.js:174
+msgid "No clicks recorded yet"
+msgstr "Noch keine Klicks erfasst"
+
+#: assets/src/admin/screens/Overview.js:175
+msgid "Clicks appear here once a widget is live. Analytics are stored on your own site only."
+msgstr "Klicks erscheinen hier, sobald ein Widget live ist. Analysen werden nur auf deiner eigenen Website gespeichert."
+
+#: assets/src/admin/screens/Overview.js:197
+msgid "Your edition"
+msgstr "Deine Edition"
+
+#: assets/src/admin/screens/Overview.js:201
+msgid "Free · Active"
+msgstr "Kostenlos · Aktiv"
+
+#: assets/src/admin/screens/Overview.js:204
+msgid "Pro add-on"
+msgstr "Pro-Erweiterung"
+
+#: assets/src/admin/screens/Overview.js:205
+msgid "Active"
+msgstr "Aktiv"
+
+#: assets/src/admin/screens/Overview.js:205
+msgid "Not installed"
+msgstr "Nicht installiert"
+
+#: assets/src/admin/screens/Overview.js:207
+msgid "Every Free feature works without an account or licence key."
+msgstr "Alle kostenlosen Funktionen arbeiten ohne Konto oder Lizenzschlüssel."
+
+#: assets/src/admin/screens/Overview.js:211
+msgid "Pro adds callback forms with a lead inbox, campaign tracking, and the Sunflower and Full screen menus."
+msgstr "Pro fügt Rückrufformulare mit Lead-Posteingang, Kampagnen-Tracking sowie die Menüs Sonnenblume und Vollbild hinzu."
+
+#: assets/src/admin/screens/Overview.js:221
+msgid "Resources"
+msgstr "Ressourcen"
+
+#: assets/src/admin/screens/Overview.js:225
+msgid "Help & getting started"
+msgstr "Hilfe und erste Schritte"
+
+#: assets/src/admin/screens/Overview.js:230
+msgid "Support forum"
+msgstr "Support-Forum"
+
+#: assets/src/admin/screens/Overview.js:244
+msgid "System"
+msgstr "System"
+
+#: assets/src/admin/screens/Overview.js:246
+msgid "Plugin"
+msgstr "Plugin"
+
+#: assets/src/admin/screens/Overview.js:248
+msgid "Database schema"
+msgstr "Datenbankschema"
+
+#: assets/src/admin/screens/Overview.js:251
+msgid "Up to date"
+msgstr "Aktuell"
+
+#: assets/src/admin/screens/Overview.js:251
+msgid "Update pending"
+msgstr "Aktualisierung ausstehend"
+
+#. translators: %s: user display name
+#: assets/src/admin/screens/Overview.js:39
+#, php-format
+msgid "Welcome, %s"
+msgstr "Willkommen, %s"
+
+#: assets/src/admin/screens/Overview.js:40
+msgid "Welcome"
+msgstr "Willkommen"
+
+#: assets/src/admin/screens/Overview.js:43
+msgid "Help visitors reach you in one tap. Build floating buttons, expandable contact menus and sticky contact bars, with no account, no limits, and your data staying on your site."
+msgstr "Hilf Besuchern, dich mit einem Tipp zu erreichen. Erstelle schwebende Buttons, ausklappbare Kontaktmenüs und fixierte Kontaktleisten – ohne Konto, ohne Limits, und deine Daten bleiben auf deiner Website."
+
+#: assets/src/admin/screens/Overview.js:48 assets/src/admin/screens/WidgetEditor.js:294 assets/src/admin/screens/WidgetEditor.js:312 assets/src/admin/screens/Widgets.js:144
+msgid "Create widget"
+msgstr "Widget erstellen"
+
+#: assets/src/admin/screens/Overview.js:51
+msgid "Manage widgets"
+msgstr "Widgets verwalten"
+
+#: assets/src/admin/screens/Overview.js:62
+msgid "The dashboard could not load."
+msgstr "Das Dashboard konnte nicht geladen werden."
+
+#: assets/src/admin/screens/Overview.js:74
+msgid "Database update needs attention"
+msgstr "Datenbank-Aktualisierung erfordert Aufmerksamkeit"
+
+#. translators: 1: schema version, 2: database error
+#: assets/src/admin/screens/Overview.js:77
+#, php-format
+msgid "Updating the database to schema version %1$d failed: %2$s. Deactivate and reactivate the plugin to retry, or contact your host if the problem continues."
+msgstr "Die Aktualisierung der Datenbank auf Schemaversion %1$d ist fehlgeschlagen: %2$s. Deaktiviere das Plugin und aktiviere es erneut, um es noch einmal zu versuchen, oder wende dich an deinen Hoster, falls das Problem bleibt."
+
+#: assets/src/admin/screens/Overview.js:89
+msgid "Active widgets"
+msgstr "Aktive Widgets"
+
+#. translators: %d: number of widgets
+#: assets/src/admin/screens/Overview.js:91
+#, php-format
+msgid "%d widget in total"
+msgid_plural "%d widgets in total"
+msgstr[0] "%d Widget insgesamt"
+msgstr[1] "%d Widgets insgesamt"
+
+#: assets/src/admin/screens/Overview.js:95
+msgid "Phone, WhatsApp, email and more"
+msgstr "Telefon, WhatsApp, E-Mail und mehr"
+
+#: assets/src/admin/screens/Planned.js:25
+msgid "This section is being built"
+msgstr "Dieser Bereich wird gerade entwickelt"
+
+#: assets/src/admin/screens/Planned.js:28
+msgid "Back to Overview"
+msgstr "Zurück zur Übersicht"
+
+#: assets/src/admin/screens/Planned.js:34
+msgid "In development"
+msgstr "In Entwicklung"
+
+#: assets/src/admin/screens/Pro.js:118
+msgid "Call us"
+msgstr "Ruf uns an"
+
+#: assets/src/admin/screens/Pro.js:121
+msgid "Book online"
+msgstr "Online buchen"
+
+#: assets/src/admin/screens/Pro.js:142
+msgid "Request a callback"
+msgstr "Rückruf anfordern"
+
+#: assets/src/admin/screens/Pro.js:145 assets/src/admin/screens/Schedules.js:112
+msgid "Name"
+msgstr "Name"
+
+#: assets/src/admin/screens/Pro.js:156
+msgid "Phone"
+msgstr "Telefon"
+
+#: assets/src/admin/screens/Pro.js:167
+msgid "Call me back"
+msgstr "Ruft mich zurück"
+
+#: assets/src/admin/screens/Pro.js:171
+msgid "Thanks! We will call you back soon."
+msgstr "Danke! Wir rufen dich bald zurück."
+
+#: assets/src/admin/screens/Pro.js:185
+msgid "New"
+msgstr "Neu"
+
+#: assets/src/admin/screens/Pro.js:190
+msgid "Contacted"
+msgstr "Kontaktiert"
+
+#: assets/src/admin/screens/Pro.js:192
+msgid "Won"
+msgstr "Gewonnen"
+
+#: assets/src/admin/screens/Pro.js:224
+msgid "Calls and leads by source"
+msgstr "Anrufe und Leads nach Quelle"
+
+#: assets/src/admin/screens/Pro.js:244 assets/src/admin/screens/WidgetEditor.js:61
+msgid "Fold"
+msgstr "Falten"
+
+#: assets/src/admin/screens/Pro.js:245 assets/src/admin/screens/WidgetEditor.js:62
+msgid "Pop"
+msgstr "Pop"
+
+#: assets/src/admin/screens/Pro.js:246 assets/src/admin/screens/WidgetEditor.js:63
+msgid "Slide"
+msgstr "Gleiten"
+
+#: assets/src/admin/screens/Pro.js:273
+msgid "Callback requests"
+msgstr "Rückrufanfragen"
+
+#: assets/src/admin/screens/Pro.js:274
+msgid "Add a \"Call me back\" button. Visitors leave their name and number in a short, accessible form, and you get an email right away. Built-in spam protection with no CAPTCHA, and it works with page caching."
+msgstr "Füge einen „Ruft mich zurück“-Button hinzu. Besucher hinterlassen Namen und Nummer in einem kurzen, barrierefreien Formular, und du bekommst sofort eine E-Mail. Eingebauter Spamschutz ohne CAPTCHA, funktioniert auch mit Seiten-Caching."
+
+#: assets/src/admin/screens/Pro.js:279
+msgid "Name, phone, email and message fields"
+msgstr "Felder für Name, Telefon, E-Mail und Nachricht"
+
+#: assets/src/admin/screens/Pro.js:283
+msgid "Instant email notification"
+msgstr "Sofortige Benachrichtigung per E-Mail"
+
+#: assets/src/admin/screens/Pro.js:284
+msgid "Spam protection without CAPTCHAs"
+msgstr "Spamschutz ohne CAPTCHAs"
+
+#: assets/src/admin/screens/Pro.js:291
+msgid "Lead inbox"
+msgstr "Lead-Posteingang"
+
+#: assets/src/admin/screens/Pro.js:292
+msgid "Every request lands in a simple inbox inside WordPress. Mark leads as contacted, qualified, won or lost, add notes, assign them to your team and export to CSV."
+msgstr "Jede Anfrage landet in einem einfachen Posteingang in WordPress. Markiere Leads als kontaktiert, qualifiziert, gewonnen oder verloren, füge Notizen hinzu, weise sie deinem Team zu und exportiere sie als CSV."
+
+#: assets/src/admin/screens/Pro.js:297
+msgid "Statuses, notes and history"
+msgstr "Status, Notizen und Verlauf"
+
+#: assets/src/admin/screens/Pro.js:298
+msgid "Assign leads to team members"
+msgstr "Leads Teammitgliedern zuweisen"
+
+#: assets/src/admin/screens/Pro.js:299
+msgid "CSV export and privacy tools"
+msgstr "CSV-Export und Datenschutz-Tools"
+
+#: assets/src/admin/screens/Pro.js:306
+msgid "Campaign tracking"
+msgstr "Kampagnen-Tracking"
+
+#: assets/src/admin/screens/Pro.js:307
+msgid "See which ads, newsletters, search engines, social networks and AI assistants bring the visitors who call, message and request callbacks. No cookies needed."
+msgstr "Sieh, welche Anzeigen, Newsletter, Suchmaschinen, sozialen Netzwerke und KI-Assistenten die Besucher bringen, die anrufen, schreiben und Rückrufe anfordern. Ganz ohne Cookies."
+
+#: assets/src/admin/screens/Pro.js:312
+msgid "UTM campaigns, sources and landing pages"
+msgstr "UTM-Kampagnen, Quellen und Landingpages"
+
+#: assets/src/admin/screens/Pro.js:316
+msgid "Clicks and leads side by side"
+msgstr "Klicks und Leads nebeneinander"
+
+#: assets/src/admin/screens/Pro.js:317
+msgid "Cookie-free"
+msgstr "Ohne Cookies"
+
+#: assets/src/admin/screens/Pro.js:324
+msgid "Sunflower menu"
+msgstr "Sonnenblumen-Menü"
+
+#: assets/src/admin/screens/Pro.js:325
+msgid "Your contact options bloom around the button in two arcs that always open toward the middle of the screen, from any corner or edge, on desktop and mobile."
+msgstr "Deine Kontaktoptionen entfalten sich in zwei Bögen um den Button, die sich immer zur Bildschirmmitte hin öffnen – aus jeder Ecke und von jedem Rand, auf Desktop und Mobilgeräten."
+
+#: assets/src/admin/screens/Pro.js:330
+msgid "Fits any corner or edge automatically"
+msgstr "Passt sich automatisch jeder Ecke und jedem Rand an"
+
+#: assets/src/admin/screens/Pro.js:334
+msgid "Labels appear on hover"
+msgstr "Beschriftungen erscheinen beim Darüberfahren"
+
+#: assets/src/admin/screens/Pro.js:335
+msgid "Blooms open, folds back in"
+msgstr "Blüht auf und faltet sich wieder zusammen"
+
+#: assets/src/admin/screens/Pro.js:342
+msgid "Full screen menu"
+msgstr "Vollbild-Menü"
+
+#: assets/src/admin/screens/Pro.js:343
+msgid "One tap blurs the page behind a frosted liquid-glass layer and shows big, easy-to-tap buttons in the middle of the screen, with a playful entrance."
+msgstr "Ein Tipp lässt die Seite hinter einer mattierten Flüssigglas-Schicht verschwimmen und zeigt große, leicht antippbare Buttons in der Bildschirmmitte – mit verspieltem Auftritt."
+
+#: assets/src/admin/screens/Pro.js:348
+msgid "Large buttons with labels"
+msgstr "Große Buttons mit Beschriftung"
+
+#: assets/src/admin/screens/Pro.js:349
+msgid "Scrolls when you have many options"
+msgstr "Scrollt, wenn du viele Optionen hast"
+
+#: assets/src/admin/screens/Pro.js:350
+msgid "Keyboard and screen-reader friendly"
+msgstr "Tastatur- und Screenreader-freundlich"
+
+#: assets/src/admin/screens/Pro.js:357
+msgid "More menu animations"
+msgstr "Mehr Menü-Animationen"
+
+#: assets/src/admin/screens/Pro.js:358
+msgid "Give the stacked menu more personality with the springy Pop and the sideways Slide, for opening and closing."
+msgstr "Gib dem gestapelten Menü mehr Persönlichkeit – mit dem federnden Pop und dem seitlichen Gleiten, beim Öffnen und Schließen."
+
+#: assets/src/admin/screens/Pro.js:363
+msgid "Pop and Slide"
+msgstr "Pop und Gleiten"
+
+#: assets/src/admin/screens/Pro.js:364
+msgid "Respects reduced motion"
+msgstr "Berücksichtigt reduzierte Bewegung"
+
+#: assets/src/admin/screens/Pro.js:392
+msgid "Floating buttons, expandable menus and contact bars"
+msgstr "Schwebende Buttons, ausklappbare Menüs und Kontaktleisten"
+
+#: assets/src/admin/screens/Pro.js:400
+msgid "Unlimited widgets and actions, full styling, squircle shapes"
+msgstr "Unbegrenzt viele Widgets und Aktionen, volle Gestaltung, Squircle-Formen"
+
+#: assets/src/admin/screens/Pro.js:408
+msgid "Scheduling, holidays and display rules"
+msgstr "Zeitpläne, Feiertage und Anzeigeregeln"
+
+#: assets/src/admin/screens/Pro.js:415
+msgid "Click analytics"
+msgstr "Klick-Analysen"
+
+#: assets/src/admin/screens/Pro.js:417
+msgid "Stack menu with the Fold animation"
+msgstr "Gestapeltes Menü mit der Animation Falten"
+
+#: assets/src/admin/screens/Pro.js:422
+msgid "Callback requests and lead inbox"
+msgstr "Rückrufanfragen und Lead-Posteingang"
+
+#: assets/src/admin/screens/Pro.js:427
+msgid "Campaign and source tracking"
+msgstr "Kampagnen- und Quellen-Tracking"
+
+#: assets/src/admin/screens/Pro.js:432
+msgid "Sunflower and Full screen menus"
+msgstr "Menüs Sonnenblume und Vollbild"
+
+#: assets/src/admin/screens/Pro.js:437
+msgid "Pop and Slide animations"
+msgstr "Animationen Pop und Gleiten"
+
+#: assets/src/admin/screens/Pro.js:442
+msgid "Automatic Pro updates and priority support"
+msgstr "Automatische Pro-Updates und bevorzugter Support"
+
+#: assets/src/admin/screens/Pro.js:457
+msgid "Bigloop Call Button Pro"
+msgstr "Bigloop Call Button Pro"
+
+#: assets/src/admin/screens/Pro.js:463
+msgid "Turn more visitors into calls and leads"
+msgstr "Mach mehr Besucher zu Anrufen und Leads"
+
+#: assets/src/admin/screens/Pro.js:469
+msgid "Pro adds callback forms with a lead inbox, shows which campaigns bring you customers, and gives your contact menu two eye-catching new layouts. The free plugin keeps working exactly as it does today."
+msgstr "Pro fügt Rückrufformulare mit Lead-Posteingang hinzu, zeigt, welche Kampagnen dir Kunden bringen, und gibt deinem Kontaktmenü zwei auffällige neue Layouts. Das kostenlose Plugin funktioniert genau so weiter wie heute."
+
+#: assets/src/admin/screens/Pro.js:48
+msgid "Get Bigloop Call Button Pro"
+msgstr "Bigloop Call Button Pro holen"
+
+#: assets/src/admin/screens/Pro.js:480
+msgid "Compare Free and Pro"
+msgstr "Kostenlos und Pro vergleichen"
+
+#: assets/src/admin/screens/Pro.js:530
+msgid "Free and Pro"
+msgstr "Kostenlos und Pro"
+
+#: assets/src/admin/screens/Pro.js:535
+msgid "Feature"
+msgstr "Funktion"
+
+#: assets/src/admin/screens/Pro.js:538
+msgid "Free"
+msgstr "Kostenlos"
+
+#: assets/src/admin/screens/Pro.js:554 assets/src/admin/screens/Pro.js:574
+msgid "Included"
+msgstr "Enthalten"
+
+#: assets/src/admin/screens/Pro.js:561
+msgid "Not included"
+msgstr "Nicht enthalten"
+
+#: assets/src/admin/screens/Pro.js:589
+msgid "Coming next to Pro: A/B testing, CRM, Slack and webhook integrations, multiple locations and dynamic numbers, white-label and scheduled email reports."
+msgstr "Demnächst in Pro: A/B-Tests, CRM, Integrationen mit Slack und Webhooks, mehrere Standorte und dynamische Nummern, White-Label und geplante E-Mail-Berichte."
+
+#: assets/src/admin/screens/Pro.js:599
+msgid "Ready for more calls and leads?"
+msgstr "Bereit für mehr Anrufe und Leads?"
+
+#: assets/src/admin/screens/Pro.js:605
+msgid "Install Pro next to the free plugin. Your widgets, actions and settings stay exactly as they are."
+msgstr "Installiere Pro neben dem kostenlosen Plugin. Deine Widgets, Aktionen und Einstellungen bleiben genau so, wie sie sind."
+
+#: assets/src/admin/screens/Schedules.js:104
+msgid "Save schedule"
+msgstr "Zeitplan speichern"
+
+#: assets/src/admin/screens/Schedules.js:104
+msgid "Create schedule"
+msgstr "Zeitplan erstellen"
+
+#: assets/src/admin/screens/Schedules.js:11
+msgid "Monday"
+msgstr "Montag"
+
+#: assets/src/admin/screens/Schedules.js:115
+msgid "Timezone"
+msgstr "Zeitzone"
+
+#. translators: %s: timezone
+#: assets/src/admin/screens/Schedules.js:118
+#, php-format
+msgid "Site timezone (%s)"
+msgstr "Zeitzone der Website (%s)"
+
+#: assets/src/admin/screens/Schedules.js:12
+msgid "Tuesday"
+msgstr "Dienstag"
+
+#: assets/src/admin/screens/Schedules.js:129
+msgid "Weekly hours"
+msgstr "Wöchentliche Zeiten"
+
+#: assets/src/admin/screens/Schedules.js:13
+msgid "Wednesday"
+msgstr "Mittwoch"
+
+#: assets/src/admin/screens/Schedules.js:139
+msgid "Copy Monday's hours to Tuesday–Friday"
+msgstr "Montagszeiten auf Dienstag–Freitag übertragen"
+
+#: assets/src/admin/screens/Schedules.js:14
+msgid "Thursday"
+msgstr "Donnerstag"
+
+#: assets/src/admin/screens/Schedules.js:141
+msgid "A closing time earlier than the opening time runs past midnight (e.g. 20:00–02:00)."
+msgstr "Eine Schließzeit vor der Öffnungszeit reicht über Mitternacht hinaus (z. B. 20:00–02:00)."
+
+#: assets/src/admin/screens/Schedules.js:143
+msgid "Holidays & closures"
+msgstr "Feiertage und Schließtage"
+
+#: assets/src/admin/screens/Schedules.js:146
+msgid "First closed day"
+msgstr "Erster Schließtag"
+
+#: assets/src/admin/screens/Schedules.js:148
+msgid "Last closed day"
+msgstr "Letzter Schließtag"
+
+#: assets/src/admin/screens/Schedules.js:149
+msgid "Label (optional)"
+msgstr "Bezeichnung (optional)"
+
+#: assets/src/admin/screens/Schedules.js:149
+msgid "Label"
+msgstr "Bezeichnung"
+
+#: assets/src/admin/screens/Schedules.js:15
+msgid "Friday"
+msgstr "Freitag"
+
+#: assets/src/admin/screens/Schedules.js:150
+msgid "Remove closure"
+msgstr "Schließzeit entfernen"
+
+#: assets/src/admin/screens/Schedules.js:155
+msgid "Add closure"
+msgstr "Schließzeit hinzufügen"
+
+#: assets/src/admin/screens/Schedules.js:158
+msgid "Special opening hours"
+msgstr "Besondere Öffnungszeiten"
+
+#: assets/src/admin/screens/Schedules.js:16
+msgid "Saturday"
+msgstr "Samstag"
+
+#: assets/src/admin/screens/Schedules.js:161
+msgid "Date"
+msgstr "Datum"
+
+#: assets/src/admin/screens/Schedules.js:163
+msgid "Remove special hours"
+msgstr "Besondere Zeiten entfernen"
+
+#: assets/src/admin/screens/Schedules.js:168
+msgid "Add special hours for a date"
+msgstr "Besondere Zeiten für ein Datum hinzufügen"
+
+#: assets/src/admin/screens/Schedules.js:17
+msgid "Sunday"
+msgstr "Sonntag"
+
+#: assets/src/admin/screens/Schedules.js:171
+msgid "Active period (optional)"
+msgstr "Gültigkeitszeitraum (optional)"
+
+#: assets/src/admin/screens/Schedules.js:173
+msgid "Starts"
+msgstr "Beginnt"
+
+#: assets/src/admin/screens/Schedules.js:175
+msgid "Ends"
+msgstr "Endet"
+
+#: assets/src/admin/screens/Schedules.js:177
+msgid "Outside this period the schedule counts as closed. Leave empty to run indefinitely."
+msgstr "Außerhalb dieses Zeitraums gilt der Zeitplan als geschlossen. Leer lassen, damit er unbegrenzt gilt."
+
+#: assets/src/admin/screens/Schedules.js:185 assets/src/admin/screens/Schedules.js:271
+msgid "Open now"
+msgstr "Jetzt geöffnet"
+
+#: assets/src/admin/screens/Schedules.js:185 assets/src/admin/screens/Schedules.js:271
+msgid "Closed now"
+msgstr "Jetzt geschlossen"
+
+#. translators: %s: date/time
+#: assets/src/admin/screens/Schedules.js:192
+#, php-format
+msgid "Closes %s"
+msgstr "Schließt %s"
+
+#. translators: %s: date/time
+#: assets/src/admin/screens/Schedules.js:192
+#, php-format
+msgid "Opens %s"
+msgstr "Öffnet %s"
+
+#: assets/src/admin/screens/Schedules.js:195
+msgid "Next 7 days"
+msgstr "Nächste 7 Tage"
+
+#: assets/src/admin/screens/Schedules.js:236
+msgid "Business hours, holidays and special opening times. Use a schedule to hide a widget after hours, or to swap actions, e.g. show WhatsApp instead of the phone when you're closed."
+msgstr "Öffnungszeiten, Feiertage und besondere Öffnungszeiten. Nutze einen Zeitplan, um ein Widget außerhalb der Öffnungszeiten auszublenden oder Aktionen zu tauschen, z. B. WhatsApp statt Telefon anzuzeigen, wenn du geschlossen hast."
+
+#: assets/src/admin/screens/Schedules.js:251 assets/src/admin/screens/WidgetEditor.js:778
+msgid "No schedules yet"
+msgstr "Noch keine Zeitpläne"
+
+#: assets/src/admin/screens/Schedules.js:251
+msgid "Create your business hours"
+msgstr "Lege deine Öffnungszeiten an"
+
+#: assets/src/admin/screens/Schedules.js:252
+msgid "Times follow your site's timezone by default, and pages stay correct even when they are cached."
+msgstr "Die Zeiten richten sich standardmäßig nach der Zeitzone deiner Website, und Seiten bleiben auch im Cache korrekt."
+
+#: assets/src/admin/screens/Schedules.js:26
+msgid "Closed"
+msgstr "Geschlossen"
+
+#: assets/src/admin/screens/Schedules.js:267
+msgid "Mon"
+msgstr "Mo"
+
+#. translators: %d: number of widgets
+#: assets/src/admin/screens/Schedules.js:274
+#, php-format
+msgid "Used by %d widget"
+msgid_plural "Used by %d widgets"
+msgstr[0] "Von %d Widget verwendet"
+msgstr[1] "Von %d Widgets verwendet"
+
+#: assets/src/admin/screens/Schedules.js:281
+msgid "Schedule duplicated."
+msgstr "Zeitplan dupliziert."
+
+#. translators: %s: widget names
+#: assets/src/admin/screens/Schedules.js:296
+#, php-format
+msgid "These widgets will stop following a schedule and show at all times: %s."
+msgstr "Diese Widgets folgen dann keinem Zeitplan mehr und werden immer angezeigt: %s."
+
+#: assets/src/admin/screens/Schedules.js:297
+msgid "Delete schedule"
+msgstr "Zeitplan löschen"
+
+#: assets/src/admin/screens/Schedules.js:306
+msgid "Schedule deleted."
+msgstr "Zeitplan gelöscht."
+
+#: assets/src/admin/screens/Schedules.js:34
+msgid "Opens"
+msgstr "Öffnet"
+
+#: assets/src/admin/screens/Schedules.js:36
+msgid "Closes"
+msgstr "Schließt"
+
+#: assets/src/admin/screens/Schedules.js:37
+msgid "Remove these hours"
+msgstr "Diese Zeiten entfernen"
+
+#: assets/src/admin/screens/Schedules.js:43
+msgid "Add hours"
+msgstr "Zeiten hinzufügen"
+
+#: assets/src/admin/screens/Schedules.js:43
+msgid "Open this day"
+msgstr "An diesem Tag geöffnet"
+
+#: assets/src/admin/screens/Schedules.js:51
+msgid "Business hours"
+msgstr "Öffnungszeiten"
+
+#: assets/src/admin/screens/Schedules.js:81
+msgid "Schedule saved."
+msgstr "Zeitplan gespeichert."
+
+#: assets/src/admin/screens/Schedules.js:81
+msgid "Schedule created."
+msgstr "Zeitplan erstellt."
+
+#: assets/src/admin/screens/Schedules.js:94
+msgid "Edit schedule"
+msgstr "Zeitplan bearbeiten"
+
+#: assets/src/admin/screens/Schedules.js:94 assets/src/admin/screens/Schedules.js:239 assets/src/admin/screens/WidgetEditor.js:791
+msgid "New schedule"
+msgstr "Neuer Zeitplan"
+
+#: assets/src/admin/screens/Settings.js:105
+msgid "Settings sections"
+msgstr "Einstellungsbereiche"
+
+#: assets/src/admin/screens/Settings.js:110
+msgid "Remove all data when the plugin is deleted"
+msgstr "Alle Daten entfernen, wenn das Plugin gelöscht wird"
+
+#: assets/src/admin/screens/Settings.js:111
+msgid "When enabled, deleting the plugin from the Plugins screen permanently removes all widgets, actions, schedules, presets, statistics and settings. Deactivating never removes data."
+msgstr "Wenn aktiviert, entfernt das Löschen des Plugins im Plugins-Bildschirm dauerhaft alle Widgets, Aktionen, Zeitpläne, Vorlagen, Statistiken und Einstellungen. Deaktivieren entfernt nie Daten."
+
+#: assets/src/admin/screens/Settings.js:120
+msgid "Record clicks"
+msgstr "Klicks erfassen"
+
+#: assets/src/admin/screens/Settings.js:121
+msgid "Counts clicks on your contact actions and stores them on this site. No cookies, IP addresses or personal data are stored."
+msgstr "Zählt Klicks auf deine Kontaktaktionen und speichert sie auf dieser Website. Es werden keine Cookies, IP-Adressen oder personenbezogenen Daten gespeichert."
+
+#: assets/src/admin/screens/Settings.js:129
+msgid "Don't count my own clicks"
+msgstr "Meine eigenen Klicks nicht zählen"
+
+#: assets/src/admin/screens/Settings.js:130
+msgid "Clicks by logged-in users who can manage Bigloop Contact are ignored."
+msgstr "Klicks von angemeldeten Benutzern, die Bigloop Contact verwalten dürfen, werden ignoriert."
+
+#: assets/src/admin/screens/Settings.js:135
+msgid "Keep detailed click records for"
+msgstr "Detaillierte Klickdaten aufbewahren für"
+
+#: assets/src/admin/screens/Settings.js:136
+msgid "Daily totals are kept indefinitely. Detailed records (used for the top pages list) are deleted after this many days."
+msgstr "Tagessummen werden unbegrenzt aufbewahrt. Detaillierte Daten (für die Liste der Top-Seiten) werden nach so vielen Tagen gelöscht."
+
+#: assets/src/admin/screens/Settings.js:137
+msgid "days"
+msgstr "Tage"
+
+#: assets/src/admin/screens/Settings.js:147
+msgid "Send click events to Google Analytics"
+msgstr "Klick-Ereignisse an Google Analytics senden"
+
+#: assets/src/admin/screens/Settings.js:148
+msgid "Off by default. When you turn this on and your site already uses Google Analytics 4 or Google Tag Manager, each click is also sent to your own Google Analytics property as an event. This plugin never loads Google scripts itself."
+msgstr "Standardmäßig aus. Wenn du das einschaltest und deine Website bereits Google Analytics 4 oder den Google Tag Manager nutzt, wird jeder Klick zusätzlich als Ereignis an deine eigene Google-Analytics-Property gesendet. Dieses Plugin lädt selbst nie Google-Skripte."
+
+#: assets/src/admin/screens/Settings.js:154
+msgid "Event name"
+msgstr "Ereignisname"
+
+#: assets/src/admin/screens/Settings.js:155
+msgid "Parameters sent with the event: widget_id, action_id, action_type and link_text."
+msgstr "Mit dem Ereignis gesendete Parameter: widget_id, action_id, action_type und link_text."
+
+#: assets/src/admin/screens/Settings.js:167
+msgid "Enable country targeting"
+msgstr "Länder-Targeting aktivieren"
+
+#: assets/src/admin/screens/Settings.js:168
+msgid "Lets display rules show or hide widgets by the visitor's country. The country is read from a header your host or CDN already adds (such as Cloudflare's). No external service is contacted and nothing is stored about visitors."
+msgstr "Ermöglicht Anzeigeregeln, Widgets je nach Land des Besuchers ein- oder auszublenden. Das Land wird aus einem Header gelesen, den dein Hoster oder CDN bereits hinzufügt (etwa der von Cloudflare). Es wird kein externer Dienst kontaktiert und nichts über Besucher gespeichert."
+
+#: assets/src/admin/screens/Settings.js:176
+msgid "Country source"
+msgstr "Quelle für das Land"
+
+#: assets/src/admin/screens/Settings.js:181
+msgid "Automatic (Cloudflare, then server header)"
+msgstr "Automatisch (Cloudflare, dann Server-Header)"
+
+#: assets/src/admin/screens/Settings.js:182
+msgid "Cloudflare (CF-IPCountry)"
+msgstr "Cloudflare (CF-IPCountry)"
+
+#: assets/src/admin/screens/Settings.js:183
+msgid "Server variable set by my host"
+msgstr "Servervariable meines Hosters"
+
+#: assets/src/admin/screens/Settings.js:188
+msgid "Server variable name"
+msgstr "Name der Servervariable"
+
+#: assets/src/admin/screens/Settings.js:189
+msgid "For example GEOIP_COUNTRY_CODE or HTTP_X_COUNTRY_CODE. The name must contain GEO or COUNTRY."
+msgstr "Zum Beispiel GEOIP_COUNTRY_CODE oder HTTP_X_COUNTRY_CODE. Der Name muss GEO oder COUNTRY enthalten."
+
+#: assets/src/admin/screens/Settings.js:195
+msgid "Visitors whose country can't be determined never match \"is one of\" rules and are never excluded by \"is not one of\" rules."
+msgstr "Besucher, deren Land nicht ermittelt werden kann, treffen nie auf „ist eines von“-Regeln zu und werden nie durch „ist keines von“-Regeln ausgeschlossen."
+
+#: assets/src/admin/screens/Settings.js:202
+msgid "Allow Editors to manage contact widgets"
+msgstr "Redakteuren erlauben, Kontakt-Widgets zu verwalten"
+
+#: assets/src/admin/screens/Settings.js:203
+msgid "Administrators always have access. When enabled, users with the Editor role can also manage widgets, settings and analytics."
+msgstr "Administratoren haben immer Zugriff. Wenn aktiviert, können auch Benutzer mit der Rolle Redakteur Widgets, Einstellungen und Analysen verwalten."
+
+#: assets/src/admin/screens/Settings.js:216
+msgid "Save settings"
+msgstr "Einstellungen speichern"
+
+#: assets/src/admin/screens/Settings.js:218
+msgid "You have unsaved changes."
+msgstr "Du hast ungespeicherte Änderungen."
+
+#: assets/src/admin/screens/Settings.js:218
+msgid "All changes saved."
+msgstr "Alle Änderungen gespeichert."
+
+#: assets/src/admin/screens/Settings.js:222
+msgid "Discard"
+msgstr "Verwerfen"
+
+#: assets/src/admin/screens/Settings.js:225 assets/src/admin/screens/WidgetEditor.js:312
+msgid "Save changes"
+msgstr "Änderungen speichern"
+
+#: assets/src/admin/screens/Settings.js:233
+msgid "Delete data on uninstall?"
+msgstr "Daten bei der Deinstallation löschen?"
+
+#: assets/src/admin/screens/Settings.js:234
+msgid "If you later delete the plugin, all widgets, statistics and settings will be permanently removed. This cannot be undone. You can turn this off again at any time before deleting."
+msgstr "Wenn du das Plugin später löschst, werden alle Widgets, Statistiken und Einstellungen dauerhaft entfernt. Das kann nicht rückgängig gemacht werden. Du kannst das vor dem Löschen jederzeit wieder ausschalten."
+
+#: assets/src/admin/screens/Settings.js:235
+msgid "Yes, enable"
+msgstr "Ja, aktivieren"
+
+#: assets/src/admin/screens/Settings.js:63
+msgid "Settings saved."
+msgstr "Einstellungen gespeichert."
+
+#: assets/src/admin/screens/Settings.js:77
+msgid "Settings could not be loaded."
+msgstr "Einstellungen konnten nicht geladen werden."
+
+#: assets/src/admin/screens/Settings.js:85
+msgid "General"
+msgstr "Allgemein"
+
+#: assets/src/admin/screens/Settings.js:87
+msgid "Access"
+msgstr "Zugriff"
+
+#: assets/src/admin/screens/Settings.js:88
+msgid "Privacy & location"
+msgstr "Datenschutz und Standort"
+
+#: assets/src/admin/screens/Settings.js:93
+msgid "Site-wide options for Bigloop Contact. Widget appearance and display rules are set per widget."
+msgstr "Website-weite Optionen für Bigloop Contact. Aussehen und Anzeigeregeln werden pro Widget festgelegt."
+
+#: assets/src/admin/screens/WidgetEditor.js:1009
+msgid "Menu layout"
+msgstr "Menü-Layout"
+
+#: assets/src/admin/screens/WidgetEditor.js:1028
+msgid "Menu animation: the Sunflower and Full screen layouts have their own opening and closing animation."
+msgstr "Menü-Animation: Die Layouts Sonnenblume und Vollbild haben eine eigene Animation zum Öffnen und Schließen."
+
+#: assets/src/admin/screens/WidgetEditor.js:1039
+msgid "Menu animation"
+msgstr "Menü-Animation"
+
+#: assets/src/admin/screens/WidgetEditor.js:1040
+msgid "How the options appear when the menu opens and leave when it closes."
+msgstr "Wie die Optionen beim Öffnen des Menüs erscheinen und beim Schließen verschwinden."
+
+#: assets/src/admin/screens/WidgetEditor.js:189
+msgid "Widget saved."
+msgstr "Widget gespeichert."
+
+#: assets/src/admin/screens/WidgetEditor.js:189
+msgid "Widget created."
+msgstr "Widget erstellt."
+
+#: assets/src/admin/screens/WidgetEditor.js:211
+msgid "The widget could not be loaded."
+msgstr "Das Widget konnte nicht geladen werden."
+
+#: assets/src/admin/screens/WidgetEditor.js:241
+msgid "has errors"
+msgstr "enthält Fehler"
+
+#: assets/src/admin/screens/WidgetEditor.js:246
+msgid "Layout"
+msgstr "Layout"
+
+#: assets/src/admin/screens/WidgetEditor.js:247
+msgid "Colors"
+msgstr "Farben"
+
+#: assets/src/admin/screens/WidgetEditor.js:248
+msgid "Typography"
+msgstr "Typografie"
+
+#: assets/src/admin/screens/WidgetEditor.js:250
+msgid "Effects"
+msgstr "Effekte"
+
+#: assets/src/admin/screens/WidgetEditor.js:251
+msgid "Position"
+msgstr "Position"
+
+#: assets/src/admin/screens/WidgetEditor.js:252
+msgid "Scheduling"
+msgstr "Zeitplanung"
+
+#: assets/src/admin/screens/WidgetEditor.js:253
+msgid "Visibility"
+msgstr "Sichtbarkeit"
+
+#: assets/src/admin/screens/WidgetEditor.js:254
+msgid "Advanced"
+msgstr "Erweitert"
+
+#. translators: %s: device name
+#: assets/src/admin/screens/WidgetEditor.js:277
+#, php-format
+msgid "Editing %s sizes. Fields left empty use the larger screen's value. Switch devices in the preview."
+msgstr "Größen für %s werden bearbeitet. Leere Felder übernehmen den Wert des größeren Bildschirms. Wechsle das Gerät in der Vorschau."
+
+#: assets/src/admin/screens/WidgetEditor.js:291
+msgid "All widgets"
+msgstr "Alle Widgets"
+
+#: assets/src/admin/screens/WidgetEditor.js:294
+msgid "Untitled widget"
+msgstr "Unbenanntes Widget"
+
+#: assets/src/admin/screens/WidgetEditor.js:295
+msgid "Live"
+msgstr "Live"
+
+#: assets/src/admin/screens/WidgetEditor.js:300
+msgid "Presets"
+msgstr "Vorlagen"
+
+#: assets/src/admin/screens/WidgetEditor.js:302
+msgid "Save first to preview on your site"
+msgstr "Zuerst speichern, um auf deiner Website eine Vorschau zu sehen"
+
+#: assets/src/admin/screens/WidgetEditor.js:303
+msgid "View on site"
+msgstr "Auf der Website ansehen"
+
+#: assets/src/admin/screens/WidgetEditor.js:318
+msgid "Please fix the highlighted fields before saving."
+msgstr "Bitte korrigiere die markierten Felder vor dem Speichern."
+
+#: assets/src/admin/screens/WidgetEditor.js:329
+msgid "Widget settings"
+msgstr "Widget-Einstellungen"
+
+#: assets/src/admin/screens/WidgetEditor.js:334
+msgid "Widget name"
+msgstr "Widget-Name"
+
+#: assets/src/admin/screens/WidgetEditor.js:334
+msgid "For your reference in the dashboard."
+msgstr "Zur Orientierung im Dashboard."
+
+#: assets/src/admin/screens/WidgetEditor.js:334
+msgid "e.g. Main contact menu"
+msgstr "z. B. Hauptkontaktmenü"
+
+#: assets/src/admin/screens/WidgetEditor.js:336
+msgid "Widget type"
+msgstr "Widget-Typ"
+
+#: assets/src/admin/screens/WidgetEditor.js:342
+msgid "One floating button for one action, e.g. \"Call us\"."
+msgstr "Ein schwebender Button für eine Aktion, z. B. „Ruf uns an“."
+
+#: assets/src/admin/screens/WidgetEditor.js:343
+msgid "A floating button that opens several contact options."
+msgstr "Ein schwebender Button, der mehrere Kontaktoptionen öffnet."
+
+#: assets/src/admin/screens/WidgetEditor.js:344
+msgid "A sticky bar across the top or bottom, ideal on mobile."
+msgstr "Eine fixierte Leiste oben oder unten, ideal für Mobilgeräte."
+
+#: assets/src/admin/screens/WidgetEditor.js:350
+msgid "Button text"
+msgstr "Button-Text"
+
+#: assets/src/admin/screens/WidgetEditor.js:350
+msgid "Button text (optional)"
+msgstr "Button-Text (optional)"
+
+#: assets/src/admin/screens/WidgetEditor.js:351
+msgid "Read by screen readers, and shown when \"Show text\" is on. Defaults to \"Contact us\"."
+msgstr "Wird von Screenreadern vorgelesen und angezeigt, wenn „Text anzeigen“ aktiv ist. Standard: „Kontakt aufnehmen“."
+
+#: assets/src/admin/screens/WidgetEditor.js:351
+msgid "Defaults to the action's label."
+msgstr "Standard ist die Beschriftung der Aktion."
+
+#: assets/src/admin/screens/WidgetEditor.js:360
+msgid "List name for screen readers"
+msgstr "Listenname für Screenreader"
+
+#: assets/src/admin/screens/WidgetEditor.js:360
+msgid "Defaults to \"Contact options\"."
+msgstr "Standard: „Kontaktmöglichkeiten“."
+
+#: assets/src/admin/screens/WidgetEditor.js:369
+msgid "A single button opens one action."
+msgstr "Ein einzelner Button öffnet eine Aktion."
+
+#: assets/src/admin/screens/WidgetEditor.js:370
+msgid "Add the contact options to show, in order. Visitors see the first one closest to the button."
+msgstr "Füge die anzuzeigenden Kontaktoptionen in der gewünschten Reihenfolge hinzu. Die erste sehen Besucher am nächsten am Button."
+
+#: assets/src/admin/screens/WidgetEditor.js:374
+msgid "No actions in this widget yet"
+msgstr "Noch keine Aktionen in diesem Widget"
+
+#: assets/src/admin/screens/WidgetEditor.js:376
+msgid "Choose from your action library below, or create a new one."
+msgstr "Wähle aus deiner Aktionsbibliothek unten oder erstelle eine neue."
+
+#: assets/src/admin/screens/WidgetEditor.js:377
+msgid "Create your first action, such as a phone number or WhatsApp chat."
+msgstr "Erstelle deine erste Aktion, etwa eine Telefonnummer oder einen WhatsApp-Chat."
+
+#: assets/src/admin/screens/WidgetEditor.js:388
+msgid "Missing action"
+msgstr "Fehlende Aktion"
+
+#: assets/src/admin/screens/WidgetEditor.js:390
+msgid "Disabled: hidden from visitors"
+msgstr "Deaktiviert: für Besucher ausgeblendet"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/WidgetEditor.js:398
+#, php-format
+msgid "Label for %s in this widget"
+msgstr "Beschriftung für %s in diesem Widget"
+
+#: assets/src/admin/screens/WidgetEditor.js:403 assets/src/admin/screens/Widgets.js:279
+msgid "Move up"
+msgstr "Nach oben"
+
+#: assets/src/admin/screens/WidgetEditor.js:404 assets/src/admin/screens/Widgets.js:282
+msgid "Move down"
+msgstr "Nach unten"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/WidgetEditor.js:405
+#, php-format
+msgid "Remove %s from this widget"
+msgstr "%s aus diesem Widget entfernen"
+
+#: assets/src/admin/screens/WidgetEditor.js:416
+msgid "Add an action from your library"
+msgstr "Aktion aus deiner Bibliothek hinzufügen"
+
+#: assets/src/admin/screens/WidgetEditor.js:427
+msgid "Add from library…"
+msgstr "Aus der Bibliothek hinzufügen …"
+
+#: assets/src/admin/screens/WidgetEditor.js:431 assets/src/block/index.js:33
+msgid "disabled"
+msgstr "deaktiviert"
+
+#: assets/src/admin/screens/WidgetEditor.js:438
+msgid "Create new action"
+msgstr "Neue Aktion erstellen"
+
+#: assets/src/admin/screens/WidgetEditor.js:451
+msgid "Shape"
+msgstr "Form"
+
+#: assets/src/admin/screens/WidgetEditor.js:452
+msgid "Corner radius"
+msgstr "Eckenradius"
+
+#: assets/src/admin/screens/WidgetEditor.js:454
+msgid "Button size"
+msgstr "Button-Größe"
+
+#: assets/src/admin/screens/WidgetEditor.js:455
+msgid "Space between options"
+msgstr "Abstand zwischen Optionen"
+
+#: assets/src/admin/screens/WidgetEditor.js:457
+msgid "Size presets"
+msgstr "Größenvorgaben"
+
+#: assets/src/admin/screens/WidgetEditor.js:467
+msgid "Show text next to the icon"
+msgstr "Text neben dem Symbol anzeigen"
+
+#: assets/src/admin/screens/WidgetEditor.js:473
+msgid "Option labels in the open menu"
+msgstr "Beschriftungen der Optionen im geöffneten Menü"
+
+#: assets/src/admin/screens/WidgetEditor.js:477
+msgid "Show labels"
+msgstr "Beschriftungen anzeigen"
+
+#: assets/src/admin/screens/WidgetEditor.js:478
+msgid "Icons only (tooltip on hover)"
+msgstr "Nur Symbole (Tooltip beim Darüberfahren)"
+
+#: assets/src/admin/screens/WidgetEditor.js:487
+msgid "Placement"
+msgstr "Platzierung"
+
+#: assets/src/admin/screens/WidgetEditor.js:487
+msgid "Bottom"
+msgstr "Unten"
+
+#: assets/src/admin/screens/WidgetEditor.js:487
+msgid "Top"
+msgstr "Oben"
+
+#: assets/src/admin/screens/WidgetEditor.js:488
+msgid "Width"
+msgstr "Breite"
+
+#: assets/src/admin/screens/WidgetEditor.js:488
+msgid "Full width"
+msgstr "Volle Breite"
+
+#: assets/src/admin/screens/WidgetEditor.js:488
+msgid "Floating pill"
+msgstr "Schwebende Pille"
+
+#: assets/src/admin/screens/WidgetEditor.js:491
+msgid "Item layout"
+msgstr "Anordnung der Elemente"
+
+#: assets/src/admin/screens/WidgetEditor.js:495
+msgid "Icon above text"
+msgstr "Symbol über dem Text"
+
+#: assets/src/admin/screens/WidgetEditor.js:496
+msgid "Icon beside text"
+msgstr "Symbol neben dem Text"
+
+#: assets/src/admin/screens/WidgetEditor.js:497
+msgid "Icons only"
+msgstr "Nur Symbole"
+
+#: assets/src/admin/screens/WidgetEditor.js:498
+msgid "Text only"
+msgstr "Nur Text"
+
+#: assets/src/admin/screens/WidgetEditor.js:503
+msgid "Bar height on mobile"
+msgstr "Leistenhöhe auf Mobilgeräten"
+
+#: assets/src/admin/screens/WidgetEditor.js:503
+msgid "Empty uses the desktop height."
+msgstr "Leer übernimmt die Desktop-Höhe."
+
+#: assets/src/admin/screens/WidgetEditor.js:505
+msgid "Bar height"
+msgstr "Leistenhöhe"
+
+#: assets/src/admin/screens/WidgetEditor.js:507
+msgid "Vertical padding"
+msgstr "Innenabstand vertikal"
+
+#: assets/src/admin/screens/WidgetEditor.js:509
+msgid "Equal-width actions"
+msgstr "Aktionen gleich breit"
+
+#: assets/src/admin/screens/WidgetEditor.js:509
+msgid "Off: each action is only as wide as its content."
+msgstr "Aus: Jede Aktion ist nur so breit wie ihr Inhalt."
+
+#: assets/src/admin/screens/WidgetEditor.js:510
+msgid "Dividers between actions"
+msgstr "Trennlinien zwischen Aktionen"
+
+#: assets/src/admin/screens/WidgetEditor.js:511 assets/src/admin/screens/WidgetEditor.js:696
+msgid "Shadow"
+msgstr "Schatten"
+
+#: assets/src/admin/screens/WidgetEditor.js:512
+msgid "Keep page content clear of the bar"
+msgstr "Seiteninhalt von der Leiste freihalten"
+
+#: assets/src/admin/screens/WidgetEditor.js:512
+msgid "Adds space at the edge of the page so the bar never covers your footer or header."
+msgstr "Fügt am Seitenrand Platz hinzu, damit die Leiste nie deinen Footer oder Header verdeckt."
+
+#: assets/src/admin/screens/WidgetEditor.js:523
+msgid "Button style"
+msgstr "Button-Stil"
+
+#: assets/src/admin/screens/WidgetEditor.js:527
+msgid "Solid"
+msgstr "Vollfarbe"
+
+#: assets/src/admin/screens/WidgetEditor.js:528
+msgid "Gradient"
+msgstr "Verlauf"
+
+#: assets/src/admin/screens/WidgetEditor.js:529
+msgid "Outline"
+msgstr "Umriss"
+
+#: assets/src/admin/screens/WidgetEditor.js:530
+msgid "Minimal"
+msgstr "Minimal"
+
+#: assets/src/admin/screens/WidgetEditor.js:531
+msgid "Transparent"
+msgstr "Transparent"
+
+#: assets/src/admin/screens/WidgetEditor.js:535
+msgid "Button colour"
+msgstr "Button-Farbe"
+
+#: assets/src/admin/screens/WidgetEditor.js:535
+msgid "Accent colour"
+msgstr "Akzentfarbe"
+
+#: assets/src/admin/screens/WidgetEditor.js:535
+msgid "Empty uses the action's colour."
+msgstr "Leer übernimmt die Farbe der Aktion."
+
+#: assets/src/admin/screens/WidgetEditor.js:540
+msgid "Gradient end colour"
+msgstr "Endfarbe des Verlaufs"
+
+#: assets/src/admin/screens/WidgetEditor.js:541
+msgid "Gradient angle"
+msgstr "Winkel des Verlaufs"
+
+#: assets/src/admin/screens/WidgetEditor.js:544
+msgid "Hover & pressed"
+msgstr "Hover und gedrückt"
+
+#: assets/src/admin/screens/WidgetEditor.js:546
+msgid "Hover background"
+msgstr "Hintergrund beim Darüberfahren"
+
+#: assets/src/admin/screens/WidgetEditor.js:546
+msgid "Empty keeps the normal colour."
+msgstr "Leer behält die normale Farbe."
+
+#: assets/src/admin/screens/WidgetEditor.js:547
+msgid "Hover icon & text"
+msgstr "Symbol und Text beim Darüberfahren"
+
+#: assets/src/admin/screens/WidgetEditor.js:549
+msgid "Pressed background"
+msgstr "Hintergrund beim Drücken"
+
+#: assets/src/admin/screens/WidgetEditor.js:549
+msgid "Empty uses the hover colour."
+msgstr "Leer übernimmt die Hover-Farbe."
+
+#: assets/src/admin/screens/WidgetEditor.js:550
+msgid "Border"
+msgstr "Rahmen"
+
+#: assets/src/admin/screens/WidgetEditor.js:552
+msgid "Border width"
+msgstr "Rahmenbreite"
+
+#: assets/src/admin/screens/WidgetEditor.js:553
+msgid "Border colour"
+msgstr "Rahmenfarbe"
+
+#: assets/src/admin/screens/WidgetEditor.js:557
+msgid "Menu option labels"
+msgstr "Beschriftungen der Menüoptionen"
+
+#: assets/src/admin/screens/WidgetEditor.js:559
+msgid "Label background"
+msgstr "Hintergrund der Beschriftung"
+
+#: assets/src/admin/screens/WidgetEditor.js:56
+msgid "Stack"
+msgstr "Stapel"
+
+#: assets/src/admin/screens/WidgetEditor.js:56
+msgid "Options stack next to the button."
+msgstr "Die Optionen stapeln sich neben dem Button."
+
+#: assets/src/admin/screens/WidgetEditor.js:560
+msgid "Label text"
+msgstr "Beschriftungstext"
+
+#: assets/src/admin/screens/WidgetEditor.js:564
+msgid "Tooltips"
+msgstr "Tooltips"
+
+#: assets/src/admin/screens/WidgetEditor.js:566
+msgid "Tooltip background"
+msgstr "Tooltip-Hintergrund"
+
+#: assets/src/admin/screens/WidgetEditor.js:567
+msgid "Tooltip text"
+msgstr "Tooltip-Text"
+
+#: assets/src/admin/screens/WidgetEditor.js:569
+msgid "Each action's own icon colour is set in the Actions library."
+msgstr "Die Symbolfarbe jeder Aktion wird in der Aktionsbibliothek festgelegt."
+
+#: assets/src/admin/screens/WidgetEditor.js:57
+msgid "Sunflower"
+msgstr "Sonnenblume"
+
+#: assets/src/admin/screens/WidgetEditor.js:57
+msgid "Options fan out around the button in two arcs."
+msgstr "Die Optionen fächern sich in zwei Bögen um den Button auf."
+
+#: assets/src/admin/screens/WidgetEditor.js:574
+msgid "Use each action's colour as the background"
+msgstr "Farbe jeder Aktion als Hintergrund verwenden"
+
+#: assets/src/admin/screens/WidgetEditor.js:577
+msgid "Bar background"
+msgstr "Leistenhintergrund"
+
+#: assets/src/admin/screens/WidgetEditor.js:578
+msgid "Bar text colour"
+msgstr "Textfarbe der Leiste"
+
+#: assets/src/admin/screens/WidgetEditor.js:58
+msgid "Full screen"
+msgstr "Vollbild"
+
+#: assets/src/admin/screens/WidgetEditor.js:58
+msgid "A frosted-glass screen with large buttons in the middle."
+msgstr "Ein Bildschirm aus Milchglas mit großen Buttons in der Mitte."
+
+#: assets/src/admin/screens/WidgetEditor.js:581
+msgid "Divider colour"
+msgstr "Farbe der Trennlinien"
+
+#: assets/src/admin/screens/WidgetEditor.js:581
+msgid "Empty uses a faint tint of the text colour."
+msgstr "Leer verwendet einen zarten Ton der Textfarbe."
+
+#: assets/src/admin/screens/WidgetEditor.js:592
+msgid "Font"
+msgstr "Schrift"
+
+#: assets/src/admin/screens/WidgetEditor.js:596
+msgid "System UI (fast, crisp)"
+msgstr "System-UI (schnell, scharf)"
+
+#: assets/src/admin/screens/WidgetEditor.js:597
+msgid "Same as my theme"
+msgstr "Wie mein Theme"
+
+#: assets/src/admin/screens/WidgetEditor.js:599
+msgid "Serif"
+msgstr "Serifenschrift"
+
+#: assets/src/admin/screens/WidgetEditor.js:600
+msgid "Monospace"
+msgstr "Monospace"
+
+#: assets/src/admin/screens/WidgetEditor.js:601
+msgid "Custom font name…"
+msgstr "Eigener Schriftname …"
+
+#: assets/src/admin/screens/WidgetEditor.js:604
+msgid "Font family name"
+msgstr "Name der Schriftfamilie"
+
+#: assets/src/admin/screens/WidgetEditor.js:604
+msgid "A font your theme already loads, e.g. Inter. No external fonts are loaded by this plugin."
+msgstr "Eine Schrift, die dein Theme bereits lädt, z. B. Inter. Dieses Plugin lädt keine externen Schriften."
+
+#: assets/src/admin/screens/WidgetEditor.js:607
+msgid "Font size"
+msgstr "Schriftgröße"
+
+#: assets/src/admin/screens/WidgetEditor.js:609
+msgid "Font weight"
+msgstr "Schriftstärke"
+
+#: assets/src/admin/screens/WidgetEditor.js:613
+msgid "Regular"
+msgstr "Normal"
+
+#: assets/src/admin/screens/WidgetEditor.js:614 assets/src/admin/screens/WidgetEditor.js:702
+msgid "Medium"
+msgstr "Mittel"
+
+#: assets/src/admin/screens/WidgetEditor.js:615
+msgid "Semibold"
+msgstr "Halbfett"
+
+#: assets/src/admin/screens/WidgetEditor.js:616
+msgid "Bold"
+msgstr "Fett"
+
+#: assets/src/admin/screens/WidgetEditor.js:617
+msgid "Extra bold"
+msgstr "Extrafett"
+
+#: assets/src/admin/screens/WidgetEditor.js:622
+msgid "Line height"
+msgstr "Zeilenhöhe"
+
+#: assets/src/admin/screens/WidgetEditor.js:623
+msgid "Letter spacing"
+msgstr "Zeichenabstand"
+
+#: assets/src/admin/screens/WidgetEditor.js:623
+msgid "In tenths of a pixel, e.g. 5 = 0.5px."
+msgstr "In Zehntelpixeln, z. B. 5 = 0,5 px."
+
+#: assets/src/admin/screens/WidgetEditor.js:626
+msgid "Text case"
+msgstr "Groß-/Kleinschreibung"
+
+#: assets/src/admin/screens/WidgetEditor.js:630
+msgid "As typed"
+msgstr "Wie eingegeben"
+
+#: assets/src/admin/screens/WidgetEditor.js:638
+msgid "Text alignment"
+msgstr "Textausrichtung"
+
+#: assets/src/admin/screens/WidgetEditor.js:643
+msgid "Centre"
+msgstr "Mittig"
+
+#: assets/src/admin/screens/WidgetEditor.js:648
+msgid "Applies to button text, menu labels and contact bar labels. Labels, tooltips and screen-reader text are edited per action and in the Content tab."
+msgstr "Gilt für Button-Text, Menü- und Kontaktleisten-Beschriftungen. Beschriftungen, Tooltips und Screenreader-Texte werden pro Aktion und im Tab Inhalt bearbeitet."
+
+#: assets/src/admin/screens/WidgetEditor.js:658
+msgid "Button icon"
+msgstr "Button-Symbol"
+
+#: assets/src/admin/screens/WidgetEditor.js:660
+msgid "Default (chat bubble)"
+msgstr "Standard (Sprechblase)"
+
+#: assets/src/admin/screens/WidgetEditor.js:660
+msgid "Action's icon"
+msgstr "Symbol der Aktion"
+
+#: assets/src/admin/screens/WidgetEditor.js:666
+msgid "Close icon"
+msgstr "Schließen-Symbol"
+
+#: assets/src/admin/screens/WidgetEditor.js:676 assets/src/admin/screens/WidgetEditor.js:678
+msgid "Icon size"
+msgstr "Symbolgröße"
+
+#: assets/src/admin/screens/WidgetEditor.js:681
+msgid "Rotate the icon when the menu opens"
+msgstr "Symbol beim Öffnen des Menüs drehen"
+
+#: assets/src/admin/screens/WidgetEditor.js:683
+msgid "Each action's icon and colours are chosen in the Actions library."
+msgstr "Symbol und Farben jeder Aktion werden in der Aktionsbibliothek gewählt."
+
+#: assets/src/admin/screens/WidgetEditor.js:685
+msgid "Open Actions"
+msgstr "Aktionen öffnen"
+
+#: assets/src/admin/screens/WidgetEditor.js:700 assets/src/admin/screens/WidgetEditor.js:714 assets/src/admin/screens/WidgetEditor.js:723 assets/src/admin/screens/WidgetEditor.js:737 assets/src/admin/screens/Widgets.js:251
+msgid "None"
+msgstr "Keine"
+
+#: assets/src/admin/screens/WidgetEditor.js:701
+msgid "Subtle"
+msgstr "Dezent"
+
+#: assets/src/admin/screens/WidgetEditor.js:703
+msgid "Strong"
+msgstr "Stark"
+
+#: assets/src/admin/screens/WidgetEditor.js:707
+msgid "Hover effect"
+msgstr "Hover-Effekt"
+
+#: assets/src/admin/screens/WidgetEditor.js:711
+msgid "Lift"
+msgstr "Anheben"
+
+#: assets/src/admin/screens/WidgetEditor.js:712
+msgid "Grow"
+msgstr "Vergrößern"
+
+#: assets/src/admin/screens/WidgetEditor.js:713
+msgid "Glow"
+msgstr "Leuchten"
+
+#: assets/src/admin/screens/WidgetEditor.js:718
+msgid "Attention effect"
+msgstr "Aufmerksamkeitseffekt"
+
+#: assets/src/admin/screens/WidgetEditor.js:719
+msgid "Repeats gently every few seconds. Use sparingly."
+msgstr "Wiederholt sich sanft alle paar Sekunden. Sparsam einsetzen."
+
+#: assets/src/admin/screens/WidgetEditor.js:724
+msgid "Pulse"
+msgstr "Pulsieren"
+
+#: assets/src/admin/screens/WidgetEditor.js:725 assets/src/admin/screens/WidgetEditor.js:741
+msgid "Bounce"
+msgstr "Hüpfen"
+
+#: assets/src/admin/screens/WidgetEditor.js:726
+msgid "Shake"
+msgstr "Wackeln"
+
+#: assets/src/admin/screens/WidgetEditor.js:733
+msgid "Entrance animation"
+msgstr "Einblendanimation"
+
+#: assets/src/admin/screens/WidgetEditor.js:738
+msgid "Fade"
+msgstr "Einblenden"
+
+#: assets/src/admin/screens/WidgetEditor.js:739
+msgid "Slide up"
+msgstr "Nach oben gleiten"
+
+#: assets/src/admin/screens/WidgetEditor.js:740
+msgid "Zoom"
+msgstr "Zoom"
+
+#: assets/src/admin/screens/WidgetEditor.js:744
+msgid "Enable animations"
+msgstr "Animationen aktivieren"
+
+#: assets/src/admin/screens/WidgetEditor.js:744
+msgid "Turn off to remove all motion from this widget. Animations are always off for visitors who ask their device for reduced motion."
+msgstr "Ausschalten, um alle Bewegungen aus diesem Widget zu entfernen. Für Besucher, die auf ihrem Gerät reduzierte Bewegung wünschen, sind Animationen immer aus."
+
+#: assets/src/admin/screens/WidgetEditor.js:75
+msgid "Circle"
+msgstr "Kreis"
+
+#: assets/src/admin/screens/WidgetEditor.js:759
+msgid "Custom tablet position"
+msgstr "Eigene Position für Tablets"
+
+#: assets/src/admin/screens/WidgetEditor.js:759
+msgid "Off: tablets use the desktop position."
+msgstr "Aus: Tablets verwenden die Desktop-Position."
+
+#: assets/src/admin/screens/WidgetEditor.js:76
+msgid "Squircle"
+msgstr "Squircle"
+
+#. translators: %s: device
+#: assets/src/admin/screens/WidgetEditor.js:762
+#, php-format
+msgid "Screen position (%s)"
+msgstr "Bildschirmposition (%s)"
+
+#: assets/src/admin/screens/WidgetEditor.js:763
+msgid "Side offset"
+msgstr "Seitlicher Abstand"
+
+#: assets/src/admin/screens/WidgetEditor.js:764
+msgid "Vertical offset"
+msgstr "Vertikaler Abstand"
+
+#: assets/src/admin/screens/WidgetEditor.js:77 assets/src/admin/screens/WidgetEditor.js:598
+msgid "Rounded"
+msgstr "Abgerundet"
+
+#: assets/src/admin/screens/WidgetEditor.js:774
+msgid "Follow a schedule"
+msgstr "Einem Zeitplan folgen"
+
+#: assets/src/admin/screens/WidgetEditor.js:774
+msgid "Change what this widget shows depending on your business hours. Pages stay correct even when they are cached."
+msgstr "Ändere, was dieses Widget zeigt, abhängig von deinen Öffnungszeiten. Seiten bleiben auch im Cache korrekt."
+
+#: assets/src/admin/screens/WidgetEditor.js:778
+msgid "Create a schedule"
+msgstr "Zeitplan erstellen"
+
+#: assets/src/admin/screens/WidgetEditor.js:779
+msgid "Set your opening hours once and reuse them in any widget."
+msgstr "Lege deine Öffnungszeiten einmal fest und verwende sie in jedem Widget."
+
+#: assets/src/admin/screens/WidgetEditor.js:78
+msgid "Square"
+msgstr "Quadrat"
+
+#: assets/src/admin/screens/WidgetEditor.js:784
+msgid "Schedule"
+msgstr "Zeitplan"
+
+#: assets/src/admin/screens/WidgetEditor.js:788
+msgid "Choose a schedule…"
+msgstr "Zeitplan auswählen …"
+
+#: assets/src/admin/screens/WidgetEditor.js:788
+msgid "open now"
+msgstr "jetzt geöffnet"
+
+#: assets/src/admin/screens/WidgetEditor.js:788
+msgid "closed now"
+msgstr "jetzt geschlossen"
+
+#: assets/src/admin/screens/WidgetEditor.js:79
+msgid "Pill"
+msgstr "Pille"
+
+#: assets/src/admin/screens/WidgetEditor.js:80
+msgid "Custom"
+msgstr "Eigene"
+
+#: assets/src/admin/screens/WidgetEditor.js:804
+msgid "Outside opening hours"
+msgstr "Außerhalb der Öffnungszeiten"
+
+#: assets/src/admin/screens/WidgetEditor.js:808
+msgid "Show after-hours actions"
+msgstr "Aktionen für außerhalb der Öffnungszeiten anzeigen"
+
+#: assets/src/admin/screens/WidgetEditor.js:809
+msgid "Hide the widget"
+msgstr "Widget ausblenden"
+
+#: assets/src/admin/screens/WidgetEditor.js:814
+msgid "When each action shows"
+msgstr "Wann jede Aktion angezeigt wird"
+
+#: assets/src/admin/screens/WidgetEditor.js:815
+msgid "Add actions on the Actions tab first."
+msgstr "Füge zuerst im Tab Aktionen Aktionen hinzu."
+
+#. translators: %s: action name
+#: assets/src/admin/screens/WidgetEditor.js:821
+#, php-format
+msgid "When to show %s"
+msgstr "Wann %s angezeigt wird"
+
+#: assets/src/admin/screens/WidgetEditor.js:822
+msgid "Always"
+msgstr "Immer"
+
+#: assets/src/admin/screens/WidgetEditor.js:823
+msgid "Only during opening hours"
+msgstr "Nur während der Öffnungszeiten"
+
+#: assets/src/admin/screens/WidgetEditor.js:824
+msgid "Only outside opening hours"
+msgstr "Nur außerhalb der Öffnungszeiten"
+
+#: assets/src/admin/screens/WidgetEditor.js:829
+msgid "No action shows during opening hours, so the widget will be hidden then."
+msgstr "Während der Öffnungszeiten wird keine Aktion angezeigt, daher ist das Widget dann ausgeblendet."
+
+#: assets/src/admin/screens/WidgetEditor.js:830
+msgid "No action shows outside opening hours, so the widget will be hidden then."
+msgstr "Außerhalb der Öffnungszeiten wird keine Aktion angezeigt, daher ist das Widget dann ausgeblendet."
+
+#: assets/src/admin/screens/WidgetEditor.js:831
+msgid "Example: show \"Call us\" only during opening hours and \"WhatsApp\" only outside them."
+msgstr "Beispiel: „Ruf uns an“ nur während der Öffnungszeiten und „WhatsApp“ nur außerhalb davon anzeigen."
+
+#: assets/src/admin/screens/WidgetEditor.js:834
+msgid "The preview always shows every action."
+msgstr "Die Vorschau zeigt immer alle Aktionen."
+
+#: assets/src/admin/screens/WidgetEditor.js:842
+msgid "Choose the devices that show this widget."
+msgstr "Wähle die Geräte, auf denen dieses Widget angezeigt wird."
+
+#: assets/src/admin/screens/WidgetEditor.js:844
+msgid "Screens wider than 1024px"
+msgstr "Bildschirme breiter als 1024px"
+
+#: assets/src/admin/screens/WidgetEditor.js:845
+msgid "768–1024px"
+msgstr "768–1024px"
+
+#: assets/src/admin/screens/WidgetEditor.js:846
+msgid "Up to 767px"
+msgstr "Bis 767px"
+
+#: assets/src/admin/screens/WidgetEditor.js:848
+msgid "This widget is hidden on all devices."
+msgstr "Dieses Widget ist auf allen Geräten ausgeblendet."
+
+#. translators: %s: device
+#: assets/src/admin/screens/WidgetEditor.js:849
+#, php-format
+msgid "Hidden on %s, so the preview for this device is empty."
+msgstr "Auf %s ausgeblendet, daher ist die Vorschau für dieses Gerät leer."
+
+#: assets/src/admin/screens/WidgetEditor.js:851
+msgid "Pages"
+msgstr "Seiten"
+
+#: assets/src/admin/screens/WidgetEditor.js:854
+msgid "When it appears"
+msgstr "Wann es erscheint"
+
+#: assets/src/admin/screens/WidgetEditor.js:856
+msgid "After scrolling"
+msgstr "Nach dem Scrollen"
+
+#: assets/src/admin/screens/WidgetEditor.js:857
+msgid "Unit"
+msgstr "Einheit"
+
+#: assets/src/admin/screens/WidgetEditor.js:857
+msgid "% of page"
+msgstr "% der Seite"
+
+#: assets/src/admin/screens/WidgetEditor.js:858
+msgid "After a delay"
+msgstr "Nach einer Verzögerung"
+
+#: assets/src/admin/screens/WidgetEditor.js:858
+msgid "sec"
+msgstr "Sek."
+
+#: assets/src/admin/screens/WidgetEditor.js:860
+msgid "Leave both at 0 to show the widget straight away. Once shown, it stays visible."
+msgstr "Lass beides auf 0, um das Widget sofort anzuzeigen. Einmal angezeigt, bleibt es sichtbar."
+
+#: assets/src/admin/screens/WidgetEditor.js:866
+msgid "Stacking order (z-index)"
+msgstr "Stapelreihenfolge (z-index)"
+
+#: assets/src/admin/screens/WidgetEditor.js:866
+msgid "Raise this if another element on your site covers the widget."
+msgstr "Erhöhe den Wert, wenn ein anderes Element deiner Website das Widget verdeckt."
+
+#: assets/src/admin/screens/WidgetEditor.js:867
+msgid "Extra CSS classes"
+msgstr "Zusätzliche CSS-Klassen"
+
+#: assets/src/admin/screens/WidgetEditor.js:867
+msgid "Space-separated, for your own styling."
+msgstr "Durch Leerzeichen getrennt, für deine eigenen Styles."
+
+#: assets/src/admin/screens/WidgetEditor.js:870
+msgid "Embed this widget"
+msgstr "Dieses Widget einbetten"
+
+#: assets/src/admin/screens/WidgetEditor.js:872
+msgid "Shows the actions as buttons inside a page. Add display=\"floating\" to show it floating on that page only. In the block editor, use the \"Contact Widget\" block."
+msgstr "Zeigt die Aktionen als Buttons innerhalb einer Seite. Füge display=\"floating\" hinzu, um es nur auf dieser Seite schwebend anzuzeigen. Im Block-Editor nutzt du den Block „Kontakt-Widget“."
+
+#: assets/src/admin/screens/WidgetEditor.js:927
+msgid "Discard unsaved changes?"
+msgstr "Ungespeicherte Änderungen verwerfen?"
+
+#: assets/src/admin/screens/WidgetEditor.js:928
+msgid "Your changes to this widget have not been saved."
+msgstr "Deine Änderungen an diesem Widget wurden nicht gespeichert."
+
+#: assets/src/admin/screens/WidgetEditor.js:929
+msgid "Discard changes"
+msgstr "Änderungen verwerfen"
+
+#: assets/src/admin/screens/WidgetEditor.js:930
+msgid "Keep editing"
+msgstr "Weiter bearbeiten"
+
+#: assets/src/admin/screens/WidgetEditor.js:943
+msgid "Switch to a single button?"
+msgstr "Zu einem einzelnen Button wechseln?"
+
+#: assets/src/admin/screens/WidgetEditor.js:944
+msgid "A single button opens one action. Only the first action in this widget will be kept."
+msgstr "Ein einzelner Button öffnet eine Aktion. Nur die erste Aktion in diesem Widget bleibt erhalten."
+
+#: assets/src/admin/screens/WidgetEditor.js:945
+msgid "Keep first action"
+msgstr "Erste Aktion behalten"
+
+#. translators: 1: saved choice, 2: free choice
+#: assets/src/admin/screens/WidgetEditor.js:975
+#, php-format
+msgid "This widget is set to %1$s, which needs Bigloop Call Button Pro. Visitors see %2$s until Pro is active."
+msgstr "Dieses Widget ist auf %1$s eingestellt, wofür Bigloop Call Button Pro nötig ist. Besucher sehen %2$s, bis Pro aktiv ist."
+
+#: assets/src/admin/screens/WidgetEditor.js:982
+msgid "Choices marked Pro come with Bigloop Call Button Pro."
+msgstr "Mit Pro gekennzeichnete Optionen sind in Bigloop Call Button Pro enthalten."
+
+#: assets/src/admin/screens/Widgets.js:109
+msgid "Widget deleted."
+msgstr "Widget gelöscht."
+
+#: assets/src/admin/screens/Widgets.js:141
+msgid "Floating buttons, expandable menus and contact bars. There is no limit on how many you create."
+msgstr "Schwebende Buttons, ausklappbare Menüs und Kontaktleisten. Du kannst so viele erstellen, wie du möchtest."
+
+#: assets/src/admin/screens/Widgets.js:150
+msgid "Widgets could not be loaded."
+msgstr "Widgets konnten nicht geladen werden."
+
+#: assets/src/admin/screens/Widgets.js:160
+msgid "Search widgets"
+msgstr "Widgets suchen"
+
+#: assets/src/admin/screens/Widgets.js:161
+msgid "Search widgets…"
+msgstr "Widgets suchen …"
+
+#: assets/src/admin/screens/Widgets.js:17
+msgid "Single button"
+msgstr "Einzelner Button"
+
+#: assets/src/admin/screens/Widgets.js:173
+msgid "Filter by status"
+msgstr "Nach Status filtern"
+
+#: assets/src/admin/screens/Widgets.js:175
+msgid "Any status"
+msgstr "Jeder Status"
+
+#: assets/src/admin/screens/Widgets.js:18
+msgid "Expandable menu"
+msgstr "Ausklappbares Menü"
+
+#: assets/src/admin/screens/Widgets.js:181
+msgid "Sort by"
+msgstr "Sortieren nach"
+
+#: assets/src/admin/screens/Widgets.js:19
+msgid "Contact bar"
+msgstr "Kontaktleiste"
+
+#: assets/src/admin/screens/Widgets.js:190
+msgid "Custom order"
+msgstr "Eigene Reihenfolge"
+
+#: assets/src/admin/screens/Widgets.js:191
+msgid "Name A–Z"
+msgstr "Name A–Z"
+
+#: assets/src/admin/screens/Widgets.js:192
+msgid "Newest first"
+msgstr "Neueste zuerst"
+
+#: assets/src/admin/screens/Widgets.js:193
+msgid "Oldest first"
+msgstr "Älteste zuerst"
+
+#: assets/src/admin/screens/Widgets.js:194
+msgid "Most clicks"
+msgstr "Meiste Klicks"
+
+#: assets/src/admin/screens/Widgets.js:217
+msgid "Start with a floating call button, a WhatsApp button, a menu of several contact options, or a sticky contact bar for mobile."
+msgstr "Beginne mit einem schwebenden Anruf-Button, einem WhatsApp-Button, einem Menü mit mehreren Kontaktoptionen oder einer fixierten Kontaktleiste für Mobilgeräte."
+
+#: assets/src/admin/screens/Widgets.js:228
+msgid "Shows on"
+msgstr "Angezeigt auf"
+
+#: assets/src/admin/screens/Widgets.js:230
+msgid "Created"
+msgstr "Erstellt"
+
+#: assets/src/admin/screens/Widgets.js:231
+msgid "Status"
+msgstr "Status"
+
+#: assets/src/admin/screens/Widgets.js:232
+msgid "Manage"
+msgstr "Verwalten"
+
+#: assets/src/admin/screens/Widgets.js:256
+msgid "Opening hours only"
+msgstr "Nur zu Öffnungszeiten"
+
+#: assets/src/admin/screens/Widgets.js:256
+msgid "Follows a schedule"
+msgstr "Folgt einem Zeitplan"
+
+#. translators: %s: widget name
+#: assets/src/admin/screens/Widgets.js:280
+#, php-format
+msgid "Move %s up"
+msgstr "%s nach oben verschieben"
+
+#. translators: %s: widget name
+#: assets/src/admin/screens/Widgets.js:283
+#, php-format
+msgid "Move %s down"
+msgstr "%s nach unten verschieben"
+
+#: assets/src/admin/screens/Widgets.js:290
+msgid "Preview on site"
+msgstr "Auf der Website ansehen"
+
+#. translators: %s: widget name
+#: assets/src/admin/screens/Widgets.js:291
+#, php-format
+msgid "Preview %s on your site (opens in a new tab)"
+msgstr "Vorschau von %s auf deiner Website (öffnet in einem neuen Tab)"
+
+#: assets/src/admin/screens/Widgets.js:306
+msgid "No widgets match your filters."
+msgstr "Keine Widgets passen zu deinen Filtern."
+
+#: assets/src/admin/screens/Widgets.js:316
+msgid "Pagination"
+msgstr "Seitennummerierung"
+
+#. translators: 1: current page, 2: total pages, 3: total widgets
+#: assets/src/admin/screens/Widgets.js:318
+#, php-format
+msgid "Page %1$d of %2$d · %3$d widgets"
+msgstr "Seite %1$d von %2$d · %3$d Widgets"
+
+#: assets/src/admin/screens/Widgets.js:32
+msgid "Entire site"
+msgstr "Gesamte Website"
+
+#: assets/src/admin/screens/Widgets.js:322
+msgid "Previous"
+msgstr "Zurück"
+
+#: assets/src/admin/screens/Widgets.js:325
+msgid "Next"
+msgstr "Weiter"
+
+#: assets/src/admin/screens/Widgets.js:335
+msgid "The widget will be removed from your site. Its actions stay in your library. This cannot be undone."
+msgstr "Das Widget wird von deiner Website entfernt. Seine Aktionen bleiben in deiner Bibliothek. Das kann nicht rückgängig gemacht werden."
+
+#: assets/src/admin/screens/Widgets.js:336
+msgid "Delete widget"
+msgstr "Widget löschen"
+
+#: assets/src/admin/screens/Widgets.js:35
+msgid "Pages matching 1 condition"
+msgstr "Seiten, die 1 Bedingung erfüllen"
+
+#. translators: %d: number of conditions
+#: assets/src/admin/screens/Widgets.js:38
+#, php-format
+msgid "Pages matching any of %d conditions"
+msgstr "Seiten, die eine von %d Bedingungen erfüllen"
+
+#. translators: %d: number of conditions
+#: assets/src/admin/screens/Widgets.js:39
+#, php-format
+msgid "Pages matching all %d conditions"
+msgstr "Seiten, die alle %d Bedingungen erfüllen"
+
+#: assets/src/admin/screens/Widgets.js:49
+msgid "All devices"
+msgstr "Alle Geräte"
+
+#: assets/src/admin/screens/Widgets.js:52
+msgid "No devices"
+msgstr "Keine Geräte"
+
+#: assets/src/admin/screens/Widgets.js:88
+msgid "Widget enabled. It is now live on your site."
+msgstr "Widget aktiviert. Es ist jetzt auf deiner Website live."
+
+#: assets/src/admin/screens/Widgets.js:88
+msgid "Widget disabled."
+msgstr "Widget deaktiviert."
+
+#: assets/src/admin/screens/Widgets.js:99
+msgid "Widget duplicated. The copy is disabled until you enable it."
+msgstr "Widget dupliziert. Die Kopie ist deaktiviert, bis du sie aktivierst."
+
+#: assets/src/block/index.js:30
+msgid "Choose a widget…"
+msgstr "Widget auswählen …"
+
+#: assets/src/block/index.js:55
+msgid "Buttons in the content"
+msgstr "Buttons im Inhalt"
+
+#: assets/src/block/index.js:56
+msgid "Floating widget on this page"
+msgstr "Schwebendes Widget auf dieser Seite"
+
+#: assets/src/block/index.js:89
+msgid "Choose which contact widget to show."
+msgstr "Wähle, welches Kontakt-Widget angezeigt wird."
+
+#: assets/src/block/index.js:89
+msgid "You have no contact widgets yet. Create one under Bigloop Contact → Create Widget."
+msgstr "Du hast noch keine Kontakt-Widgets. Erstelle eins unter Bigloop Contact → Widget erstellen."
+
+#: assets/src/block/index.js:95
+msgid "This widget will float on the page when viewed on the site."
+msgstr "Dieses Widget schwebt auf der Seite, wenn sie auf der Website angezeigt wird."
+
+#: assets/src/block/index.js:99
+msgid "This widget is disabled, so nothing will show on the site. Enable it under Bigloop Contact → Contact Widgets."
+msgstr "Dieses Widget ist deaktiviert, daher wird auf der Website nichts angezeigt. Aktiviere es unter Bigloop Contact → Kontakt-Widgets."
+
+#: blocks/contact-widget/block.json
+msgctxt "block title"
+msgid "Contact Widget"
+msgstr "Kontakt-Widget"
+
+#: blocks/contact-widget/block.json
+msgctxt "block description"
+msgid "Show one of your Bigloop contact widgets as buttons in the content, or as a floating widget on this page."
+msgstr "Zeigt eines deiner Bigloop-Kontakt-Widgets als Buttons im Inhalt oder als schwebendes Widget auf dieser Seite."
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "call"
+msgstr "anrufen"
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "phone"
+msgstr "Telefon"
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "whatsapp"
+msgstr "whatsapp"
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "contact"
+msgstr "Kontakt"
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "button"
+msgstr "Button"
+
+#: includes/Actions/ActionTypeRegistry.php:102 assets/src/admin/lib/labels.js:11
+msgid "Phone call"
+msgstr "Anruf"
+
+#: includes/Actions/ActionTypeRegistry.php:103
+msgid "Starts a phone call on mobile devices and calling apps."
+msgstr "Startet einen Anruf auf Mobilgeräten und in Telefonie-Apps."
+
+#: includes/Actions/ActionTypeRegistry.php:113 includes/Actions/ActionTypeRegistry.php:135
+msgid "Phone number"
+msgstr "Telefonnummer"
+
+#: includes/Actions/ActionTypeRegistry.php:116
+msgid "Include the country code for visitors calling from abroad. Add an extension after a comma."
+msgstr "Gib die Ländervorwahl für Besucher an, die aus dem Ausland anrufen. Eine Durchwahl kommt nach einem Komma."
+
+#: includes/Actions/ActionTypeRegistry.php:124 assets/src/admin/lib/labels.js:12
+msgid "SMS"
+msgstr "SMS"
+
+#: includes/Actions/ActionTypeRegistry.php:125
+msgid "Opens a new text message."
+msgstr "Öffnet eine neue SMS."
+
+#: includes/Actions/ActionTypeRegistry.php:141 includes/Actions/ActionTypeRegistry.php:164
+msgid "Pre-filled message (optional)"
+msgstr "Vorausgefüllte Nachricht (optional)"
+
+#: includes/Actions/ActionTypeRegistry.php:151 assets/src/admin/lib/labels.js:13 assets/src/admin/screens/Pro.js:119
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#: includes/Actions/ActionTypeRegistry.php:152
+msgid "Opens a WhatsApp chat with your number."
+msgstr "Öffnet einen WhatsApp-Chat mit deiner Nummer."
+
+#: includes/Actions/ActionTypeRegistry.php:173 assets/src/admin/lib/labels.js:14 assets/src/admin/screens/Pro.js:120
+msgid "Email"
+msgstr "E-Mail"
+
+#: includes/Actions/ActionTypeRegistry.php:174
+msgid "Opens a new email in the visitor's mail app."
+msgstr "Öffnet eine neue E-Mail in der Mail-App des Besuchers."
+
+#: includes/Actions/ActionTypeRegistry.php:184
+msgid "Email address"
+msgstr "E-Mail-Adresse"
+
+#: includes/Actions/ActionTypeRegistry.php:190
+msgid "Subject (optional)"
+msgstr "Betreff (optional)"
+
+#: includes/Actions/ActionTypeRegistry.php:195
+msgid "Message (optional)"
+msgstr "Nachricht (optional)"
+
+#: includes/Actions/ActionTypeRegistry.php:209 assets/src/admin/lib/labels.js:15
+msgid "Map location"
+msgstr "Standort auf der Karte"
+
+#: includes/Actions/ActionTypeRegistry.php:210
+msgid "Shows your location in Google Maps."
+msgstr "Zeigt deinen Standort in Google Maps."
+
+#: includes/Actions/ActionTypeRegistry.php:221
+msgid "Address, place name or coordinates"
+msgstr "Adresse, Ortsname oder Koordinaten"
+
+#: includes/Actions/ActionTypeRegistry.php:228
+msgid "Google Place ID (optional, for exact matching)"
+msgstr "Google Place ID (optional, für genaue Zuordnung)"
+
+#: includes/Actions/ActionTypeRegistry.php:242 assets/src/admin/lib/labels.js:16
+msgid "Directions"
+msgstr "Wegbeschreibung"
+
+#: includes/Actions/ActionTypeRegistry.php:243
+msgid "Opens turn-by-turn directions to your location."
+msgstr "Öffnet eine Navigation zu deinem Standort."
+
+#: includes/Actions/ActionTypeRegistry.php:254
+msgid "Destination address or coordinates"
+msgstr "Zieladresse oder Koordinaten"
+
+#: includes/Actions/ActionTypeRegistry.php:261
+msgid "Google Place ID (optional)"
+msgstr "Google Place ID (optional)"
+
+#: includes/Actions/ActionTypeRegistry.php:275 assets/src/admin/lib/labels.js:18
+msgid "Appointment booking"
+msgstr "Terminbuchung"
+
+#: includes/Actions/ActionTypeRegistry.php:276
+msgid "Links to your booking page or scheduling tool."
+msgstr "Verlinkt auf deine Buchungsseite oder dein Terminplanungstool."
+
+#: includes/Actions/ActionTypeRegistry.php:287
+msgid "Booking page URL"
+msgstr "URL der Buchungsseite"
+
+#: includes/Actions/ActionTypeRegistry.php:297 assets/src/admin/lib/labels.js:17
+msgid "Website link"
+msgstr "Website-Link"
+
+#: includes/Actions/ActionTypeRegistry.php:298
+msgid "Links to any web page, such as a contact form."
+msgstr "Verlinkt auf eine beliebige Webseite, etwa ein Kontaktformular."
+
+#: includes/Actions/ActionTypeRegistry.php:308
+msgid "Page URL"
+msgstr "Seiten-URL"
+
+#: includes/Actions/ActionTypeRegistry.php:318
+msgid "Custom link"
+msgstr "Eigener Link"
+
+#: includes/Actions/ActionTypeRegistry.php:319
+msgid "Any link, including app links such as skype: or facetime:."
+msgstr "Beliebiger Link, auch App-Links wie skype: oder facetime:."
+
+#: includes/Actions/ActionTypeRegistry.php:329
+msgid "Link"
+msgstr "Link"
+
+#: includes/Actions/ActionTypeRegistry.php:339
+msgid "Telegram"
+msgstr "Telegram"
+
+#: includes/Actions/ActionTypeRegistry.php:340
+msgid "Opens a Telegram chat with your username."
+msgstr "Öffnet einen Telegram-Chat mit deinem Benutzernamen."
+
+#: includes/Actions/ActionTypeRegistry.php:351
+msgid "Telegram username"
+msgstr "Telegram-Benutzername"
+
+#: includes/Actions/ActionTypeRegistry.php:355
+msgid "Telegram usernames are 5–32 characters: letters, numbers and underscores, starting with a letter."
+msgstr "Telegram-Benutzernamen haben 5–32 Zeichen: Buchstaben, Ziffern und Unterstriche, beginnend mit einem Buchstaben."
+
+#: includes/Actions/ActionTypeRegistry.php:363
+msgid "Messenger"
+msgstr "Messenger"
+
+#: includes/Actions/ActionTypeRegistry.php:364
+msgid "Opens a Facebook Messenger chat with your page."
+msgstr "Öffnet einen Facebook-Messenger-Chat mit deiner Seite."
+
+#: includes/Actions/ActionTypeRegistry.php:375
+msgid "Facebook page username"
+msgstr "Benutzername der Facebook-Seite"
+
+#: includes/Actions/ActionTypeRegistry.php:379
+msgid "Use your page username (letters, numbers and dots), as in facebook.com/yourpage."
+msgstr "Verwende den Benutzernamen deiner Seite (Buchstaben, Ziffern und Punkte), wie in facebook.com/yourpage."
+
+#: includes/Actions/ActionTypeRegistry.php:387
+msgid "Viber"
+msgstr "Viber"
+
+#: includes/Actions/ActionTypeRegistry.php:388
+msgid "Opens a Viber chat with your number (Viber app required)."
+msgstr "Öffnet einen Viber-Chat mit deiner Nummer (Viber-App erforderlich)."
+
+#: includes/Actions/ActionTypeRegistry.php:401
+msgid "Signal"
+msgstr "Signal"
+
+#: includes/Actions/ActionTypeRegistry.php:402
+msgid "Opens a Signal chat with your number."
+msgstr "Öffnet einen Signal-Chat mit deiner Nummer."
+
+#: includes/Actions/ActionTypeRegistry.php:416
+msgid "LINE"
+msgstr "LINE"
+
+#: includes/Actions/ActionTypeRegistry.php:417
+msgid "Opens your LINE account so visitors can add and message you."
+msgstr "Öffnet dein LINE-Konto, damit Besucher dich hinzufügen und dir schreiben können."
+
+#: includes/Actions/ActionTypeRegistry.php:428
+msgid "LINE Official Account ID"
+msgstr "LINE-Official-Account-ID"
+
+#: includes/Actions/ActionTypeRegistry.php:432
+msgid "Enter your LINE Official Account ID, as shown in LINE Official Account Manager (e.g. @yourshop)."
+msgstr "Gib deine LINE-Official-Account-ID ein, wie sie im LINE Official Account Manager angezeigt wird (z. B. @yourshop)."
+
+#: includes/Actions/ActionTypeRegistry.php:95
+msgid "Phone number (with country code)"
+msgstr "Telefonnummer (mit Ländervorwahl)"
+
+#: includes/Actions/FieldValidator.php:110
+msgid "Phone numbers may contain digits, spaces, +, -, ( ) and an extension."
+msgstr "Telefonnummern dürfen Ziffern, Leerzeichen, +, -, ( ) und eine Durchwahl enthalten."
+
+#: includes/Actions/FieldValidator.php:115
+msgid "Enter a phone number with 3 to 17 digits."
+msgstr "Gib eine Telefonnummer mit 3 bis 17 Ziffern ein."
+
+#: includes/Actions/FieldValidator.php:45
+msgid "This field is required."
+msgstr "Dieses Feld ist erforderlich."
+
+#: includes/Actions/FieldValidator.php:48 includes/Domain/WidgetSanitizer.php:613
+msgid "Invalid value."
+msgstr "Ungültiger Wert."
+
+#: includes/Actions/FieldValidator.php:59
+msgid "Enter the full international number including the country code, e.g. +1 555 123 4567."
+msgstr "Gib die vollständige internationale Nummer mit Ländervorwahl ein, z. B. +1 555 123 4567."
+
+#: includes/Actions/FieldValidator.php:65
+msgid "Enter a valid email address."
+msgstr "Gib eine gültige E-Mail-Adresse ein."
+
+#: includes/Actions/FieldValidator.php:71
+msgid "Enter a full web address starting with https:// or http://."
+msgstr "Gib eine vollständige Webadresse ein, die mit https:// oder http:// beginnt."
+
+#: includes/Actions/FieldValidator.php:75
+msgid "Enter a full link with an allowed protocol (for example https://, tel:, sms: or mailto:)."
+msgstr "Gib einen vollständigen Link mit einem erlaubten Protokoll ein (zum Beispiel https://, tel:, sms: oder mailto:)."
+
+#. translators: %d: max characters
+#: includes/Actions/FieldValidator.php:79 includes/Actions/FieldValidator.php:92 includes/Domain/WidgetSanitizer.php:599 includes/Domain/ActionSanitizer.php:78
+#, php-format
+msgid "Use %d characters or fewer."
+msgstr "Verwende höchstens %d Zeichen."
+
+#: includes/Actions/FieldValidator.php:84
+msgid "Enter a valid username."
+msgstr "Gib einen gültigen Benutzernamen ein."
+
+#: includes/Actions/FieldValidator.php:87
+msgid "This does not look like a Google Place ID."
+msgstr "Das sieht nicht wie eine Google Place ID aus."
+
+#: includes/Admin/AdminApp.php:103
+msgid "Bigloop Contact admin assets are missing. If you installed from source, run \"npm run build\"."
+msgstr "Die Admin-Dateien von Bigloop Contact fehlen. Wenn du aus dem Quellcode installiert hast, führe \"npm run build\" aus."
+
+#: includes/Admin/AdminApp.php:225
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: includes/Admin/AdminApp.php:226 includes/Admin/Pages.php:59 includes/Admin/Pages.php:60 assets/src/admin/screens/Overview.js:54 assets/src/admin/screens/Settings.js:76 assets/src/admin/screens/Settings.js:93
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: includes/Admin/AdminApp.php:229 assets/src/admin/App.js:130
+msgid "Get Pro"
+msgstr "Pro holen"
+
+#: includes/Admin/AdminApp.php:41 includes/Admin/AdminApp.php:42 includes/Admin/AdminApp.php:53 includes/Admin/AdminApp.php:81 assets/src/admin/App.js:96
+msgid "Bigloop Contact"
+msgstr "Bigloop Contact"
+
+#: includes/Admin/AdminApp.php:82 assets/src/admin/screens/WidgetEditor.js:788
+msgid "Loading…"
+msgstr "Wird geladen …"
+
+#: includes/Admin/AdminApp.php:83
+msgid "Bigloop Contact needs JavaScript enabled in your browser to show its dashboard."
+msgstr "Bigloop Contact benötigt aktiviertes JavaScript in deinem Browser, um das Dashboard anzuzeigen."
+
+#: includes/Admin/Pages.php:29 includes/Admin/Pages.php:30 assets/src/admin/screens/Overview.js:36
+msgid "Overview"
+msgstr "Übersicht"
+
+#: includes/Admin/Pages.php:34 includes/Admin/Pages.php:35 assets/src/admin/screens/Widgets.js:140
+msgid "Contact Widgets"
+msgstr "Kontakt-Widgets"
+
+#: includes/Admin/Pages.php:39 includes/Admin/Pages.php:40
+msgid "Create Widget"
+msgstr "Widget erstellen"
+
+#: includes/Admin/Pages.php:44 includes/Admin/Pages.php:45 assets/src/admin/screens/Actions.js:102 assets/src/admin/screens/Actions.js:165 assets/src/admin/screens/WidgetEditor.js:245 assets/src/admin/screens/Widgets.js:227
+msgid "Actions"
+msgstr "Aktionen"
+
+#: includes/Admin/Pages.php:49 includes/Admin/Pages.php:50 includes/PostTypes/PostTypes.php:34 assets/src/admin/screens/Schedules.js:235
+msgid "Schedules"
+msgstr "Zeitpläne"
+
+#: includes/Admin/Pages.php:54 includes/Admin/Pages.php:55 assets/src/admin/screens/Analytics.js:210 assets/src/admin/screens/Settings.js:86
+msgid "Analytics"
+msgstr "Analysen"
+
+#: includes/Admin/Pages.php:64 includes/Admin/Pages.php:65 assets/src/admin/screens/Help.js:11
+msgid "Help & Support"
+msgstr "Hilfe und Support"
+
+#: includes/Admin/Pages.php:69 includes/Admin/Pages.php:70
+msgid "Pro & Licensing"
+msgstr "Pro und Lizenzen"
+
+#: includes/Admin/PrivacyPolicy.php:26
+msgid "Bigloop Call Button & Contact Bar adds contact buttons (phone, WhatsApp, email and others) to this site. The text below describes what it stores. Adjust it to match your settings: remove the Google Analytics paragraph unless you turned on Google Analytics events, and the country paragraph unless you turned on country targeting."
+msgstr "Bigloop Call Button & Contact Bar fügt dieser Website Kontakt-Buttons hinzu (Telefon, WhatsApp, E-Mail und weitere). Der folgende Text beschreibt, was gespeichert wird. Passe ihn an deine Einstellungen an: Entferne den Absatz zu Google Analytics, sofern du keine Google-Analytics-Ereignisse aktiviert hast, und den Absatz zum Land, sofern du kein Länder-Targeting aktiviert hast."
+
+#: includes/Admin/PrivacyPolicy.php:27
+msgid "Suggested text:"
+msgstr "Vorgeschlagener Text:"
+
+#: includes/Admin/PrivacyPolicy.php:28
+msgid "When you use one of the contact buttons on this site, we record anonymous usage statistics on our own server: which button was used, the type of device (desktop, tablet or mobile), the page and the time. We do not store your IP address, browser details, cookies or any information that identifies you, and these statistics are never shared with third parties."
+msgstr "Wenn du einen der Kontakt-Buttons auf dieser Website nutzt, erfassen wir anonyme Nutzungsstatistiken auf unserem eigenen Server: welcher Button genutzt wurde, die Art des Geräts (Desktop, Tablet oder Mobilgerät), die Seite und die Uhrzeit. Wir speichern weder deine IP-Adresse noch Browserdetails, Cookies oder sonstige Informationen, die dich identifizieren, und diese Statistiken werden nie an Dritte weitergegeben."
+
+#: includes/Admin/PrivacyPolicy.php:29
+msgid "If this site uses Google Analytics, a button click may also be reported to Google Analytics as an event, under Google's privacy policy."
+msgstr "Wenn diese Website Google Analytics nutzt, kann ein Klick auf einen Button gemäß der Datenschutzerklärung von Google auch als Ereignis an Google Analytics gemeldet werden."
+
+#: includes/Admin/PrivacyPolicy.php:30
+msgid "Some buttons may be shown or hidden depending on your country. The country is provided by our hosting or CDN provider and is not stored on our server; your browser keeps the two-letter country code in session storage until you close the tab, so it is not looked up on every page. Choosing a button opens the corresponding app or service (for example your phone app, WhatsApp or email), and that service's own privacy policy applies."
+msgstr "Manche Buttons werden je nach deinem Land ein- oder ausgeblendet. Das Land wird von unserem Hosting- oder CDN-Anbieter bereitgestellt und nicht auf unserem Server gespeichert; dein Browser behält den zweistelligen Ländercode im Sitzungsspeicher, bis du den Tab schließt, damit er nicht auf jeder Seite ermittelt wird. Wenn du einen Button wählst, öffnet sich die jeweilige App oder der jeweilige Dienst (zum Beispiel deine Telefon-App, WhatsApp oder E-Mail), und es gilt die Datenschutzerklärung dieses Dienstes."
+
+#: includes/Admin/PrivacyPolicy.php:32 assets/src/admin/screens/Overview.js:200
+msgid "Bigloop Call Button & Contact Bar"
+msgstr "Bigloop Call Button & Contact Bar"
+
+#: includes/Conditions/ConditionRegistry.php:151
+msgid "Choose a condition."
+msgstr "Wähle eine Bedingung."
+
+#: includes/Conditions/ConditionRegistry.php:155
+msgid "Choose how this condition should match."
+msgstr "Wähle, wie diese Bedingung zutreffen soll."
+
+#: includes/Conditions/ConditionRegistry.php:193
+msgid "Choose a value for this condition."
+msgstr "Wähle einen Wert für diese Bedingung."
+
+#: includes/Conditions/ConditionRegistry.php:213 includes/Conditions/ConditionRegistry.php:351
+msgid "is"
+msgstr "ist"
+
+#: includes/Conditions/ConditionRegistry.php:214
+msgid "is not"
+msgstr "ist nicht"
+
+#: includes/Conditions/ConditionRegistry.php:230
+msgid "Page"
+msgstr "Seite"
+
+#: includes/Conditions/ConditionRegistry.php:231 includes/Conditions/ConditionRegistry.php:243 includes/Conditions/ConditionRegistry.php:255 includes/Conditions/ConditionRegistry.php:270 includes/Conditions/ConditionRegistry.php:285 assets/src/admin/screens/WidgetEditor.js:244
+msgid "Content"
+msgstr "Inhalt"
+
+#: includes/Conditions/ConditionRegistry.php:242
+msgid "Post"
+msgstr "Beitrag"
+
+#: includes/Conditions/ConditionRegistry.php:254
+msgid "Post type"
+msgstr "Inhaltstyp"
+
+#: includes/Conditions/ConditionRegistry.php:269
+msgid "Category, tag or taxonomy"
+msgstr "Kategorie, Schlagwort oder Taxonomie"
+
+#: includes/Conditions/ConditionRegistry.php:272
+msgid "has / is in"
+msgstr "hat / ist in"
+
+#: includes/Conditions/ConditionRegistry.php:273
+msgid "does not have"
+msgstr "hat nicht"
+
+#: includes/Conditions/ConditionRegistry.php:284
+msgid "Special page"
+msgstr "Spezielle Seite"
+
+#: includes/Conditions/ConditionRegistry.php:299
+msgid "URL path"
+msgstr "URL-Pfad"
+
+#: includes/Conditions/ConditionRegistry.php:300 includes/Conditions/ConditionRegistry.php:333
+msgid "Address"
+msgstr "Adresse"
+
+#: includes/Conditions/ConditionRegistry.php:302
+msgid "contains"
+msgstr "enthält"
+
+#: includes/Conditions/ConditionRegistry.php:303
+msgid "does not contain"
+msgstr "enthält nicht"
+
+#: includes/Conditions/ConditionRegistry.php:304
+msgid "starts with"
+msgstr "beginnt mit"
+
+#: includes/Conditions/ConditionRegistry.php:305
+msgid "ends with"
+msgstr "endet mit"
+
+#: includes/Conditions/ConditionRegistry.php:306
+msgid "is exactly"
+msgstr "ist genau"
+
+#: includes/Conditions/ConditionRegistry.php:332
+msgid "URL parameter"
+msgstr "URL-Parameter"
+
+#: includes/Conditions/ConditionRegistry.php:335
+msgid "is present"
+msgstr "ist vorhanden"
+
+#: includes/Conditions/ConditionRegistry.php:336
+msgid "is not present"
+msgstr "ist nicht vorhanden"
+
+#: includes/Conditions/ConditionRegistry.php:337
+msgid "equals"
+msgstr "ist gleich"
+
+#: includes/Conditions/ConditionRegistry.php:341
+msgid "Checked in the visitor's browser, so it works with page caching (e.g. ?utm_source=google)."
+msgstr "Wird im Browser des Besuchers geprüft und funktioniert daher mit Seiten-Caching (z. B. ?utm_source=google)."
+
+#: includes/Conditions/ConditionRegistry.php:349 includes/Conditions/ConditionRegistry.php:350 includes/Conditions/ConditionRegistry.php:364 includes/Conditions/ConditionRegistry.php:382
+msgid "Visitor"
+msgstr "Besucher"
+
+#: includes/Conditions/ConditionRegistry.php:363
+msgid "Country"
+msgstr "Land"
+
+#: includes/Conditions/ConditionRegistry.php:366 includes/Conditions/ConditionRegistry.php:384
+msgid "is one of"
+msgstr "ist eines von"
+
+#: includes/Conditions/ConditionRegistry.php:367 includes/Conditions/ConditionRegistry.php:385
+msgid "is not one of"
+msgstr "ist keines von"
+
+#: includes/Conditions/ConditionRegistry.php:372
+msgid "Needs country detection turned on in Settings → Privacy & location."
+msgstr "Erfordert die aktivierte Länder-Erkennung unter Einstellungen → Datenschutz und Standort."
+
+#: includes/Conditions/ConditionRegistry.php:381
+msgid "Language"
+msgstr "Sprache"
+
+#: includes/Conditions/ConditionRegistry.php:393
+msgid "Uses the language chosen in WPML or Polylang, or the site language."
+msgstr "Verwendet die in WPML oder Polylang gewählte Sprache oder die Sprache der Website."
+
+#: includes/Conditions/ConditionRegistry.php:403
+msgid "Product"
+msgstr "Produkt"
+
+#: includes/Conditions/ConditionRegistry.php:416
+msgid "Product category"
+msgstr "Produktkategorie"
+
+#: includes/Conditions/ConditionRegistry.php:419
+msgid "is in"
+msgstr "ist in"
+
+#: includes/Conditions/ConditionRegistry.php:420
+msgid "is not in"
+msgstr "ist nicht in"
+
+#: includes/Conditions/ConditionRegistry.php:432
+msgid "Shop page"
+msgstr "Shop-Seite"
+
+#. translators: 1: required PHP version, 2: required WordPress version, 3: current PHP version, 4: current WordPress version.
+#: includes/Core/Requirements.php:44
+#, php-format
+msgid "Bigloop Call Button & Contact Bar requires PHP %1$s+ and WordPress %2$s+. This site runs PHP %3$s and WordPress %4$s. The plugin is inactive until the site is updated."
+msgstr "Bigloop Call Button & Contact Bar benötigt PHP %1$s+ und WordPress %2$s+. Diese Website nutzt PHP %3$s und WordPress %4$s. Das Plugin bleibt inaktiv, bis die Website aktualisiert ist."
+
+#: includes/Domain/ActionSanitizer.php:71
+msgid "Choose an action type."
+msgstr "Wähle einen Aktionstyp."
+
+#: includes/Domain/ScheduleSanitizer.php:101
+msgid "Choose the first closed day."
+msgstr "Wähle den ersten Schließtag."
+
+#: includes/Domain/ScheduleSanitizer.php:109
+msgid "The last day must be on or after the first day."
+msgstr "Der letzte Tag muss am oder nach dem ersten Tag liegen."
+
+#: includes/Domain/ScheduleSanitizer.php:123
+msgid "Choose a date."
+msgstr "Wähle ein Datum."
+
+#: includes/Domain/ScheduleSanitizer.php:127
+msgid "This date already has special hours."
+msgstr "Für dieses Datum gibt es bereits besondere Zeiten."
+
+#: includes/Domain/ScheduleSanitizer.php:168
+msgid "Use times like 09:00 and 17:30."
+msgstr "Verwende Zeiten wie 09:00 und 17:30."
+
+#: includes/Domain/ScheduleSanitizer.php:172
+msgid "Opening and closing times must differ."
+msgstr "Öffnungs- und Schließzeit müssen sich unterscheiden."
+
+#: includes/Domain/ScheduleSanitizer.php:65
+msgid "Give the schedule a name, e.g. \"Office hours\"."
+msgstr "Gib dem Zeitplan einen Namen, z. B. „Bürozeiten“."
+
+#: includes/Domain/ScheduleSanitizer.php:71
+msgid "Choose a timezone from the list."
+msgstr "Wähle eine Zeitzone aus der Liste."
+
+#: includes/Domain/ScheduleSanitizer.php:87 includes/Domain/ScheduleSanitizer.php:105
+msgid "Use a valid date."
+msgstr "Verwende ein gültiges Datum."
+
+#: includes/Domain/ScheduleSanitizer.php:93
+msgid "The end date must be on or after the start date."
+msgstr "Das Enddatum muss am oder nach dem Startdatum liegen."
+
+#: includes/Domain/WidgetSanitizer.php:383
+msgid "Choose a widget type."
+msgstr "Wähle einen Widget-Typ."
+
+#: includes/Domain/WidgetSanitizer.php:390
+msgid "Use 100 characters or fewer."
+msgstr "Verwende höchstens 100 Zeichen."
+
+#: includes/Domain/WidgetSanitizer.php:393
+msgid "Give the widget a name so you can find it later."
+msgstr "Gib dem Widget einen Namen, damit du es später wiederfindest."
+
+#: includes/Domain/WidgetSanitizer.php:398 includes/Domain/ActionSanitizer.php:112 includes/Domain/ActionSanitizer.php:118
+msgid "Must be true or false."
+msgstr "Muss true oder false sein."
+
+#: includes/Domain/WidgetSanitizer.php:414
+msgid "This action no longer exists. Remove it from the widget."
+msgstr "Diese Aktion existiert nicht mehr. Entferne sie aus dem Widget."
+
+#: includes/Domain/WidgetSanitizer.php:423
+msgid "Use 60 characters or fewer."
+msgstr "Verwende höchstens 60 Zeichen."
+
+#: includes/Domain/WidgetSanitizer.php:428
+msgid "Choose when this action is shown."
+msgstr "Wähle, wann diese Aktion angezeigt wird."
+
+#: includes/Domain/WidgetSanitizer.php:441
+msgid "Choose a schedule."
+msgstr "Wähle einen Zeitplan."
+
+#: includes/Domain/WidgetSanitizer.php:444
+msgid "This schedule no longer exists. Choose another one."
+msgstr "Dieser Zeitplan existiert nicht mehr. Wähle einen anderen."
+
+#: includes/Domain/WidgetSanitizer.php:449
+msgid "Choose which schedule this widget follows."
+msgstr "Wähle, welchem Zeitplan dieses Widget folgt."
+
+#: includes/Domain/WidgetSanitizer.php:460
+msgid "A single button opens one action. Choose \"Expandable menu\" or \"Contact bar\" to show several."
+msgstr "Ein einzelner Button öffnet eine Aktion. Wähle „Ausklappbares Menü“ oder „Kontaktleiste“, um mehrere anzuzeigen."
+
+#: includes/Domain/WidgetSanitizer.php:463 includes/REST/WidgetsController.php:397
+msgid "Add at least one action before enabling this widget."
+msgstr "Füge mindestens eine Aktion hinzu, bevor du dieses Widget aktivierst."
+
+#: includes/Domain/WidgetSanitizer.php:601
+msgid "Enter a font family name only, e.g. Inter or Open Sans."
+msgstr "Gib nur den Namen einer Schriftfamilie ein, z. B. Inter oder Open Sans."
+
+#. translators: 1: minimum, 2: maximum
+#: includes/Domain/WidgetSanitizer.php:605
+#, php-format
+msgid "Enter a whole number between %1$d and %2$d."
+msgstr "Gib eine ganze Zahl zwischen %1$d und %2$d ein."
+
+#: includes/Domain/WidgetSanitizer.php:607 includes/Domain/ActionSanitizer.php:102
+msgid "Use a hex colour such as #1a73e8."
+msgstr "Verwende eine Hex-Farbe wie #1a73e8."
+
+#: includes/Domain/WidgetSanitizer.php:609 includes/Domain/ActionSanitizer.php:94
+msgid "Choose an icon from the library."
+msgstr "Wähle ein Symbol aus der Bibliothek."
+
+#: includes/Domain/WidgetSanitizer.php:611
+msgid "Choose one of the available options."
+msgstr "Wähle eine der verfügbaren Optionen."
+
+#. translators: %s: widget name
+#: includes/Frontend/FrontendController.php:349
+#, php-format
+msgid "Preview: %s"
+msgstr "Vorschau: %s"
+
+#: includes/Integrations/Elementor/ContactWidget.php:106 assets/src/block/index.js:52
+msgid "Display"
+msgstr "Darstellung"
+
+#: includes/Integrations/Elementor/ContactWidget.php:109
+msgid "Buttons in the page"
+msgstr "Buttons in der Seite"
+
+#: includes/Integrations/Elementor/ContactWidget.php:110
+msgid "Floating on this page"
+msgstr "Schwebend auf dieser Seite"
+
+#: includes/Integrations/Elementor/ContactWidget.php:118 assets/src/block/index.js:63
+msgid "Alignment"
+msgstr "Ausrichtung"
+
+#: includes/Integrations/Elementor/ContactWidget.php:122 assets/src/admin/screens/WidgetEditor.js:642 assets/src/block/index.js:66
+msgid "Left"
+msgstr "Links"
+
+#: includes/Integrations/Elementor/ContactWidget.php:126 assets/src/block/index.js:67
+msgid "Center"
+msgstr "Mitte"
+
+#: includes/Integrations/Elementor/ContactWidget.php:130 assets/src/admin/screens/WidgetEditor.js:644 assets/src/block/index.js:68
+msgid "Right"
+msgstr "Rechts"
+
+#. translators: %s: link to the widgets screen
+#: includes/Integrations/Elementor/ContactWidget.php:144
+#, php-format
+msgid "Design the widget and its actions in %s."
+msgstr "Gestalte das Widget und seine Aktionen unter %s."
+
+#: includes/Integrations/Elementor/ContactWidget.php:145
+msgid "Bigloop Contact → Contact Widgets"
+msgstr "Bigloop Contact → Kontakt-Widgets"
+
+#: includes/Integrations/Elementor/ContactWidget.php:177
+msgid "Choose a contact widget in the panel."
+msgstr "Wähle im Seitenbereich ein Kontakt-Widget."
+
+#: includes/Integrations/Elementor/ContactWidget.php:179
+msgid "This widget floats on the page. Preview the page to see it."
+msgstr "Dieses Widget schwebt über der Seite. Sieh dir die Seitenvorschau an, um es zu sehen."
+
+#: includes/Integrations/Elementor/ContactWidget.php:181
+msgid "This contact widget is disabled or has no active actions."
+msgstr "Dieses Kontakt-Widget ist deaktiviert oder hat keine aktiven Aktionen."
+
+#: includes/Integrations/Elementor/ContactWidget.php:37
+msgid "Contact Widget"
+msgstr "Kontakt-Widget"
+
+#: includes/Integrations/Elementor/ContactWidget.php:73
+msgid "— Choose a widget —"
+msgstr "— Widget auswählen —"
+
+#. translators: %s: widget name
+#: includes/Integrations/Elementor/ContactWidget.php:79
+#, php-format
+msgid "%s (disabled)"
+msgstr "%s (deaktiviert)"
+
+#: includes/Integrations/Elementor/ContactWidget.php:92 assets/src/block/index.js:39
+msgid "Contact widget"
+msgstr "Kontakt-Widget"
+
+#: includes/Integrations/Elementor/ContactWidget.php:97 assets/src/admin/screens/Widgets.js:226 assets/src/block/index.js:49
+msgid "Widget"
+msgstr "Widget"
+
+#: includes/PostTypes/PostTypes.php:32
+msgid "Contact widgets"
+msgstr "Kontakt-Widgets"
+
+#: includes/PostTypes/PostTypes.php:33 assets/src/admin/screens/Overview.js:95
+msgid "Contact actions"
+msgstr "Kontaktaktionen"
+
+#: includes/PostTypes/PostTypes.php:35 assets/src/admin/components/PresetsModal.js:107
+msgid "Design presets"
+msgstr "Design-Vorlagen"
+
+#: includes/Presets/BuiltinPresets.php:100
+msgid "WhatsApp Green"
+msgstr "WhatsApp-Grün"
+
+#: includes/Presets/BuiltinPresets.php:101
+msgid "WhatsApp-style green, darkened slightly so white text stays readable."
+msgstr "Grün im WhatsApp-Stil, leicht abgedunkelt, damit weißer Text gut lesbar bleibt."
+
+#: includes/Presets/BuiltinPresets.php:132
+msgid "Professional Business"
+msgstr "Professionelles Unternehmen"
+
+#: includes/Presets/BuiltinPresets.php:133
+msgid "Navy squircle, refined type and a subtle border."
+msgstr "Marineblaues Squircle, edle Schrift und ein dezenter Rahmen."
+
+#: includes/Presets/BuiltinPresets.php:168
+msgid "Medical Practice"
+msgstr "Arztpraxis"
+
+#: includes/Presets/BuiltinPresets.php:169
+msgid "Calm teal, soft rounded corners, reassuring and clear."
+msgstr "Ruhiges Petrol, weich abgerundete Ecken, vertrauenswürdig und klar."
+
+#: includes/Presets/BuiltinPresets.php:202
+msgid "Restaurant"
+msgstr "Restaurant"
+
+#: includes/Presets/BuiltinPresets.php:203
+msgid "Warm terracotta pill with \"Reserve\" energy."
+msgstr "Warme Terrakotta-Pille mit „Reservieren“-Energie."
+
+#: includes/Presets/BuiltinPresets.php:237
+msgid "Real Estate"
+msgstr "Immobilien"
+
+#: includes/Presets/BuiltinPresets.php:238
+msgid "Charcoal and gold, premium and understated."
+msgstr "Anthrazit und Gold, hochwertig und zurückhaltend."
+
+#: includes/Presets/BuiltinPresets.php:26
+msgid "Modern Minimal"
+msgstr "Modern minimal"
+
+#: includes/Presets/BuiltinPresets.php:27
+msgid "Squircle shape, frosted white button, quiet shadows."
+msgstr "Squircle-Form, mattweißer Button, leise Schatten."
+
+#: includes/Presets/BuiltinPresets.php:275
+msgid "Service Business"
+msgstr "Dienstleistungsbetrieb"
+
+#: includes/Presets/BuiltinPresets.php:276
+msgid "Bold blue, big tap target, built for \"call now\"."
+msgstr "Kräftiges Blau, große Tippfläche, gemacht für „jetzt anrufen“."
+
+#: includes/Presets/BuiltinPresets.php:309
+msgid "Dark Modern"
+msgstr "Dunkel modern"
+
+#: includes/Presets/BuiltinPresets.php:310
+msgid "Near-black squircle with a soft glow on hover."
+msgstr "Fast schwarzes Squircle mit sanftem Leuchten beim Darüberfahren."
+
+#: includes/Presets/BuiltinPresets.php:347
+msgid "Colorful Contact Bar"
+msgstr "Bunte Kontaktleiste"
+
+#: includes/Presets/BuiltinPresets.php:348
+msgid "Each action in its own colour, edge to edge."
+msgstr "Jede Aktion in ihrer eigenen Farbe, von Rand zu Rand."
+
+#: includes/Presets/BuiltinPresets.php:66
+msgid "Classic Call Button"
+msgstr "Klassischer Anruf-Button"
+
+#: includes/Presets/BuiltinPresets.php:67
+msgid "The familiar green circle with a gentle pulse."
+msgstr "Der vertraute grüne Kreis mit sanftem Pulsieren."
+
+#: includes/Rendering/Renderer.php:182
+msgid "Contact us"
+msgstr "Kontakt aufnehmen"
+
+#: includes/Rendering/Renderer.php:183 includes/Rendering/Renderer.php:249
+msgid "Contact options"
+msgstr "Kontaktmöglichkeiten"
+
+#: includes/REST/ActionsController.php:406
+msgid "Action not found."
+msgstr "Aktion nicht gefunden."
+
+#: includes/REST/AnalyticsController.php:138
+msgid "You are not allowed to view these statistics."
+msgstr "Du darfst diese Statistiken nicht ansehen."
+
+#: includes/REST/AnalyticsController.php:175
+msgid "Choose a valid date range."
+msgstr "Wähle einen gültigen Zeitraum."
+
+#: includes/REST/AnalyticsController.php:179
+msgid "Choose a range of two years or less."
+msgstr "Wähle einen Zeitraum von höchstens zwei Jahren."
+
+#: includes/REST/Controller.php:38
+msgid "You are not allowed to manage Bigloop Contact."
+msgstr "Du darfst Bigloop Contact nicht verwalten."
+
+#: includes/REST/PresetsController.php:238
+msgid "Give the preset a name (up to 60 characters)."
+msgstr "Gib der Vorlage einen Namen (bis zu 60 Zeichen)."
+
+#: includes/REST/PresetsController.php:242
+msgid "Use 160 characters or fewer."
+msgstr "Verwende höchstens 160 Zeichen."
+
+#: includes/REST/PresetsController.php:247
+msgid "A preset needs at least one style setting."
+msgstr "Eine Vorlage braucht mindestens eine Stileinstellung."
+
+#: includes/REST/PresetsController.php:293
+msgid "Preset not found."
+msgstr "Vorlage nicht gefunden."
+
+#. translators: %s: schedule name
+#: includes/REST/SchedulesController.php:266 includes/REST/PresetsController.php:216 includes/REST/ActionsController.php:326 includes/Repositories/WidgetRepository.php:61
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (Kopie)"
+
+#: includes/REST/SchedulesController.php:381
+msgid "Schedule not found."
+msgstr "Zeitplan nicht gefunden."
+
+#: includes/REST/SettingsController.php:79
+msgid "Some settings are invalid. Nothing was saved."
+msgstr "Einige Einstellungen sind ungültig. Es wurde nichts gespeichert."
+
+#: includes/REST/WidgetsController.php:412
+msgid "Provide the widget ids in order."
+msgstr "Gib die Widget-IDs in der richtigen Reihenfolge an."
+
+#: includes/REST/WidgetsController.php:450 includes/Repositories/WidgetRepository.php:56
+msgid "Widget not found."
+msgstr "Widget nicht gefunden."
+
+#: includes/REST/WidgetsController.php:462 includes/REST/SchedulesController.php:393 includes/REST/PresetsController.php:252 includes/REST/ActionsController.php:418 assets/src/admin/components/ActionEditor.js:201
+msgid "Please fix the highlighted fields."
+msgstr "Bitte korrigiere die markierten Felder."
+
+#: includes/Settings/Settings.php:80
+msgid "Use letters, numbers and underscores, starting with a letter."
+msgstr "Verwende Buchstaben, Ziffern und Unterstriche, beginnend mit einem Buchstaben."
+
+#: includes/Settings/Settings.php:98
+msgid "Use a server variable name containing GEO or COUNTRY, e.g. GEOIP_COUNTRY_CODE."
+msgstr "Verwende einen Servervariablennamen mit GEO oder COUNTRY, z. B. GEOIP_COUNTRY_CODE."

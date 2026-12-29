@@ -10,6 +10,7 @@ namespace Bigloop\CallButton\Admin;
 use Bigloop\CallButton\API\Api;
 use Bigloop\CallButton\Core\Permissions;
 use Bigloop\CallButton\REST\RestServiceProvider;
+use Bigloop\CallButton\Rendering\MenuStyles;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -37,8 +38,8 @@ final class AdminApp {
 		$parent = Pages::PARENT;
 
 		$this->hooks[] = (string) add_menu_page(
-			__( 'Bigloop Contact', 'bigloop-call-button' ),
-			__( 'Bigloop Contact', 'bigloop-call-button' ),
+			__( 'Bigloop Contact', 'bigloop-call-button-contact-bar' ),
+			__( 'Bigloop Contact', 'bigloop-call-button-contact-bar' ),
 			Permissions::MANAGE,
 			$parent,
 			array( $this, 'render' ),
@@ -49,7 +50,7 @@ final class AdminApp {
 		foreach ( $pages as $page ) {
 			$hook = add_submenu_page(
 				$parent,
-				$page['title'] . ' ‹ ' . __( 'Bigloop Contact', 'bigloop-call-button' ),
+				$page['title'] . ' ‹ ' . __( 'Bigloop Contact', 'bigloop-call-button-contact-bar' ),
 				$page['menu'],
 				Permissions::MANAGE,
 				$page['slug'],
@@ -77,9 +78,9 @@ final class AdminApp {
 	 * @return void
 	 */
 	public function render(): void {
-		echo '<div class="wrap blcb-wrap"><h1 class="screen-reader-text">' . esc_html__( 'Bigloop Contact', 'bigloop-call-button' ) . '</h1>';
-		echo '<div id="blcb-admin-root" class="blcb-app" aria-live="polite"><div class="blcb-boot"><span class="blcb-boot__spinner" aria-hidden="true"></span>' . esc_html__( 'Loading…', 'bigloop-call-button' ) . '</div></div>';
-		echo '<noscript><div class="notice notice-error"><p>' . esc_html__( 'Bigloop Contact needs JavaScript enabled in your browser to show its dashboard.', 'bigloop-call-button' ) . '</p></div></noscript>';
+		echo '<div class="wrap blcb-wrap"><h1 class="screen-reader-text">' . esc_html__( 'Bigloop Contact', 'bigloop-call-button-contact-bar' ) . '</h1>';
+		echo '<div id="blcb-admin-root" class="blcb-app" aria-live="polite"><div class="blcb-boot"><span class="blcb-boot__spinner" aria-hidden="true"></span>' . esc_html__( 'Loading…', 'bigloop-call-button-contact-bar' ) . '</div></div>';
+		echo '<noscript><div class="notice notice-error"><p>' . esc_html__( 'Bigloop Contact needs JavaScript enabled in your browser to show its dashboard.', 'bigloop-call-button-contact-bar' ) . '</p></div></noscript>';
 		echo '</div>';
 	}
 
@@ -99,7 +100,7 @@ final class AdminApp {
 			add_action(
 				'admin_notices',
 				static function () {
-					echo '<div class="notice notice-error"><p>' . esc_html__( 'Bigloop Contact admin assets are missing. If you installed from source, run "npm run build".', 'bigloop-call-button' ) . '</p></div>';
+					echo '<div class="notice notice-error"><p>' . esc_html__( 'Bigloop Contact admin assets are missing. If you installed from source, run "npm run build".', 'bigloop-call-button-contact-bar' ) . '</p></div>';
 				}
 			);
 			return;
@@ -107,7 +108,7 @@ final class AdminApp {
 		$asset = require $asset_file;
 
 		wp_enqueue_script( self::HANDLE, BLCB_URL . 'assets/build/admin.js', $asset['dependencies'], $asset['version'], true );
-		wp_set_script_translations( self::HANDLE, 'bigloop-call-button', BLCB_DIR . 'languages' );
+		wp_set_script_translations( self::HANDLE, 'bigloop-call-button-contact-bar' ); // Language packs first, then the bundled files (I18n\Languages).
 
 		if ( is_readable( BLCB_DIR . 'assets/build/admin.css' ) ) {
 			wp_enqueue_style( self::HANDLE, BLCB_URL . 'assets/build/admin.css', array(), $asset['version'] );
@@ -148,8 +149,8 @@ final class AdminApp {
 			'bigloop_cb/admin_links',
 			array(
 				'website' => 'https://bigloop.dev/',
-				'support' => 'https://wordpress.org/support/plugin/bigloop-call-button/',
-				'review'  => 'https://wordpress.org/support/plugin/bigloop-call-button/reviews/#new-post',
+				'support' => 'https://wordpress.org/support/plugin/bigloop-call-button-contact-bar/',
+				'review'  => 'https://wordpress.org/support/plugin/bigloop-call-button-contact-bar/reviews/#new-post',
 			)
 		);
 
@@ -166,6 +167,26 @@ final class AdminApp {
 			'iconsUrl'      => BLCB_URL . 'assets/icons/icons.json?ver=' . rawurlencode( BLCB_VERSION ),
 			'frontendCss'   => BLCB_URL . 'assets/build/frontend.css?ver=' . rawurlencode( BLCB_VERSION ),
 			'frontendJs'    => BLCB_URL . 'assets/build/frontend.js?ver=' . rawurlencode( BLCB_VERSION ),
+			'menuStyles'    => MenuStyles::available(),
+			'pro'           => array(
+				'active' => ProInfo::status()['active'],
+				'url'    => ProInfo::url(),
+			),
+			/**
+			 * Filters extra stylesheets and scripts loaded into the builder's live preview, so extensions that
+			 * style widgets (e.g. extra menu layouts) look the same there as on the site.
+			 *
+			 * @since 0.7.0
+			 *
+			 * @param array{css: string[], js: string[]} $assets URLs.
+			 */
+			'previewAssets' => (array) apply_filters(
+				'bigloop_cb/preview_assets',
+				array(
+					'css' => array(),
+					'js'  => array(),
+				)
+			),
 			/**
 			 * Filters notices shown inside the plugin's screens (never site-wide).
 			 *
@@ -192,7 +213,7 @@ final class AdminApp {
 	}
 
 	/**
-	 * Adds "Dashboard" and "Settings" links on the Plugins screen.
+	 * Adds "Dashboard" and "Settings" links on the Plugins screen, and "Get Pro" while Pro is not active.
 	 *
 	 * @param string[] $links Links.
 	 * @return string[]
@@ -201,9 +222,12 @@ final class AdminApp {
 		$pages = Pages::all();
 		array_unshift(
 			$links,
-			sprintf( '<a href="%s">%s</a>', esc_url( admin_url( 'admin.php?page=' . $pages['overview']['slug'] ) ), esc_html__( 'Dashboard', 'bigloop-call-button' ) ),
-			sprintf( '<a href="%s">%s</a>', esc_url( admin_url( 'admin.php?page=' . $pages['settings']['slug'] ) ), esc_html__( 'Settings', 'bigloop-call-button' ) )
+			sprintf( '<a href="%s">%s</a>', esc_url( admin_url( 'admin.php?page=' . $pages['overview']['slug'] ) ), esc_html__( 'Dashboard', 'bigloop-call-button-contact-bar' ) ),
+			sprintf( '<a href="%s">%s</a>', esc_url( admin_url( 'admin.php?page=' . $pages['settings']['slug'] ) ), esc_html__( 'Settings', 'bigloop-call-button-contact-bar' ) )
 		);
+		if ( ! ProInfo::status()['active'] && isset( $pages['pro'] ) ) {
+			$links[] = sprintf( '<a href="%s" style="font-weight:600;color:#4338ca">%s</a>', esc_url( admin_url( 'admin.php?page=' . $pages['pro']['slug'] ) ), esc_html__( 'Get Pro', 'bigloop-call-button-contact-bar' ) );
+		}
 		return (array) $links;
 	}
 

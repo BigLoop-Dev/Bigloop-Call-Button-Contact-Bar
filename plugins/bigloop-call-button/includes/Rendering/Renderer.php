@@ -35,12 +35,33 @@ final class Renderer {
 	private $inline_count = 0;
 
 	/**
+	 * Lets extensions adjust a compiled widget just before it renders (used for translations).
+	 *
+	 * @param array<string,mixed> $w Compiled widget.
+	 * @return array<string,mixed>
+	 */
+	private function prepare( array $w ): array {
+		/**
+		 * Filters a compiled widget just before its markup is built.
+		 *
+		 * The plugin uses it to put widget and action text into the visitor's language.
+		 *
+		 * @since 0.8.0
+		 *
+		 * @param array $w Compiled widget.
+		 */
+		$out = apply_filters( 'bigloop_cb/widget_for_render', $w );
+		return is_array( $out ) && isset( $out['config'], $out['actions'] ) ? $out : $w;
+	}
+
+	/**
 	 * Floating widget markup (button, menu or bar).
 	 *
 	 * @param array<string,mixed> $w Compiled widget.
 	 * @return string
 	 */
 	public function floating( array $w ): string {
+		$w = $this->prepare( $w );
 		switch ( $w['config']['type'] ?? '' ) {
 			case 'button':
 				return $this->button( $w );
@@ -158,9 +179,11 @@ final class Renderer {
 	private function menu( array $w ): string {
 		$c          = $w['config'];
 		$show_label = ! empty( $c['content']['show_label'] );
-		$label      = '' !== (string) ( $c['content']['label'] ?? '' ) ? (string) $c['content']['label'] : __( 'Contact us', 'bigloop-call-button' );
-		$menu_label = '' !== (string) ( $c['content']['menu_label'] ?? '' ) ? (string) $c['content']['menu_label'] : __( 'Contact options', 'bigloop-call-button' );
-		$hide_items = 'never' === ( $c['appearance']['item_labels'] ?? 'always' );
+		$label      = '' !== (string) ( $c['content']['label'] ?? '' ) ? (string) $c['content']['label'] : __( 'Contact us', 'bigloop-call-button-contact-bar' );
+		$menu_label = '' !== (string) ( $c['content']['menu_label'] ?? '' ) ? (string) $c['content']['menu_label'] : __( 'Contact options', 'bigloop-call-button-contact-bar' );
+		$layout     = MenuStyles::effective( $c )['layout'];
+		// Sunflower places icons around the button, so labels become tooltips; full screen always shows them.
+		$hide_items = 'sunflower' === $layout || ( 'stack' === $layout && 'never' === ( $c['appearance']['item_labels'] ?? 'always' ) );
 
 		$items = '';
 		foreach ( $w['actions'] as $action ) {
@@ -223,7 +246,7 @@ final class Renderer {
 			$items .= '<li class="blcb-bar__item" style="' . esc_attr( $this->action_vars( $action ) ) . '"' . $this->item_attrs( $w, $action ) . '>' . $this->link( $action, 'blcb-bar__link', $inner, $aria, $w['id'] ) . '</li>';
 		}
 
-		$menu_label = '' !== (string) ( $w['config']['content']['menu_label'] ?? '' ) ? (string) $w['config']['content']['menu_label'] : __( 'Contact options', 'bigloop-call-button' );
+		$menu_label = '' !== (string) ( $w['config']['content']['menu_label'] ?? '' ) ? (string) $w['config']['content']['menu_label'] : __( 'Contact options', 'bigloop-call-button-contact-bar' );
 
 		return sprintf(
 			'<nav id="%1$s" class="%2$s" data-blcb-widget="%3$d" aria-label="%4$s"%6$s><ul class="blcb-bar__list">%5$s</ul></nav>',
@@ -244,6 +267,7 @@ final class Renderer {
 	 * @return string
 	 */
 	public function inline( array $w, string $align = 'left' ) {
+		$w = $this->prepare( $w );
 		++$this->inline_count;
 		$c     = $w['config'];
 		$shape = (string) ( $c['appearance']['shape'] ?? 'rounded' );
@@ -386,9 +410,11 @@ final class Renderer {
 		}
 
 		if ( 'bar' !== $type ) {
+			// Only the stack layout is placed here; other layouts (from extensions) place their own items.
+			$stack = 'menu' !== $type || 'stack' === MenuStyles::effective( $c )['layout'];
 			foreach ( $this->device_queries() as $device => $query ) {
 				$pos  = $this->position_for( $c, $device );
-				$out .= '@media ' . $query . '{' . $id . '{' . $this->anchor_css( $pos ) . '}' . $this->panel_css( $id, (string) $pos['anchor'] ) . '}';
+				$out .= '@media ' . $query . '{' . $id . '{' . $this->anchor_css( $pos ) . '}' . ( $stack ? $this->panel_css( $id, (string) $pos['anchor'] ) : '' ) . '}';
 			}
 		}
 
@@ -634,16 +660,18 @@ final class Renderer {
 	 * @return string
 	 */
 	private function panel_css( string $id, string $anchor ): string {
-		$down  = 0 === strpos( $anchor, 'top-' );
-		$left  = false !== strpos( $anchor, 'left' );
-		$mid   = 'bottom-center' === $anchor;
-		$rules = $down ? 'top:calc(100% + var(--blcb-gap,12px));bottom:auto;flex-direction:column;' : 'bottom:calc(100% + var(--blcb-gap,12px));top:auto;flex-direction:column-reverse;';
+		$down = 0 === strpos( $anchor, 'top-' );
+		$left = false !== strpos( $anchor, 'left' );
+		$mid  = 'bottom-center' === $anchor;
+		// --blcb-dir: which way the items slide when the menu opens and closes (1 = up from the button, -1 = down).
+		$rules = $down ? 'top:calc(100% + var(--blcb-gap,12px));bottom:auto;flex-direction:column;--blcb-dir:-1;' : 'bottom:calc(100% + var(--blcb-gap,12px));top:auto;flex-direction:column-reverse;--blcb-dir:1;';
+		// --blcb-side: the side the menu hangs from (1 = right, -1 = left, 0 = centred), for sideways animations.
 		if ( $mid ) {
-			$rules .= 'left:50%;right:auto;transform:translateX(-50%);align-items:center;';
+			$rules .= 'left:50%;right:auto;transform:translateX(-50%);align-items:center;--blcb-side:0;';
 		} elseif ( $left ) {
-			$rules .= 'left:0;right:auto;transform:none;align-items:flex-start;';
+			$rules .= 'left:0;right:auto;transform:none;align-items:flex-start;--blcb-side:-1;';
 		} else {
-			$rules .= 'right:0;left:auto;transform:none;align-items:flex-end;';
+			$rules .= 'right:0;left:auto;transform:none;align-items:flex-end;--blcb-side:1;';
 		}
 		$item = $left ? 'flex-direction:row;' : 'flex-direction:row-reverse;';
 		return $id . ' .blcb-menu__list{' . $rules . '}' . $id . ' .blcb-item{' . $item . '}';
@@ -693,6 +721,11 @@ final class Renderer {
 		);
 		if ( 'bar' !== $type && false !== strpos( (string) ( $w['config']['position']['desktop']['anchor'] ?? '' ), 'left' ) ) {
 			$classes[] = 'blcb-anchor-left';
+		}
+		if ( 'menu' === $type ) {
+			$menu      = MenuStyles::effective( (array) $w['config'] );
+			$classes[] = 'blcb-layout--' . $menu['layout'];
+			$classes[] = 'blcb-menuanim--' . $menu['animation'];
 		}
 		$e         = (array) ( $w['config']['effects'] ?? array() );
 		$attention = (string) ( $e['attention'] ?? ( ! empty( $a['pulse'] ) ? 'pulse' : 'none' ) );

@@ -60,7 +60,7 @@ export default function Settings() {
 				setSaved( res.values );
 				setDraft( res.values );
 				setFieldErrors( {} );
-				toast.success( __( 'Settings saved.', 'bigloop-call-button' ) );
+				toast.success( __( 'Settings saved.', 'bigloop-call-button-contact-bar' ) );
 			} )
 			.catch( ( e ) => {
 				const { message, fieldErrors: errs } = parseError( e );
@@ -73,8 +73,8 @@ export default function Settings() {
 	if ( loadError ) {
 		return (
 			<>
-				<PageHeader title={ __( 'Settings', 'bigloop-call-button' ) } />
-				<Notice tone="danger" title={ __( 'Settings could not be loaded.', 'bigloop-call-button' ) } actions={ <Button size="sm" onClick={ load }>{ __( 'Try again', 'bigloop-call-button' ) }</Button> }>
+				<PageHeader title={ __( 'Settings', 'bigloop-call-button-contact-bar' ) } />
+				<Notice tone="danger" title={ __( 'Settings could not be loaded.', 'bigloop-call-button-contact-bar' ) } actions={ <Button size="sm" onClick={ load }>{ __( 'Try again', 'bigloop-call-button-contact-bar' ) }</Button> }>
 					{ loadError }
 				</Notice>
 			</>
@@ -82,15 +82,15 @@ export default function Settings() {
 	}
 
 	const tabs = [
-		{ id: 'general', label: __( 'General', 'bigloop-call-button' ) },
-		{ id: 'analytics', label: __( 'Analytics', 'bigloop-call-button' ) },
-		{ id: 'access', label: __( 'Access', 'bigloop-call-button' ) },
-		{ id: 'privacy', label: __( 'Privacy & location', 'bigloop-call-button' ) },
+		{ id: 'general', label: __( 'General', 'bigloop-call-button-contact-bar' ) },
+		{ id: 'analytics', label: __( 'Analytics', 'bigloop-call-button-contact-bar' ) },
+		{ id: 'access', label: __( 'Access', 'bigloop-call-button-contact-bar' ) },
+		{ id: 'privacy', label: __( 'Privacy & location', 'bigloop-call-button-contact-bar' ) },
 	];
 
 	return (
 		<div className="blcb-settings">
-			<PageHeader title={ __( 'Settings', 'bigloop-call-button' ) } description={ __( 'Site-wide options for Bigloop Contact. Widget appearance and display rules are set per widget.', 'bigloop-call-button' ) } />
+			<PageHeader title={ __( 'Settings', 'bigloop-call-button-contact-bar' ) } description={ __( 'Site-wide options for Bigloop Contact. Widget appearance and display rules are set per widget.', 'bigloop-call-button-contact-bar' ) } />
 
 			{ ! draft ? (
 				<Card>
@@ -102,13 +102,13 @@ export default function Settings() {
 				</Card>
 			) : (
 				<Card>
-					<Tabs tabs={ tabs } selected={ tab } onSelect={ setTab } label={ __( 'Settings sections', 'bigloop-call-button' ) }>
+					<Tabs tabs={ tabs } selected={ tab } onSelect={ setTab } label={ __( 'Settings sections', 'bigloop-call-button-contact-bar' ) }>
 						{ ( current ) => (
 							<div className="blcb-form">
 								{ current === 'general' && (
 									<Toggle
-										label={ __( 'Remove all data when the plugin is deleted', 'bigloop-call-button' ) }
-										help={ __( 'When enabled, deleting the plugin from the Plugins screen permanently removes all widgets, actions, schedules, presets, statistics and settings. Deactivating never removes data.', 'bigloop-call-button' ) }
+										label={ __( 'Remove all data when the plugin is deleted', 'bigloop-call-button-contact-bar' ) }
+										help={ __( 'When enabled, deleting the plugin from the Plugins screen permanently removes all widgets, actions, schedules, presets, statistics and settings. Deactivating never removes data.', 'bigloop-call-button-contact-bar' ) }
 										checked={ draft.general.delete_data_on_uninstall }
 										error={ fieldErrors[ 'general.delete_data_on_uninstall' ] }
 										onChange={ ( v ) => ( v ? setConfirmDelete( true ) : set( 'general', 'delete_data_on_uninstall', false ) ) }
@@ -117,8 +117,8 @@ export default function Settings() {
 								{ current === 'analytics' && (
 									<>
 										<Toggle
-											label={ __( 'Record clicks', 'bigloop-call-button' ) }
-											help={ __( 'Counts clicks on your contact actions and stores them on this site. No cookies, IP addresses or personal data are stored.', 'bigloop-call-button' ) }
+											label={ __( 'Record clicks', 'bigloop-call-button-contact-bar' ) }
+											help={ __( 'Counts clicks on your contact actions and stores them on this site. No cookies, IP addresses or personal data are stored.', 'bigloop-call-button-contact-bar' ) }
 											checked={ draft.analytics.enabled }
 											error={ fieldErrors[ 'analytics.enabled' ] }
 											onChange={ ( v ) => set( 'analytics', 'enabled', v ) }
@@ -126,15 +126,15 @@ export default function Settings() {
 										{ draft.analytics.enabled && (
 											<>
 												<Toggle
-													label={ __( 'Don\'t count my own clicks', 'bigloop-call-button' ) }
-													help={ __( 'Clicks by logged-in users who can manage Bigloop Contact are ignored.', 'bigloop-call-button' ) }
+													label={ __( 'Don\'t count my own clicks', 'bigloop-call-button-contact-bar' ) }
+													help={ __( 'Clicks by logged-in users who can manage Bigloop Contact are ignored.', 'bigloop-call-button-contact-bar' ) }
 													checked={ draft.analytics.exclude_admins }
 													onChange={ ( v ) => set( 'analytics', 'exclude_admins', v ) }
 												/>
 												<NumberField
-													label={ __( 'Keep detailed click records for', 'bigloop-call-button' ) }
-													help={ __( 'Daily totals are kept indefinitely. Detailed records (used for the top pages list) are deleted after this many days.', 'bigloop-call-button' ) }
-													suffix={ __( 'days', 'bigloop-call-button' ) }
+													label={ __( 'Keep detailed click records for', 'bigloop-call-button-contact-bar' ) }
+													help={ __( 'Daily totals are kept indefinitely. Detailed records (used for the top pages list) are deleted after this many days.', 'bigloop-call-button-contact-bar' ) }
+													suffix={ __( 'days', 'bigloop-call-button-contact-bar' ) }
 													min={ 7 }
 													max={ 3650 }
 													value={ draft.analytics.retention_days }
@@ -144,15 +144,15 @@ export default function Settings() {
 											</>
 										) }
 										<Toggle
-											label={ __( 'Send click events to Google Analytics', 'bigloop-call-button' ) }
-											help={ __( 'When your site already uses Google Analytics 4 or Google Tag Manager, each click is also sent as an event. This plugin never loads Google scripts itself.', 'bigloop-call-button' ) }
+											label={ __( 'Send click events to Google Analytics', 'bigloop-call-button-contact-bar' ) }
+											help={ __( 'Off by default. When you turn this on and your site already uses Google Analytics 4 or Google Tag Manager, each click is also sent to your own Google Analytics property as an event. This plugin never loads Google scripts itself.', 'bigloop-call-button-contact-bar' ) }
 											checked={ draft.analytics.ga_events }
 											onChange={ ( v ) => set( 'analytics', 'ga_events', v ) }
 										/>
 										{ draft.analytics.ga_events && (
 											<TextField
-												label={ __( 'Event name', 'bigloop-call-button' ) }
-												help={ __( 'Parameters sent with the event: widget_id, action_id, action_type and link_text.', 'bigloop-call-button' ) }
+												label={ __( 'Event name', 'bigloop-call-button-contact-bar' ) }
+												help={ __( 'Parameters sent with the event: widget_id, action_id, action_type and link_text.', 'bigloop-call-button-contact-bar' ) }
 												value={ draft.analytics.ga_event_name }
 												placeholder="bigloop_contact_click"
 												error={ fieldErrors[ 'analytics.ga_event_name' ] }
@@ -164,8 +164,8 @@ export default function Settings() {
 								{ current === 'privacy' && (
 									<>
 										<Toggle
-											label={ __( 'Enable country targeting', 'bigloop-call-button' ) }
-											help={ __( 'Lets display rules show or hide widgets by the visitor\'s country. The country is read from a header your host or CDN already adds (such as Cloudflare\'s). No external service is contacted and nothing is stored about visitors.', 'bigloop-call-button' ) }
+											label={ __( 'Enable country targeting', 'bigloop-call-button-contact-bar' ) }
+											help={ __( 'Lets display rules show or hide widgets by the visitor\'s country. The country is read from a header your host or CDN already adds (such as Cloudflare\'s). No external service is contacted and nothing is stored about visitors.', 'bigloop-call-button-contact-bar' ) }
 											checked={ draft.geo.enabled }
 											error={ fieldErrors[ 'geo.enabled' ] }
 											onChange={ ( v ) => set( 'geo', 'enabled', v ) }
@@ -173,34 +173,34 @@ export default function Settings() {
 										{ draft.geo.enabled && (
 											<>
 												<SelectField
-													label={ __( 'Country source', 'bigloop-call-button' ) }
+													label={ __( 'Country source', 'bigloop-call-button-contact-bar' ) }
 													value={ draft.geo.source }
 													error={ fieldErrors[ 'geo.source' ] }
 													onChange={ ( v ) => set( 'geo', 'source', v ) }
 													options={ [
-														{ value: 'auto', label: __( 'Automatic (Cloudflare, then server header)', 'bigloop-call-button' ) },
-														{ value: 'cloudflare', label: __( 'Cloudflare (CF-IPCountry)', 'bigloop-call-button' ) },
-														{ value: 'header', label: __( 'Server variable set by my host', 'bigloop-call-button' ) },
+														{ value: 'auto', label: __( 'Automatic (Cloudflare, then server header)', 'bigloop-call-button-contact-bar' ) },
+														{ value: 'cloudflare', label: __( 'Cloudflare (CF-IPCountry)', 'bigloop-call-button-contact-bar' ) },
+														{ value: 'header', label: __( 'Server variable set by my host', 'bigloop-call-button-contact-bar' ) },
 													] }
 												/>
 												{ draft.geo.source !== 'cloudflare' && (
 													<TextField
-														label={ __( 'Server variable name', 'bigloop-call-button' ) }
-														help={ __( 'For example GEOIP_COUNTRY_CODE or HTTP_X_COUNTRY_CODE. The name must contain GEO or COUNTRY.', 'bigloop-call-button' ) }
+														label={ __( 'Server variable name', 'bigloop-call-button-contact-bar' ) }
+														help={ __( 'For example GEOIP_COUNTRY_CODE or HTTP_X_COUNTRY_CODE. The name must contain GEO or COUNTRY.', 'bigloop-call-button-contact-bar' ) }
 														value={ draft.geo.header }
 														error={ fieldErrors[ 'geo.header' ] }
 														onChange={ ( v ) => set( 'geo', 'header', v ) }
 													/>
 												) }
-												<Notice tone="info">{ __( 'Visitors whose country can\'t be determined never match "is one of" rules and are never excluded by "is not one of" rules.', 'bigloop-call-button' ) }</Notice>
+												<Notice tone="info">{ __( 'Visitors whose country can\'t be determined never match "is one of" rules and are never excluded by "is not one of" rules.', 'bigloop-call-button-contact-bar' ) }</Notice>
 											</>
 										) }
 									</>
 								) }
 								{ current === 'access' && (
 									<Toggle
-										label={ __( 'Allow Editors to manage contact widgets', 'bigloop-call-button' ) }
-										help={ __( 'Administrators always have access. When enabled, users with the Editor role can also manage widgets, settings and analytics.', 'bigloop-call-button' ) }
+										label={ __( 'Allow Editors to manage contact widgets', 'bigloop-call-button-contact-bar' ) }
+										help={ __( 'Administrators always have access. When enabled, users with the Editor role can also manage widgets, settings and analytics.', 'bigloop-call-button-contact-bar' ) }
 										checked={ draft.access.allow_editors }
 										error={ fieldErrors[ 'access.allow_editors' ] }
 										onChange={ ( v ) => set( 'access', 'allow_editors', v ) }
@@ -213,16 +213,16 @@ export default function Settings() {
 			) }
 
 			{ draft && (
-				<div className={ `blcb-savebar${ dirty ? ' is-dirty' : '' }` } role="region" aria-label={ __( 'Save settings', 'bigloop-call-button' ) }>
+				<div className={ `blcb-savebar${ dirty ? ' is-dirty' : '' }` } role="region" aria-label={ __( 'Save settings', 'bigloop-call-button-contact-bar' ) }>
 					<span className="blcb-savebar__status" aria-live="polite">
-						{ dirty ? __( 'You have unsaved changes.', 'bigloop-call-button' ) : __( 'All changes saved.', 'bigloop-call-button' ) }
+						{ dirty ? __( 'You have unsaved changes.', 'bigloop-call-button-contact-bar' ) : __( 'All changes saved.', 'bigloop-call-button-contact-bar' ) }
 					</span>
 					<div className="blcb-savebar__actions">
 						<Button variant="ghost" disabled={ ! dirty || saving } onClick={ () => { setDraft( saved ); setFieldErrors( {} ); } }>
-							{ __( 'Discard', 'bigloop-call-button' ) }
+							{ __( 'Discard', 'bigloop-call-button-contact-bar' ) }
 						</Button>
 						<Button variant="primary" disabled={ ! dirty } busy={ saving } onClick={ save }>
-							{ __( 'Save changes', 'bigloop-call-button' ) }
+							{ __( 'Save changes', 'bigloop-call-button-contact-bar' ) }
 						</Button>
 					</div>
 				</div>
@@ -230,10 +230,10 @@ export default function Settings() {
 
 			{ confirmDelete && (
 				<ConfirmDialog
-					title={ __( 'Delete data on uninstall?', 'bigloop-call-button' ) }
-					message={ __( 'If you later delete the plugin, all widgets, statistics and settings will be permanently removed. This cannot be undone. You can turn this off again at any time before deleting.', 'bigloop-call-button' ) }
-					confirmLabel={ __( 'Yes, enable', 'bigloop-call-button' ) }
-					cancelLabel={ __( 'Cancel', 'bigloop-call-button' ) }
+					title={ __( 'Delete data on uninstall?', 'bigloop-call-button-contact-bar' ) }
+					message={ __( 'If you later delete the plugin, all widgets, statistics and settings will be permanently removed. This cannot be undone. You can turn this off again at any time before deleting.', 'bigloop-call-button-contact-bar' ) }
+					confirmLabel={ __( 'Yes, enable', 'bigloop-call-button-contact-bar' ) }
+					cancelLabel={ __( 'Cancel', 'bigloop-call-button-contact-bar' ) }
 					destructive
 					onCancel={ () => setConfirmDelete( false ) }
 					onConfirm={ () => {

@@ -1,0 +1,3916 @@
+# Copyright (C) 2026 Bigloop
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Bigloop Call Button & Contact Bar\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bigloop-call-button-contact-bar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: bigloop-call-button-contact-bar\n"
+"Language: hi_IN\n"
+"Language-Team: Hindi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: assets/src/admin/App.js:115 assets/src/admin/components/ProLock.js:37
+msgid "Available in Pro: see what it adds"
+msgstr "Pro में उपलब्ध: देखें कि इसमें क्या जुड़ता है"
+
+#: assets/src/admin/App.js:121
+msgid "(Pro)"
+msgstr "(Pro)"
+
+#: assets/src/admin/App.js:130 assets/src/admin/components/ProLock.js:22 assets/src/admin/screens/Pro.js:542
+msgid "Pro"
+msgstr "Pro"
+
+#: assets/src/admin/App.js:28 assets/src/admin/screens/Pro.js:196
+msgid "Leads"
+msgstr "लीड"
+
+#: assets/src/admin/App.js:29
+msgid "Campaigns"
+msgstr "कैंपेन"
+
+#: assets/src/admin/App.js:91
+msgid "Dismiss notification"
+msgstr "सूचना बंद करें"
+
+#: assets/src/admin/App.js:99
+msgid "Bigloop Contact sections"
+msgstr "Bigloop Contact के अनुभाग"
+
+#: assets/src/admin/components/ActionEditor.js:108
+msgid "Action created."
+msgstr "ऐक्शन बनाया गया।"
+
+#: assets/src/admin/components/ActionEditor.js:108
+msgid "Action saved."
+msgstr "ऐक्शन सहेजा गया।"
+
+#: assets/src/admin/components/ActionEditor.js:123
+msgid "New contact action"
+msgstr "नया संपर्क ऐक्शन"
+
+#: assets/src/admin/components/ActionEditor.js:123
+msgid "What should happen when a visitor taps this action?"
+msgstr "जब कोई विज़िटर इस ऐक्शन पर टैप करे तो क्या होना चाहिए?"
+
+#: assets/src/admin/components/ActionEditor.js:123 assets/src/admin/components/ActionEditor.js:182 assets/src/admin/components/IconPicker.js:27 assets/src/admin/components/PresetsModal.js:107 assets/src/admin/screens/Schedules.js:97
+msgid "Close"
+msgstr "बंद करें"
+
+#: assets/src/admin/components/ActionEditor.js:158
+msgid "Callback request"
+msgstr "कॉल-बैक अनुरोध"
+
+#: assets/src/admin/components/ActionEditor.js:16
+msgid "Call, text & email"
+msgstr "कॉल, SMS और ईमेल"
+
+#: assets/src/admin/components/ActionEditor.js:160
+msgid "Visitors leave their number in a short form and you call them back."
+msgstr "विज़िटर एक छोटे फ़ॉर्म में अपना नंबर छोड़ते हैं और आप उन्हें वापस कॉल करते हैं।"
+
+#: assets/src/admin/components/ActionEditor.js:17
+msgid "Messaging apps"
+msgstr "मैसेजिंग ऐप्स"
+
+#. translators: %s: action type
+#: assets/src/admin/components/ActionEditor.js:179
+#, php-format
+msgid "New %s action"
+msgstr "नया %s ऐक्शन"
+
+#: assets/src/admin/components/ActionEditor.js:179
+msgid "Edit action"
+msgstr "ऐक्शन संपादित करें"
+
+#: assets/src/admin/components/ActionEditor.js:18
+msgid "Location"
+msgstr "स्थान"
+
+#: assets/src/admin/components/ActionEditor.js:187
+msgid "Change type"
+msgstr "प्रकार बदलें"
+
+#: assets/src/admin/components/ActionEditor.js:19
+msgid "Links & booking"
+msgstr "लिंक और बुकिंग"
+
+#: assets/src/admin/components/ActionEditor.js:191 assets/src/admin/screens/Actions.js:222 assets/src/admin/screens/Analytics.js:334 assets/src/admin/screens/Schedules.js:101 assets/src/admin/screens/Schedules.js:298 assets/src/admin/screens/Settings.js:236
+msgid "Cancel"
+msgstr "रद्द करें"
+
+#: assets/src/admin/components/ActionEditor.js:194
+msgid "Create action"
+msgstr "ऐक्शन बनाएँ"
+
+#: assets/src/admin/components/ActionEditor.js:194
+msgid "Save action"
+msgstr "ऐक्शन सहेजें"
+
+#: assets/src/admin/components/ActionEditor.js:207
+msgid "Destination"
+msgstr "गंतव्य"
+
+#: assets/src/admin/components/ActionEditor.js:228
+msgid "Link visitors will open"
+msgstr "वह लिंक जिसे विज़िटर खोलेंगे"
+
+#: assets/src/admin/components/ActionEditor.js:234
+msgid "Test"
+msgstr "जाँचें"
+
+#: assets/src/admin/components/ActionEditor.js:235 assets/src/admin/screens/Help.js:19 assets/src/admin/screens/Help.js:34 assets/src/admin/screens/Overview.js:231 assets/src/admin/screens/Overview.js:237 assets/src/admin/screens/Pro.js:51
+msgid "(opens in a new tab)"
+msgstr "(नए टैब में खुलता है)"
+
+#: assets/src/admin/components/ActionEditor.js:240
+msgid "Fill in the required fields to see the link."
+msgstr "लिंक देखने के लिए ज़रूरी फ़ील्ड भरें।"
+
+#: assets/src/admin/components/ActionEditor.js:244
+msgid "Text"
+msgstr "टेक्स्ट"
+
+#: assets/src/admin/components/ActionEditor.js:245
+msgid "Button label"
+msgstr "बटन लेबल"
+
+#: assets/src/admin/components/ActionEditor.js:245
+msgid "Shown next to the icon in menus and contact bars."
+msgstr "मेनू और संपर्क बार में आइकन के बगल में दिखाया जाता है।"
+
+#: assets/src/admin/components/ActionEditor.js:246
+msgid "Tooltip (optional)"
+msgstr "टूलटिप (वैकल्पिक)"
+
+#: assets/src/admin/components/ActionEditor.js:246
+msgid "Appears on hover on desktop, e.g. \"Mon–Fri, 9am–5pm\"."
+msgstr "डेस्कटॉप पर होवर करने पर दिखता है, जैसे \"सोम–शुक्र, सुबह 9–शाम 5\"।"
+
+#: assets/src/admin/components/ActionEditor.js:247
+msgid "Screen reader label (optional)"
+msgstr "स्क्रीन रीडर लेबल (वैकल्पिक)"
+
+#: assets/src/admin/components/ActionEditor.js:247
+msgid "Read aloud instead of the label, e.g. \"Call our office on 555 123 4567\"."
+msgstr "लेबल की जगह पढ़कर सुनाया जाता है, जैसे \"हमारे ऑफ़िस को 555 123 4567 पर कॉल करें\"।"
+
+#: assets/src/admin/components/ActionEditor.js:248
+msgid "Internal name"
+msgstr "आंतरिक नाम"
+
+#: assets/src/admin/components/ActionEditor.js:248
+msgid "Only shown in the dashboard, to tell similar actions apart."
+msgstr "सिर्फ़ डैशबोर्ड में दिखता है, ताकि मिलते-जुलते ऐक्शन अलग पहचाने जा सकें।"
+
+#: assets/src/admin/components/ActionEditor.js:252
+msgid "Look"
+msgstr "रूप"
+
+#: assets/src/admin/components/ActionEditor.js:260 assets/src/admin/screens/WidgetEditor.js:658
+msgid "Icon"
+msgstr "आइकन"
+
+#: assets/src/admin/components/ActionEditor.js:262
+msgid "Default icon"
+msgstr "डिफ़ॉल्ट आइकन"
+
+#: assets/src/admin/components/ActionEditor.js:266
+msgid "Background colour"
+msgstr "बैकग्राउंड रंग"
+
+#: assets/src/admin/components/ActionEditor.js:266 assets/src/admin/components/ActionEditor.js:267 assets/src/admin/screens/WidgetEditor.js:270
+msgid "Reset"
+msgstr "रीसेट करें"
+
+#: assets/src/admin/components/ActionEditor.js:267 assets/src/admin/screens/WidgetEditor.js:536
+msgid "Icon & text colour"
+msgstr "आइकन और टेक्स्ट का रंग"
+
+#: assets/src/admin/components/ActionEditor.js:269
+msgid "Open in a new tab"
+msgstr "नए टैब में खोलें"
+
+#: assets/src/admin/components/ActionEditor.js:270
+msgid "Phone, SMS and email links always open in the visitor's app."
+msgstr "फ़ोन, SMS और ईमेल लिंक हमेशा विज़िटर के ऐप में खुलते हैं।"
+
+#: assets/src/admin/components/ActionEditor.js:274
+msgid "Default (yes)"
+msgstr "डिफ़ॉल्ट (हाँ)"
+
+#: assets/src/admin/components/ActionEditor.js:274
+msgid "Default (no)"
+msgstr "डिफ़ॉल्ट (नहीं)"
+
+#: assets/src/admin/components/ActionEditor.js:275
+msgid "Yes"
+msgstr "हाँ"
+
+#: assets/src/admin/components/ActionEditor.js:276
+msgid "No"
+msgstr "नहीं"
+
+#: assets/src/admin/components/ActionEditor.js:279 assets/src/admin/screens/Overview.js:151 assets/src/admin/screens/WidgetEditor.js:306 assets/src/admin/screens/Widgets.js:176
+msgid "Enabled"
+msgstr "सक्षम"
+
+#: assets/src/admin/components/ActionEditor.js:279
+msgid "Disabled actions are hidden from every widget."
+msgstr "अक्षम ऐक्शन हर विजेट से छिप जाते हैं।"
+
+#: assets/src/admin/components/AnchorPicker.js:18
+msgid "Top left"
+msgstr "ऊपर बाएँ"
+
+#: assets/src/admin/components/AnchorPicker.js:19
+msgid "Top right"
+msgstr "ऊपर दाएँ"
+
+#: assets/src/admin/components/AnchorPicker.js:20
+msgid "Middle left"
+msgstr "बीच में बाएँ"
+
+#: assets/src/admin/components/AnchorPicker.js:21
+msgid "Middle right"
+msgstr "बीच में दाएँ"
+
+#: assets/src/admin/components/AnchorPicker.js:22
+msgid "Bottom left"
+msgstr "नीचे बाएँ"
+
+#: assets/src/admin/components/AnchorPicker.js:23
+msgid "Bottom centre"
+msgstr "नीचे बीच में"
+
+#: assets/src/admin/components/AnchorPicker.js:24
+msgid "Bottom right"
+msgstr "नीचे दाएँ"
+
+#: assets/src/admin/components/IconPicker.js:24
+msgid "All"
+msgstr "सभी"
+
+#: assets/src/admin/components/IconPicker.js:27
+msgid "Choose an icon"
+msgstr "आइकन चुनें"
+
+#: assets/src/admin/components/IconPicker.js:33
+msgid "Search icons…"
+msgstr "आइकन खोजें…"
+
+#: assets/src/admin/components/IconPicker.js:34
+msgid "Search icons"
+msgstr "आइकन खोजें"
+
+#: assets/src/admin/components/IconPicker.js:47
+msgid "Use default icon"
+msgstr "डिफ़ॉल्ट आइकन इस्तेमाल करें"
+
+#: assets/src/admin/components/IconPicker.js:51
+msgid "Categories"
+msgstr "श्रेणियाँ"
+
+#: assets/src/admin/components/IconPicker.js:58 assets/src/admin/screens/WidgetEditor.js:249
+msgid "Icons"
+msgstr "आइकन"
+
+#: assets/src/admin/components/IconPicker.js:79
+msgid "No icons match your search."
+msgstr "आपकी खोज से कोई आइकन मेल नहीं खाता।"
+
+#: assets/src/admin/components/MultiPicker.js:103
+msgid "Type to search…"
+msgstr "खोजने के लिए टाइप करें…"
+
+#: assets/src/admin/components/MultiPicker.js:103
+msgid "No matches"
+msgstr "कोई मेल नहीं"
+
+#: assets/src/admin/components/MultiPicker.js:65
+msgid "Selected"
+msgstr "चुना गया"
+
+#. translators: %s: item
+#: assets/src/admin/components/MultiPicker.js:69
+#, php-format
+msgid "Remove %s"
+msgstr "%s हटाएँ"
+
+#: assets/src/admin/components/MultiPicker.js:82
+msgid "Search…"
+msgstr "खोजें…"
+
+#: assets/src/admin/components/PluginNotice.js:23
+msgid "Review request"
+msgstr "समीक्षा का अनुरोध"
+
+#: assets/src/admin/components/PluginNotice.js:23
+msgid "Support the plugin"
+msgstr "प्लगइन का साथ दें"
+
+#. translators: %s: number of clicks
+#: assets/src/admin/components/PluginNotice.js:30
+#, php-format
+msgid "Your contact buttons have been used %s times."
+msgstr "आपके संपर्क बटन %s बार इस्तेमाल किए गए हैं।"
+
+#: assets/src/admin/components/PluginNotice.js:31
+msgid "Enjoying Bigloop Contact?"
+msgstr "क्या आपको Bigloop Contact पसंद आ रहा है?"
+
+#: assets/src/admin/components/PluginNotice.js:35
+msgid "If the plugin helps your business, a short review on WordPress.org helps others find it. It only takes a minute."
+msgstr "अगर यह प्लगइन आपके व्यवसाय की मदद करता है, तो WordPress.org पर एक छोटी समीक्षा दूसरों को इसे खोजने में मदद करती है। इसमें बस एक मिनट लगता है।"
+
+#: assets/src/admin/components/PluginNotice.js:36
+msgid "The free version is built and maintained by a small team. If it saves you time, you can buy us a coffee."
+msgstr "मुफ़्त संस्करण एक छोटी टीम बनाती और संभालती है। अगर इससे आपका समय बचता है, तो आप हमें एक कॉफ़ी पिला सकते हैं।"
+
+#: assets/src/admin/components/PluginNotice.js:41 assets/src/admin/screens/Help.js:33
+msgid "Leave a review"
+msgstr "समीक्षा लिखें"
+
+#: assets/src/admin/components/PluginNotice.js:41
+msgid "Buy us a coffee"
+msgstr "हमें एक कॉफ़ी पिलाएँ"
+
+#: assets/src/admin/components/PluginNotice.js:44
+msgid "Maybe later"
+msgstr "शायद बाद में"
+
+#: assets/src/admin/components/PluginNotice.js:46 assets/src/admin/components/PluginNotice.js:46
+msgid "Don't show this again"
+msgstr "फिर से न दिखाएँ"
+
+#: assets/src/admin/components/PresetsModal.js:100
+msgid "Preset deleted."
+msgstr "प्रीसेट हटाया गया।"
+
+#: assets/src/admin/components/PresetsModal.js:104
+msgid "Built-in presets"
+msgstr "बिल्ट-इन प्रीसेट"
+
+#: assets/src/admin/components/PresetsModal.js:104
+msgid "Your presets"
+msgstr "आपके प्रीसेट"
+
+#: assets/src/admin/components/PresetsModal.js:107
+msgid "Apply a ready-made style, then fine-tune anything. Presets change colours, shape, type and effects, never your actions or positions."
+msgstr "तैयार स्टाइल लागू करें, फिर कुछ भी बारीकी से बदलें। प्रीसेट रंग, आकार, टाइप और इफ़ेक्ट बदलते हैं, आपके ऐक्शन या पोज़िशन कभी नहीं।"
+
+#: assets/src/admin/components/PresetsModal.js:114
+msgid "Save the current widget style below to reuse it on other widgets."
+msgstr "मौजूदा विजेट स्टाइल को नीचे सहेजें, ताकि उसे दूसरे विजेट में फिर से इस्तेमाल कर सकें।"
+
+#. translators: %s: preset name
+#: assets/src/admin/components/PresetsModal.js:131
+#, php-format
+msgid "\"%s\" applied. Remember to save the widget."
+msgstr "\"%s\" लागू किया गया। विजेट सहेजना न भूलें।"
+
+#: assets/src/admin/components/PresetsModal.js:135
+msgid "Apply"
+msgstr "लागू करें"
+
+#. translators: %s: preset name
+#: assets/src/admin/components/PresetsModal.js:137 assets/src/admin/screens/Actions.js:193 assets/src/admin/screens/Schedules.js:281 assets/src/admin/screens/Widgets.js:294
+#, php-format
+msgid "Duplicate %s"
+msgstr "%s की कॉपी बनाएँ"
+
+#. translators: %s: preset name
+#: assets/src/admin/components/PresetsModal.js:138 assets/src/admin/screens/Actions.js:196 assets/src/admin/screens/Schedules.js:284 assets/src/admin/screens/Widgets.js:297
+#, php-format
+msgid "Delete %s"
+msgstr "%s हटाएँ"
+
+#: assets/src/admin/components/PresetsModal.js:140
+msgid "Built-in"
+msgstr "बिल्ट-इन"
+
+#: assets/src/admin/components/PresetsModal.js:148
+msgid "Save this widget's current style as a preset"
+msgstr "इस विजेट के मौजूदा स्टाइल को प्रीसेट के रूप में सहेजें"
+
+#: assets/src/admin/components/PresetsModal.js:148
+msgid "Preset name"
+msgstr "प्रीसेट का नाम"
+
+#: assets/src/admin/components/PresetsModal.js:150
+msgid "Save preset"
+msgstr "प्रीसेट सहेजें"
+
+#: assets/src/admin/components/PresetsModal.js:76
+msgid "Preset saved."
+msgstr "प्रीसेट सहेजा गया।"
+
+#: assets/src/admin/components/PresetsModal.js:92
+msgid "Preset duplicated."
+msgstr "प्रीसेट की कॉपी बनाई गई।"
+
+#: assets/src/admin/components/PreviewPanel.js:14 assets/src/admin/lib/labels.js:27 assets/src/admin/screens/Analytics.js:266 assets/src/admin/screens/WidgetEditor.js:751 assets/src/admin/screens/WidgetEditor.js:844 assets/src/admin/screens/Widgets.js:44
+msgid "Desktop"
+msgstr "डेस्कटॉप"
+
+#: assets/src/admin/components/PreviewPanel.js:15 assets/src/admin/lib/labels.js:28 assets/src/admin/screens/Analytics.js:265 assets/src/admin/screens/WidgetEditor.js:752 assets/src/admin/screens/WidgetEditor.js:845 assets/src/admin/screens/Widgets.js:45
+msgid "Tablet"
+msgstr "टैबलेट"
+
+#: assets/src/admin/components/PreviewPanel.js:151
+msgid "Preview device"
+msgstr "प्रीव्यू डिवाइस"
+
+#: assets/src/admin/components/PreviewPanel.js:16 assets/src/admin/lib/labels.js:29 assets/src/admin/screens/Analytics.js:264 assets/src/admin/screens/WidgetEditor.js:753 assets/src/admin/screens/WidgetEditor.js:846 assets/src/admin/screens/Widgets.js:46
+msgid "Mobile"
+msgstr "मोबाइल"
+
+#: assets/src/admin/components/PreviewPanel.js:161 assets/src/admin/components/PreviewPanel.js:163
+msgid "Show the menu open"
+msgstr "मेनू खुला दिखाएँ"
+
+#: assets/src/admin/components/PreviewPanel.js:166
+msgid "Dark background"
+msgstr "गहरा बैकग्राउंड"
+
+#: assets/src/admin/components/PreviewPanel.js:166
+msgid "Light background"
+msgstr "हल्का बैकग्राउंड"
+
+#: assets/src/admin/components/PreviewPanel.js:168
+msgid "Toggle background"
+msgstr "बैकग्राउंड बदलें"
+
+#: assets/src/admin/components/PreviewPanel.js:170 assets/src/admin/components/PreviewPanel.js:172
+msgid "Replay entrance animation"
+msgstr "एंट्री एनिमेशन फिर से चलाएँ"
+
+#: assets/src/admin/components/PreviewPanel.js:175
+msgid "Preview"
+msgstr "प्रीव्यू"
+
+#. translators: %s: device
+#: assets/src/admin/components/PreviewPanel.js:180
+#, php-format
+msgid "Widget preview (%s)"
+msgstr "विजेट प्रीव्यू (%s)"
+
+#: assets/src/admin/components/PreviewPanel.js:187
+msgid "Add at least one enabled action to see the widget."
+msgstr "विजेट देखने के लिए कम से कम एक सक्षम ऐक्शन जोड़ें।"
+
+#: assets/src/admin/components/PreviewPanel.js:191
+msgid "Updating preview"
+msgstr "प्रीव्यू अपडेट हो रहा है"
+
+#. translators: 1: device, 2: width
+#: assets/src/admin/components/PreviewPanel.js:196
+#, php-format
+msgid "%1$s · %2$dpx wide · Links are disabled in the preview."
+msgstr "%1$s · %2$dpx चौड़ा · प्रीव्यू में लिंक बंद हैं।"
+
+#. translators: %s: link
+#: assets/src/admin/components/PreviewPanel.js:92
+#, php-format
+msgid "Preview only: this would open %s"
+msgstr "सिर्फ़ प्रीव्यू: इससे %s खुलता"
+
+#: assets/src/admin/components/ProLock.js:79 assets/src/admin/screens/Overview.js:214 assets/src/admin/screens/WidgetEditor.js:987
+msgid "See what Pro adds"
+msgstr "देखें कि Pro में क्या जुड़ता है"
+
+#: assets/src/admin/components/Responsive.js:32
+msgid "Customised for this device"
+msgstr "इस डिवाइस के लिए अनुकूलित"
+
+#. translators: 1: value, 2: unit
+#: assets/src/admin/components/Responsive.js:43
+#, php-format
+msgid "Inherits %1$s%2$s from the larger screen. Type to override."
+msgstr "बड़ी स्क्रीन से %1$s%2$s लेता है। बदलने के लिए टाइप करें।"
+
+#: assets/src/admin/components/Responsive.js:49
+msgid "Use larger-screen value"
+msgstr "बड़ी स्क्रीन वाला मान इस्तेमाल करें"
+
+#: assets/src/admin/components/RuleBuilder.js:102
+msgid "Search terms…"
+msgstr "टर्म खोजें…"
+
+#: assets/src/admin/components/RuleBuilder.js:114
+msgid "Parameter"
+msgstr "पैरामीटर"
+
+#: assets/src/admin/components/RuleBuilder.js:115
+msgid "Value"
+msgstr "मान"
+
+#: assets/src/admin/components/RuleBuilder.js:142
+msgid "Loading conditions…"
+msgstr "शर्तें लोड हो रही हैं…"
+
+#: assets/src/admin/components/RuleBuilder.js:157
+msgid "Shown on every page of your site."
+msgstr "आपकी साइट के हर पेज पर दिखाया जाता है।"
+
+#: assets/src/admin/components/RuleBuilder.js:160
+msgid "Show this widget when"
+msgstr "यह विजेट तब दिखाएँ जब"
+
+#: assets/src/admin/components/RuleBuilder.js:164
+msgid "all conditions match"
+msgstr "सभी शर्तें पूरी हों"
+
+#: assets/src/admin/components/RuleBuilder.js:165
+msgid "any condition matches"
+msgstr "कोई भी शर्त पूरी हो"
+
+#: assets/src/admin/components/RuleBuilder.js:175
+msgid "or"
+msgstr "या"
+
+#: assets/src/admin/components/RuleBuilder.js:175
+msgid "and"
+msgstr "और"
+
+#. translators: %d: rule number
+#: assets/src/admin/components/RuleBuilder.js:180
+#, php-format
+msgid "Condition %d"
+msgstr "शर्त %d"
+
+#: assets/src/admin/components/RuleBuilder.js:193
+msgid "unavailable"
+msgstr "उपलब्ध नहीं"
+
+#: assets/src/admin/components/RuleBuilder.js:200
+msgid "Operator"
+msgstr "ऑपरेटर"
+
+#. translators: %d: rule number
+#: assets/src/admin/components/RuleBuilder.js:208
+#, php-format
+msgid "Remove condition %d"
+msgstr "शर्त %d हटाएँ"
+
+#: assets/src/admin/components/RuleBuilder.js:214
+msgid "This condition is not available on this site."
+msgstr "यह शर्त इस साइट पर उपलब्ध नहीं है।"
+
+#: assets/src/admin/components/RuleBuilder.js:223
+msgid "Add condition"
+msgstr "शर्त जोड़ें"
+
+#: assets/src/admin/components/RuleBuilder.js:223
+msgid "Only show on certain pages…"
+msgstr "सिर्फ़ कुछ पेजों पर दिखाएँ…"
+
+#: assets/src/admin/components/RuleBuilder.js:28
+msgid "Front page"
+msgstr "होम पेज"
+
+#: assets/src/admin/components/RuleBuilder.js:29
+msgid "Blog / posts page"
+msgstr "ब्लॉग / पोस्ट पेज"
+
+#: assets/src/admin/components/RuleBuilder.js:30
+msgid "Search results"
+msgstr "खोज परिणाम"
+
+#: assets/src/admin/components/RuleBuilder.js:31
+msgid "404 not found"
+msgstr "404 नहीं मिला"
+
+#: assets/src/admin/components/RuleBuilder.js:32
+msgid "Any archive"
+msgstr "कोई भी आर्काइव"
+
+#: assets/src/admin/components/RuleBuilder.js:33
+msgid "logged in"
+msgstr "लॉग इन है"
+
+#: assets/src/admin/components/RuleBuilder.js:34
+msgid "logged out"
+msgstr "लॉग आउट है"
+
+#: assets/src/admin/components/RuleBuilder.js:35
+msgid "Shop"
+msgstr "शॉप"
+
+#: assets/src/admin/components/RuleBuilder.js:36
+msgid "Any product page"
+msgstr "कोई भी प्रोडक्ट पेज"
+
+#: assets/src/admin/components/RuleBuilder.js:37
+msgid "Cart"
+msgstr "कार्ट"
+
+#: assets/src/admin/components/RuleBuilder.js:38
+msgid "Checkout"
+msgstr "चेकआउट"
+
+#: assets/src/admin/components/RuleBuilder.js:39
+msgid "My account"
+msgstr "मेरा खाता"
+
+#: assets/src/admin/components/RuleBuilder.js:67
+msgid "Search by title…"
+msgstr "शीर्षक से खोजें…"
+
+#: assets/src/admin/components/RuleBuilder.js:74
+msgid "Choose post types…"
+msgstr "पोस्ट प्रकार चुनें…"
+
+#: assets/src/admin/components/RuleBuilder.js:77
+msgid "Choose languages…"
+msgstr "भाषाएँ चुनें…"
+
+#: assets/src/admin/components/RuleBuilder.js:80
+msgid "Search countries…"
+msgstr "देश खोजें…"
+
+#: assets/src/admin/components/RuleBuilder.js:88
+msgid "Taxonomy"
+msgstr "टैक्सोनॉमी"
+
+#: assets/src/admin/components/RuleBuilder.js:89
+msgid "Choose…"
+msgstr "चुनें…"
+
+#: assets/src/admin/lib/labels.js:19
+msgid "Custom action"
+msgstr "कस्टम ऐक्शन"
+
+#: assets/src/admin/lib/labels.js:30
+msgid "Unknown device"
+msgstr "अज्ञात डिवाइस"
+
+#: assets/src/admin/screens/Actions.js:103
+msgid "Your reusable contact actions. Add them to any widget; edit an action once and every widget using it updates."
+msgstr "आपके दोबारा इस्तेमाल होने वाले संपर्क ऐक्शन। इन्हें किसी भी विजेट में जोड़ें; किसी ऐक्शन को एक बार संपादित करें और उसे इस्तेमाल करने वाला हर विजेट अपडेट हो जाता है।"
+
+#: assets/src/admin/screens/Actions.js:106
+msgid "New action"
+msgstr "नया ऐक्शन"
+
+#: assets/src/admin/screens/Actions.js:112
+msgid "Actions could not be loaded."
+msgstr "ऐक्शन लोड नहीं हो सके।"
+
+#: assets/src/admin/screens/Actions.js:112 assets/src/admin/screens/Analytics.js:232 assets/src/admin/screens/Overview.js:65 assets/src/admin/screens/Schedules.js:243 assets/src/admin/screens/Settings.js:77 assets/src/admin/screens/WidgetEditor.js:211
+msgid "Try again"
+msgstr "फिर से कोशिश करें"
+
+#: assets/src/admin/screens/Actions.js:122
+msgid "Search actions"
+msgstr "ऐक्शन खोजें"
+
+#: assets/src/admin/screens/Actions.js:123
+msgid "Search actions…"
+msgstr "ऐक्शन खोजें…"
+
+#: assets/src/admin/screens/Actions.js:126 assets/src/admin/screens/Widgets.js:164
+msgid "Filter by type"
+msgstr "प्रकार से फ़िल्टर करें"
+
+#: assets/src/admin/screens/Actions.js:128 assets/src/admin/screens/Widgets.js:166
+msgid "All types"
+msgstr "सभी प्रकार"
+
+#. translators: %d: number of actions
+#: assets/src/admin/screens/Actions.js:137
+#, php-format
+msgid "%d action"
+msgid_plural "%d actions"
+msgstr[0] "%d ऐक्शन"
+msgstr[1] "%d ऐक्शन"
+
+#: assets/src/admin/screens/Actions.js:153
+msgid "No contact actions yet"
+msgstr "अभी कोई संपर्क ऐक्शन नहीं"
+
+#: assets/src/admin/screens/Actions.js:156
+msgid "Create your first action"
+msgstr "अपना पहला ऐक्शन बनाएँ"
+
+#: assets/src/admin/screens/Actions.js:160
+msgid "An action is one way to reach you: a phone number, a WhatsApp chat, an email address, your location or a booking link."
+msgstr "ऐक्शन आप तक पहुँचने का एक तरीका है: फ़ोन नंबर, WhatsApp चैट, ईमेल पता, आपका स्थान या बुकिंग लिंक।"
+
+#: assets/src/admin/screens/Actions.js:175
+msgid "Needs attention"
+msgstr "ध्यान देने की ज़रूरत"
+
+#. translators: %d: number of widgets
+#: assets/src/admin/screens/Actions.js:180
+#, php-format
+msgid "Used in %d widget"
+msgid_plural "Used in %d widgets"
+msgstr[0] "%d विजेट में इस्तेमाल"
+msgstr[1] "%d विजेट में इस्तेमाल"
+
+#: assets/src/admin/screens/Actions.js:181 assets/src/admin/screens/Schedules.js:274
+msgid "Not used yet"
+msgstr "अभी इस्तेमाल नहीं हुआ"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/Actions.js:184 assets/src/admin/screens/Widgets.js:270
+#, php-format
+msgid "Enable %s"
+msgstr "%s सक्षम करें"
+
+#: assets/src/admin/screens/Actions.js:189 assets/src/admin/screens/Schedules.js:277 assets/src/admin/screens/Widgets.js:287
+msgid "Edit"
+msgstr "संपादित करें"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/Actions.js:190 assets/src/admin/screens/Schedules.js:278 assets/src/admin/screens/Widgets.js:288
+#, php-format
+msgid "Edit %s"
+msgstr "%s संपादित करें"
+
+#: assets/src/admin/screens/Actions.js:192 assets/src/admin/screens/Schedules.js:280 assets/src/admin/screens/Widgets.js:293
+msgid "Duplicate"
+msgstr "कॉपी बनाएँ"
+
+#: assets/src/admin/screens/Actions.js:195 assets/src/admin/screens/Schedules.js:283 assets/src/admin/screens/Widgets.js:296
+msgid "Delete"
+msgstr "हटाएँ"
+
+#: assets/src/admin/screens/Actions.js:201
+msgid "No actions match your filters."
+msgstr "आपके फ़िल्टर से कोई ऐक्शन मेल नहीं खाता।"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/Actions.js:210 assets/src/admin/screens/Schedules.js:295 assets/src/admin/screens/Widgets.js:334
+#, php-format
+msgid "Delete \"%s\"?"
+msgstr "\"%s\" हटाएँ?"
+
+#. translators: 1: number of widgets, 2: widget names
+#: assets/src/admin/screens/Actions.js:215
+#, php-format
+msgid "It will be removed from %1$d widget: %2$s. This cannot be undone."
+msgid_plural "It will be removed from %1$d widgets: %2$s. This cannot be undone."
+msgstr[0] "इसे %1$d विजेट से हटा दिया जाएगा: %2$s। इसे पूर्ववत नहीं किया जा सकता।"
+msgstr[1] "इसे %1$d विजेट से हटा दिया जाएगा: %2$s। इसे पूर्ववत नहीं किया जा सकता।"
+
+#: assets/src/admin/screens/Actions.js:219 assets/src/admin/screens/Schedules.js:296
+msgid "This cannot be undone."
+msgstr "इसे पूर्ववत नहीं किया जा सकता।"
+
+#: assets/src/admin/screens/Actions.js:221
+msgid "Delete action"
+msgstr "ऐक्शन हटाएँ"
+
+#: assets/src/admin/screens/Actions.js:68
+msgid "Action enabled."
+msgstr "ऐक्शन सक्षम किया गया।"
+
+#: assets/src/admin/screens/Actions.js:68
+msgid "Action disabled. It is hidden from all widgets."
+msgstr "ऐक्शन अक्षम किया गया। यह सभी विजेट से छिपा है।"
+
+#: assets/src/admin/screens/Actions.js:77
+msgid "Action duplicated."
+msgstr "ऐक्शन की कॉपी बनाई गई।"
+
+#: assets/src/admin/screens/Actions.js:87
+msgid "Action deleted."
+msgstr "ऐक्शन हटाया गया।"
+
+#. translators: 1: date or week, 2: number of clicks
+#: assets/src/admin/screens/Analytics.js:115
+#, php-format
+msgid "%1$s: %2$s click"
+msgid_plural "%1$s: %2$s clicks"
+msgstr[0] "%1$s: %2$s क्लिक"
+msgstr[1] "%1$s: %2$s क्लिक"
+
+#: assets/src/admin/screens/Analytics.js:118
+msgid "Show as a table"
+msgstr "टेबल के रूप में दिखाएँ"
+
+#: assets/src/admin/screens/Analytics.js:122
+msgid "Day"
+msgstr "दिन"
+
+#: assets/src/admin/screens/Analytics.js:122
+msgid "Week"
+msgstr "सप्ताह"
+
+#: assets/src/admin/screens/Analytics.js:123 assets/src/admin/screens/Analytics.js:238 assets/src/admin/screens/Widgets.js:229
+msgid "Clicks"
+msgstr "क्लिक"
+
+#: assets/src/admin/screens/Analytics.js:196
+msgid "No clicks in the previous period"
+msgstr "पिछली अवधि में कोई क्लिक नहीं"
+
+#. translators: 1: percentage change with sign, 2: number of days
+#: assets/src/admin/screens/Analytics.js:200
+#, php-format
+msgid "%1$s vs the previous %2$d days"
+msgstr "पिछले %2$d दिनों की तुलना में %1$s"
+
+#: assets/src/admin/screens/Analytics.js:211
+msgid "How visitors use your contact buttons. Statistics are stored on your own site, without cookies or personal data."
+msgstr "विज़िटर आपके संपर्क बटन कैसे इस्तेमाल करते हैं। आँकड़े बिना कुकीज़ या निजी डेटा के आपकी अपनी साइट पर सहेजे जाते हैं।"
+
+#: assets/src/admin/screens/Analytics.js:215
+msgid "Period"
+msgstr "अवधि"
+
+#: assets/src/admin/screens/Analytics.js:219
+msgid "12 months"
+msgstr "12 महीने"
+
+#. translators: %d: number of days
+#: assets/src/admin/screens/Analytics.js:219
+#, php-format
+msgid "%d days"
+msgstr "%d दिन"
+
+#: assets/src/admin/screens/Analytics.js:221
+msgid "Refresh"
+msgstr "रीफ़्रेश करें"
+
+#: assets/src/admin/screens/Analytics.js:227
+msgid "Click tracking is turned off"
+msgstr "क्लिक ट्रैकिंग बंद है"
+
+#: assets/src/admin/screens/Analytics.js:227
+msgid "Open settings"
+msgstr "सेटिंग्स खोलें"
+
+#: assets/src/admin/screens/Analytics.js:228
+msgid "New clicks are not being recorded. Earlier statistics are still shown below."
+msgstr "नए क्लिक दर्ज नहीं हो रहे हैं। पुराने आँकड़े नीचे अब भी दिखाए जा रहे हैं।"
+
+#: assets/src/admin/screens/Analytics.js:239
+msgid "Daily average"
+msgstr "दैनिक औसत"
+
+#. translators: %d: number of days
+#: assets/src/admin/screens/Analytics.js:239
+#, php-format
+msgid "Over %d days"
+msgstr "%d दिनों में"
+
+#: assets/src/admin/screens/Analytics.js:240
+msgid "Most used action"
+msgstr "सबसे ज़्यादा इस्तेमाल हुआ ऐक्शन"
+
+#. translators: %s: number
+#: assets/src/admin/screens/Analytics.js:240
+#, php-format
+msgid "%s clicks"
+msgstr "%s क्लिक"
+
+#: assets/src/admin/screens/Analytics.js:240 assets/src/admin/screens/Overview.js:114
+msgid "No clicks yet"
+msgstr "अभी कोई क्लिक नहीं"
+
+#: assets/src/admin/screens/Analytics.js:241
+msgid "From mobile"
+msgstr "मोबाइल से"
+
+#: assets/src/admin/screens/Analytics.js:241
+msgid "Share of clicks on phones"
+msgstr "फ़ोन पर हुए क्लिक का हिस्सा"
+
+#: assets/src/admin/screens/Analytics.js:244
+msgid "Clicks over time"
+msgstr "समय के साथ क्लिक"
+
+#. translators: %s: timezone
+#: assets/src/admin/screens/Analytics.js:244
+#, php-format
+msgid "Days follow your site timezone (%s)."
+msgstr "दिन आपकी साइट के टाइमज़ोन (%s) के हिसाब से हैं।"
+
+#: assets/src/admin/screens/Analytics.js:247
+msgid "No clicks in this period"
+msgstr "इस अवधि में कोई क्लिक नहीं"
+
+#: assets/src/admin/screens/Analytics.js:248
+msgid "Clicks appear here as soon as visitors use your contact buttons. Your own clicks are not counted while you are logged in as an administrator."
+msgstr "जैसे ही विज़िटर आपके संपर्क बटन इस्तेमाल करेंगे, क्लिक यहाँ दिखेंगे। एडमिनिस्ट्रेटर के रूप में लॉग इन रहते हुए आपके अपने क्लिक नहीं गिने जाते।"
+
+#: assets/src/admin/screens/Analytics.js:256
+msgid "By action type"
+msgstr "ऐक्शन प्रकार के अनुसार"
+
+#: assets/src/admin/screens/Analytics.js:259
+msgid "By device"
+msgstr "डिवाइस के अनुसार"
+
+#: assets/src/admin/screens/Analytics.js:270
+msgid "By widget"
+msgstr "विजेट के अनुसार"
+
+#. translators: %d: id
+#: assets/src/admin/screens/Analytics.js:271
+#, php-format
+msgid "Deleted widget #%d"
+msgstr "हटाया गया विजेट #%d"
+
+#: assets/src/admin/screens/Analytics.js:273
+msgid "Top actions"
+msgstr "शीर्ष ऐक्शन"
+
+#. translators: %d: id
+#: assets/src/admin/screens/Analytics.js:274
+#, php-format
+msgid "Deleted action #%d"
+msgstr "हटाया गया ऐक्शन #%d"
+
+#: assets/src/admin/screens/Analytics.js:277
+msgid "Top pages"
+msgstr "शीर्ष पेज"
+
+#. translators: %s: date
+#: assets/src/admin/screens/Analytics.js:278
+#, php-format
+msgid "Page details are kept for the retention period, so this list covers clicks since %s."
+msgstr "पेज का विवरण रिटेंशन अवधि तक रखा जाता है, इसलिए इस सूची में %s से अब तक के क्लिक हैं।"
+
+#. translators: %d: id
+#: assets/src/admin/screens/Analytics.js:286
+#, php-format
+msgid "Page #%d"
+msgstr "पेज #%d"
+
+#. translators: %d: id
+#: assets/src/admin/screens/Analytics.js:289
+#, php-format
+msgid "Deleted page #%d"
+msgstr "हटाया गया पेज #%d"
+
+#: assets/src/admin/screens/Analytics.js:296
+msgid "Clicks on archive pages and the home page of a blog are not linked to a page."
+msgstr "आर्काइव पेज और ब्लॉग के होम पेज पर हुए क्लिक किसी पेज से नहीं जोड़े जाते।"
+
+#: assets/src/admin/screens/Analytics.js:305
+msgid "Where your calls come from"
+msgstr "आपकी कॉल कहाँ से आती हैं"
+
+#: assets/src/admin/screens/Analytics.js:306
+msgid "See which campaigns, search engines, social networks and websites bring the visitors who call, message and request callbacks."
+msgstr "देखें कि कौन-से कैंपेन, सर्च इंजन, सोशल नेटवर्क और वेबसाइट ऐसे विज़िटर लाते हैं जो कॉल करते हैं, मैसेज भेजते हैं और कॉल-बैक माँगते हैं।"
+
+#: assets/src/admin/screens/Analytics.js:322
+msgid "Each click stores the widget, the action, the device type (desktop, tablet or mobile), the page and the time. No IP addresses, cookies, browser details or personal data are stored, so no consent banner is needed for these statistics."
+msgstr "हर क्लिक के साथ विजेट, ऐक्शन, डिवाइस का प्रकार (डेस्कटॉप, टैबलेट या मोबाइल), पेज और समय सहेजा जाता है। कोई IP पता, कुकी, ब्राउज़र विवरण या निजी डेटा सहेजा नहीं जाता, इसलिए इन आँकड़ों के लिए सहमति बैनर की ज़रूरत नहीं है।"
+
+#: assets/src/admin/screens/Analytics.js:324
+msgid "Delete all statistics"
+msgstr "सभी आँकड़े हटाएँ"
+
+#: assets/src/admin/screens/Analytics.js:331
+msgid "Delete all statistics?"
+msgstr "सभी आँकड़े हटाएँ?"
+
+#: assets/src/admin/screens/Analytics.js:332
+msgid "All recorded clicks will be permanently deleted. Widgets and settings are not affected."
+msgstr "सभी दर्ज क्लिक हमेशा के लिए हटा दिए जाएँगे। विजेट और सेटिंग्स पर असर नहीं पड़ेगा।"
+
+#: assets/src/admin/screens/Analytics.js:333
+msgid "Delete statistics"
+msgstr "आँकड़े हटाएँ"
+
+#: assets/src/admin/screens/Analytics.js:341
+msgid "Statistics deleted."
+msgstr "आँकड़े हटाए गए।"
+
+#. translators: 1: first day, 2: last day
+#: assets/src/admin/screens/Analytics.js:53
+#, php-format
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+#: assets/src/admin/screens/Analytics.js:86
+msgid "Clicks over time. The table below lists the same numbers."
+msgstr "समय के साथ क्लिक। नीचे की टेबल में यही संख्याएँ हैं।"
+
+#: assets/src/admin/screens/Help.js:11
+msgid "Answers, support and developer resources."
+msgstr "जवाब, सहायता और डेवलपर संसाधन।"
+
+#: assets/src/admin/screens/Help.js:14
+msgid "Get support"
+msgstr "सहायता पाएँ"
+
+#: assets/src/admin/screens/Help.js:15
+msgid "Questions or problems? Ask in the support forum. Please include your WordPress and PHP versions from the Overview → System card."
+msgstr "सवाल या समस्या? सपोर्ट फ़ोरम में पूछें। कृपया ओवरव्यू → सिस्टम कार्ड से अपने WordPress और PHP संस्करण साथ में बताएँ।"
+
+#: assets/src/admin/screens/Help.js:18
+msgid "Open the support forum"
+msgstr "सपोर्ट फ़ोरम खोलें"
+
+#: assets/src/admin/screens/Help.js:23
+msgid "Your privacy"
+msgstr "आपकी निजता"
+
+#: assets/src/admin/screens/Help.js:24
+msgid "This plugin makes no requests to external servers, sends nothing to Bigloop, and sets no cookies. Statistics are stored in your own database."
+msgstr "यह प्लगइन किसी बाहरी सर्वर से अनुरोध नहीं करता, Bigloop को कुछ नहीं भेजता और कोई कुकी सेट नहीं करता। आँकड़े आपके अपने डेटाबेस में सहेजे जाते हैं।"
+
+#: assets/src/admin/screens/Help.js:26
+msgid "No account required"
+msgstr "खाते की ज़रूरत नहीं"
+
+#: assets/src/admin/screens/Help.js:29
+msgid "Enjoying the plugin?"
+msgstr "क्या आपको प्लगइन पसंद आ रहा है?"
+
+#: assets/src/admin/screens/Help.js:30
+msgid "An honest review on WordPress.org helps other site owners find the plugin and helps us improve it."
+msgstr "WordPress.org पर एक ईमानदार समीक्षा दूसरे साइट मालिकों को प्लगइन खोजने में और हमें इसे बेहतर बनाने में मदद करती है।"
+
+#: assets/src/admin/screens/Help.js:40
+msgid "For developers"
+msgstr "डेवलपर्स के लिए"
+
+#: assets/src/admin/screens/Help.js:40
+msgid "Extend the plugin through its versioned public API. Avoid calling internal classes directly."
+msgstr "प्लगइन को उसके वर्शन वाले सार्वजनिक API से बढ़ाएँ। आंतरिक क्लास को सीधे कॉल करने से बचें।"
+
+#: assets/src/admin/screens/Help.js:53
+msgid "Public API version:"
+msgstr "सार्वजनिक API संस्करण:"
+
+#: assets/src/admin/screens/Help.js:53
+msgid "REST namespace:"
+msgstr "REST नेमस्पेस:"
+
+#: assets/src/admin/screens/Help.js:56
+msgid "Your own scripts can listen for the \"bigloop:contact-click\" event on document. All hooks, filters and REST routes are listed in docs/developers.md inside the plugin folder."
+msgstr "आपकी अपनी स्क्रिप्ट document पर \"bigloop:contact-click\" इवेंट सुन सकती हैं। सभी हुक, फ़िल्टर और REST रूट प्लगइन फ़ोल्डर के अंदर docs/developers.md में दिए गए हैं।"
+
+#: assets/src/admin/screens/Overview.js:102
+msgid "Total clicks"
+msgstr "कुल क्लिक"
+
+#. translators: %s: number of clicks
+#: assets/src/admin/screens/Overview.js:104
+#, php-format
+msgid "%s in the last 30 days"
+msgstr "पिछले 30 दिनों में %s"
+
+#: assets/src/admin/screens/Overview.js:112
+msgid "Most popular action"
+msgstr "सबसे लोकप्रिय ऐक्शन"
+
+#. translators: %s: number of clicks
+#: assets/src/admin/screens/Overview.js:114
+#, php-format
+msgid "%s clicks · last 30 days"
+msgstr "%s क्लिक · पिछले 30 दिन"
+
+#: assets/src/admin/screens/Overview.js:122
+msgid "Widget status"
+msgstr "विजेट स्थिति"
+
+#: assets/src/admin/screens/Overview.js:123
+msgid "Floating buttons, menus and contact bars on your site."
+msgstr "आपकी साइट पर फ़्लोटिंग बटन, मेनू और संपर्क बार।"
+
+#: assets/src/admin/screens/Overview.js:127
+msgid "View all"
+msgstr "सभी देखें"
+
+#: assets/src/admin/screens/Overview.js:137 assets/src/admin/screens/Widgets.js:210
+msgid "No contact widgets yet"
+msgstr "अभी कोई संपर्क विजेट नहीं"
+
+#: assets/src/admin/screens/Overview.js:140 assets/src/admin/screens/Widgets.js:213
+msgid "Create your first widget"
+msgstr "अपना पहला विजेट बनाएँ"
+
+#: assets/src/admin/screens/Overview.js:144
+msgid "Create a call button, a WhatsApp button or a full contact bar. Each widget can have as many actions as you like."
+msgstr "कॉल बटन, WhatsApp बटन या पूरा संपर्क बार बनाएँ। हर विजेट में जितने चाहें उतने ऐक्शन हो सकते हैं।"
+
+#: assets/src/admin/screens/Overview.js:157 assets/src/admin/screens/WidgetEditor.js:295 assets/src/admin/screens/Widgets.js:177
+msgid "Disabled"
+msgstr "अक्षम"
+
+#: assets/src/admin/screens/Overview.js:165
+msgid "Recent activity"
+msgstr "हाल की गतिविधि"
+
+#: assets/src/admin/screens/Overview.js:165
+msgid "The latest visitor clicks on your contact actions."
+msgstr "आपके संपर्क ऐक्शन पर विज़िटर के ताज़ा क्लिक।"
+
+#: assets/src/admin/screens/Overview.js:174
+msgid "No clicks recorded yet"
+msgstr "अभी कोई क्लिक दर्ज नहीं हुआ"
+
+#: assets/src/admin/screens/Overview.js:175
+msgid "Clicks appear here once a widget is live. Analytics are stored on your own site only."
+msgstr "विजेट लाइव होते ही क्लिक यहाँ दिखेंगे। एनालिटिक्स सिर्फ़ आपकी अपनी साइट पर सहेजे जाते हैं।"
+
+#: assets/src/admin/screens/Overview.js:197
+msgid "Your edition"
+msgstr "आपका संस्करण"
+
+#: assets/src/admin/screens/Overview.js:201
+msgid "Free · Active"
+msgstr "मुफ़्त · सक्रिय"
+
+#: assets/src/admin/screens/Overview.js:204
+msgid "Pro add-on"
+msgstr "Pro ऐड-ऑन"
+
+#: assets/src/admin/screens/Overview.js:205
+msgid "Active"
+msgstr "सक्रिय"
+
+#: assets/src/admin/screens/Overview.js:205
+msgid "Not installed"
+msgstr "इंस्टॉल नहीं है"
+
+#: assets/src/admin/screens/Overview.js:207
+msgid "Every Free feature works without an account or licence key."
+msgstr "हर मुफ़्त सुविधा बिना खाते या लाइसेंस कुंजी के काम करती है।"
+
+#: assets/src/admin/screens/Overview.js:211
+msgid "Pro adds callback forms with a lead inbox, campaign tracking, and the Sunflower and Full screen menus."
+msgstr "Pro में लीड इनबॉक्स वाले कॉल-बैक फ़ॉर्म, कैंपेन ट्रैकिंग, और सनफ़्लावर व फ़ुल स्क्रीन मेनू जुड़ते हैं।"
+
+#: assets/src/admin/screens/Overview.js:221
+msgid "Resources"
+msgstr "संसाधन"
+
+#: assets/src/admin/screens/Overview.js:225
+msgid "Help & getting started"
+msgstr "सहायता और शुरुआत"
+
+#: assets/src/admin/screens/Overview.js:230
+msgid "Support forum"
+msgstr "सपोर्ट फ़ोरम"
+
+#: assets/src/admin/screens/Overview.js:244
+msgid "System"
+msgstr "सिस्टम"
+
+#: assets/src/admin/screens/Overview.js:246
+msgid "Plugin"
+msgstr "प्लगइन"
+
+#: assets/src/admin/screens/Overview.js:248
+msgid "Database schema"
+msgstr "डेटाबेस स्कीमा"
+
+#: assets/src/admin/screens/Overview.js:251
+msgid "Up to date"
+msgstr "अप टू डेट"
+
+#: assets/src/admin/screens/Overview.js:251
+msgid "Update pending"
+msgstr "अपडेट बाकी है"
+
+#. translators: %s: user display name
+#: assets/src/admin/screens/Overview.js:39
+#, php-format
+msgid "Welcome, %s"
+msgstr "स्वागत है, %s"
+
+#: assets/src/admin/screens/Overview.js:40
+msgid "Welcome"
+msgstr "स्वागत है"
+
+#: assets/src/admin/screens/Overview.js:43
+msgid "Help visitors reach you in one tap. Build floating buttons, expandable contact menus and sticky contact bars, with no account, no limits, and your data staying on your site."
+msgstr "विज़िटर को एक टैप में आप तक पहुँचने दें। फ़्लोटिंग बटन, खुलने वाले संपर्क मेनू और स्थिर संपर्क बार बनाएँ, बिना खाते के, बिना सीमा के, और आपका डेटा आपकी साइट पर ही रहता है।"
+
+#: assets/src/admin/screens/Overview.js:48 assets/src/admin/screens/WidgetEditor.js:294 assets/src/admin/screens/WidgetEditor.js:312 assets/src/admin/screens/Widgets.js:144
+msgid "Create widget"
+msgstr "विजेट बनाएँ"
+
+#: assets/src/admin/screens/Overview.js:51
+msgid "Manage widgets"
+msgstr "विजेट प्रबंधित करें"
+
+#: assets/src/admin/screens/Overview.js:62
+msgid "The dashboard could not load."
+msgstr "डैशबोर्ड लोड नहीं हो सका।"
+
+#: assets/src/admin/screens/Overview.js:74
+msgid "Database update needs attention"
+msgstr "डेटाबेस अपडेट पर ध्यान देने की ज़रूरत है"
+
+#. translators: 1: schema version, 2: database error
+#: assets/src/admin/screens/Overview.js:77
+#, php-format
+msgid "Updating the database to schema version %1$d failed: %2$s. Deactivate and reactivate the plugin to retry, or contact your host if the problem continues."
+msgstr "डेटाबेस को स्कीमा संस्करण %1$d पर अपडेट करना विफल रहा: %2$s। फिर से कोशिश करने के लिए प्लगइन को निष्क्रिय करके दोबारा सक्रिय करें, या समस्या बनी रहे तो अपने होस्ट से संपर्क करें।"
+
+#: assets/src/admin/screens/Overview.js:89
+msgid "Active widgets"
+msgstr "सक्रिय विजेट"
+
+#. translators: %d: number of widgets
+#: assets/src/admin/screens/Overview.js:91
+#, php-format
+msgid "%d widget in total"
+msgid_plural "%d widgets in total"
+msgstr[0] "कुल %d विजेट"
+msgstr[1] "कुल %d विजेट"
+
+#: assets/src/admin/screens/Overview.js:95
+msgid "Phone, WhatsApp, email and more"
+msgstr "फ़ोन, WhatsApp, ईमेल और बहुत कुछ"
+
+#: assets/src/admin/screens/Planned.js:25
+msgid "This section is being built"
+msgstr "यह अनुभाग अभी बन रहा है"
+
+#: assets/src/admin/screens/Planned.js:28
+msgid "Back to Overview"
+msgstr "ओवरव्यू पर वापस जाएँ"
+
+#: assets/src/admin/screens/Planned.js:34
+msgid "In development"
+msgstr "विकास में"
+
+#: assets/src/admin/screens/Pro.js:118
+msgid "Call us"
+msgstr "हमें कॉल करें"
+
+#: assets/src/admin/screens/Pro.js:121
+msgid "Book online"
+msgstr "ऑनलाइन बुक करें"
+
+#: assets/src/admin/screens/Pro.js:142
+msgid "Request a callback"
+msgstr "कॉल-बैक का अनुरोध करें"
+
+#: assets/src/admin/screens/Pro.js:145 assets/src/admin/screens/Schedules.js:112
+msgid "Name"
+msgstr "नाम"
+
+#: assets/src/admin/screens/Pro.js:156
+msgid "Phone"
+msgstr "फ़ोन"
+
+#: assets/src/admin/screens/Pro.js:167
+msgid "Call me back"
+msgstr "मुझे वापस कॉल करें"
+
+#: assets/src/admin/screens/Pro.js:171
+msgid "Thanks! We will call you back soon."
+msgstr "धन्यवाद! हम जल्द ही आपको वापस कॉल करेंगे।"
+
+#: assets/src/admin/screens/Pro.js:185
+msgid "New"
+msgstr "नया"
+
+#: assets/src/admin/screens/Pro.js:190
+msgid "Contacted"
+msgstr "संपर्क किया"
+
+#: assets/src/admin/screens/Pro.js:192
+msgid "Won"
+msgstr "सफल"
+
+#: assets/src/admin/screens/Pro.js:224
+msgid "Calls and leads by source"
+msgstr "स्रोत के अनुसार कॉल और लीड"
+
+#: assets/src/admin/screens/Pro.js:244 assets/src/admin/screens/WidgetEditor.js:61
+msgid "Fold"
+msgstr "फ़ोल्ड"
+
+#: assets/src/admin/screens/Pro.js:245 assets/src/admin/screens/WidgetEditor.js:62
+msgid "Pop"
+msgstr "पॉप"
+
+#: assets/src/admin/screens/Pro.js:246 assets/src/admin/screens/WidgetEditor.js:63
+msgid "Slide"
+msgstr "स्लाइड"
+
+#: assets/src/admin/screens/Pro.js:273
+msgid "Callback requests"
+msgstr "कॉल-बैक अनुरोध"
+
+#: assets/src/admin/screens/Pro.js:274
+msgid "Add a \"Call me back\" button. Visitors leave their name and number in a short, accessible form, and you get an email right away. Built-in spam protection with no CAPTCHA, and it works with page caching."
+msgstr "\"मुझे वापस कॉल करें\" बटन जोड़ें। विज़िटर एक छोटे, सुलभ फ़ॉर्म में अपना नाम और नंबर छोड़ते हैं और आपको तुरंत ईमेल मिलता है। बिना CAPTCHA के बिल्ट-इन स्पैम सुरक्षा, और यह पेज कैशिंग के साथ भी काम करता है।"
+
+#: assets/src/admin/screens/Pro.js:279
+msgid "Name, phone, email and message fields"
+msgstr "नाम, फ़ोन, ईमेल और संदेश के फ़ील्ड"
+
+#: assets/src/admin/screens/Pro.js:283
+msgid "Instant email notification"
+msgstr "तुरंत ईमेल सूचना"
+
+#: assets/src/admin/screens/Pro.js:284
+msgid "Spam protection without CAPTCHAs"
+msgstr "बिना CAPTCHA के स्पैम सुरक्षा"
+
+#: assets/src/admin/screens/Pro.js:291
+msgid "Lead inbox"
+msgstr "लीड इनबॉक्स"
+
+#: assets/src/admin/screens/Pro.js:292
+msgid "Every request lands in a simple inbox inside WordPress. Mark leads as contacted, qualified, won or lost, add notes, assign them to your team and export to CSV."
+msgstr "हर अनुरोध WordPress के अंदर एक सरल इनबॉक्स में आता है। लीड को संपर्क किया, योग्य, सफल या असफल के रूप में चिह्नित करें, नोट जोड़ें, उन्हें अपनी टीम को सौंपें और CSV में एक्सपोर्ट करें।"
+
+#: assets/src/admin/screens/Pro.js:297
+msgid "Statuses, notes and history"
+msgstr "स्थिति, नोट और इतिहास"
+
+#: assets/src/admin/screens/Pro.js:298
+msgid "Assign leads to team members"
+msgstr "लीड टीम के सदस्यों को सौंपें"
+
+#: assets/src/admin/screens/Pro.js:299
+msgid "CSV export and privacy tools"
+msgstr "CSV एक्सपोर्ट और निजता टूल"
+
+#: assets/src/admin/screens/Pro.js:306
+msgid "Campaign tracking"
+msgstr "कैंपेन ट्रैकिंग"
+
+#: assets/src/admin/screens/Pro.js:307
+msgid "See which ads, newsletters, search engines, social networks and AI assistants bring the visitors who call, message and request callbacks. No cookies needed."
+msgstr "देखें कि कौन-से विज्ञापन, न्यूज़लेटर, सर्च इंजन, सोशल नेटवर्क और AI असिस्टेंट ऐसे विज़िटर लाते हैं जो कॉल करते हैं, मैसेज भेजते हैं और कॉल-बैक माँगते हैं। कुकीज़ की ज़रूरत नहीं।"
+
+#: assets/src/admin/screens/Pro.js:312
+msgid "UTM campaigns, sources and landing pages"
+msgstr "UTM कैंपेन, स्रोत और लैंडिंग पेज"
+
+#: assets/src/admin/screens/Pro.js:316
+msgid "Clicks and leads side by side"
+msgstr "क्लिक और लीड साथ-साथ"
+
+#: assets/src/admin/screens/Pro.js:317
+msgid "Cookie-free"
+msgstr "कुकी-मुक्त"
+
+#: assets/src/admin/screens/Pro.js:324
+msgid "Sunflower menu"
+msgstr "सनफ़्लावर मेनू"
+
+#: assets/src/admin/screens/Pro.js:325
+msgid "Your contact options bloom around the button in two arcs that always open toward the middle of the screen, from any corner or edge, on desktop and mobile."
+msgstr "आपके संपर्क विकल्प बटन के चारों ओर दो चापों में खिलते हैं, जो हमेशा स्क्रीन के बीच की ओर खुलते हैं, किसी भी कोने या किनारे से, डेस्कटॉप और मोबाइल पर।"
+
+#: assets/src/admin/screens/Pro.js:330
+msgid "Fits any corner or edge automatically"
+msgstr "हर कोने या किनारे पर अपने-आप फ़िट होता है"
+
+#: assets/src/admin/screens/Pro.js:334
+msgid "Labels appear on hover"
+msgstr "होवर करने पर लेबल दिखते हैं"
+
+#: assets/src/admin/screens/Pro.js:335
+msgid "Blooms open, folds back in"
+msgstr "खिलकर खुलता है, फिर वापस सिमटता है"
+
+#: assets/src/admin/screens/Pro.js:342
+msgid "Full screen menu"
+msgstr "फ़ुल स्क्रीन मेनू"
+
+#: assets/src/admin/screens/Pro.js:343
+msgid "One tap blurs the page behind a frosted liquid-glass layer and shows big, easy-to-tap buttons in the middle of the screen, with a playful entrance."
+msgstr "एक टैप से पेज पारभासी लिक्विड ग्लास की परत के पीछे धुंधला हो जाता है और स्क्रीन के बीच में बड़े, आसानी से टैप होने वाले बटन मज़ेदार अंदाज़ में दिखते हैं।"
+
+#: assets/src/admin/screens/Pro.js:348
+msgid "Large buttons with labels"
+msgstr "लेबल वाले बड़े बटन"
+
+#: assets/src/admin/screens/Pro.js:349
+msgid "Scrolls when you have many options"
+msgstr "ज़्यादा विकल्प होने पर स्क्रॉल होता है"
+
+#: assets/src/admin/screens/Pro.js:350
+msgid "Keyboard and screen-reader friendly"
+msgstr "कीबोर्ड और स्क्रीन रीडर के अनुकूल"
+
+#: assets/src/admin/screens/Pro.js:357
+msgid "More menu animations"
+msgstr "और मेनू एनिमेशन"
+
+#: assets/src/admin/screens/Pro.js:358
+msgid "Give the stacked menu more personality with the springy Pop and the sideways Slide, for opening and closing."
+msgstr "खुलने और बंद होने पर उछलते पॉप और बगल से आते स्लाइड से स्टैक मेनू को और दिलचस्प बनाएँ।"
+
+#: assets/src/admin/screens/Pro.js:363
+msgid "Pop and Slide"
+msgstr "पॉप और स्लाइड"
+
+#: assets/src/admin/screens/Pro.js:364
+msgid "Respects reduced motion"
+msgstr "कम मोशन की सेटिंग का ध्यान रखता है"
+
+#: assets/src/admin/screens/Pro.js:392
+msgid "Floating buttons, expandable menus and contact bars"
+msgstr "फ़्लोटिंग बटन, खुलने वाले मेनू और संपर्क बार"
+
+#: assets/src/admin/screens/Pro.js:400
+msgid "Unlimited widgets and actions, full styling, squircle shapes"
+msgstr "असीमित विजेट और ऐक्शन, पूरी स्टाइलिंग, स्क्वर्कल आकार"
+
+#: assets/src/admin/screens/Pro.js:408
+msgid "Scheduling, holidays and display rules"
+msgstr "शेड्यूल, छुट्टियाँ और दिखाने के नियम"
+
+#: assets/src/admin/screens/Pro.js:415
+msgid "Click analytics"
+msgstr "क्लिक एनालिटिक्स"
+
+#: assets/src/admin/screens/Pro.js:417
+msgid "Stack menu with the Fold animation"
+msgstr "फ़ोल्ड एनिमेशन वाला स्टैक मेनू"
+
+#: assets/src/admin/screens/Pro.js:422
+msgid "Callback requests and lead inbox"
+msgstr "कॉल-बैक अनुरोध और लीड इनबॉक्स"
+
+#: assets/src/admin/screens/Pro.js:427
+msgid "Campaign and source tracking"
+msgstr "कैंपेन और स्रोत ट्रैकिंग"
+
+#: assets/src/admin/screens/Pro.js:432
+msgid "Sunflower and Full screen menus"
+msgstr "सनफ़्लावर और फ़ुल स्क्रीन मेनू"
+
+#: assets/src/admin/screens/Pro.js:437
+msgid "Pop and Slide animations"
+msgstr "पॉप और स्लाइड एनिमेशन"
+
+#: assets/src/admin/screens/Pro.js:442
+msgid "Automatic Pro updates and priority support"
+msgstr "ऑटोमैटिक Pro अपडेट और प्राथमिकता वाली सहायता"
+
+#: assets/src/admin/screens/Pro.js:457
+msgid "Bigloop Call Button Pro"
+msgstr "Bigloop Call Button Pro"
+
+#: assets/src/admin/screens/Pro.js:463
+msgid "Turn more visitors into calls and leads"
+msgstr "ज़्यादा विज़िटर को कॉल और लीड में बदलें"
+
+#: assets/src/admin/screens/Pro.js:469
+msgid "Pro adds callback forms with a lead inbox, shows which campaigns bring you customers, and gives your contact menu two eye-catching new layouts. The free plugin keeps working exactly as it does today."
+msgstr "Pro में लीड इनबॉक्स वाले कॉल-बैक फ़ॉर्म जुड़ते हैं, यह दिखता है कि कौन-से कैंपेन आपको ग्राहक दिलाते हैं, और आपके संपर्क मेनू को दो आकर्षक नए लेआउट मिलते हैं। मुफ़्त प्लगइन ठीक वैसे ही काम करता रहेगा जैसे आज करता है।"
+
+#: assets/src/admin/screens/Pro.js:48
+msgid "Get Bigloop Call Button Pro"
+msgstr "Bigloop Call Button Pro पाएँ"
+
+#: assets/src/admin/screens/Pro.js:480
+msgid "Compare Free and Pro"
+msgstr "मुफ़्त और Pro की तुलना करें"
+
+#: assets/src/admin/screens/Pro.js:530
+msgid "Free and Pro"
+msgstr "मुफ़्त और Pro"
+
+#: assets/src/admin/screens/Pro.js:535
+msgid "Feature"
+msgstr "सुविधा"
+
+#: assets/src/admin/screens/Pro.js:538
+msgid "Free"
+msgstr "मुफ़्त"
+
+#: assets/src/admin/screens/Pro.js:554 assets/src/admin/screens/Pro.js:574
+msgid "Included"
+msgstr "शामिल"
+
+#: assets/src/admin/screens/Pro.js:561
+msgid "Not included"
+msgstr "शामिल नहीं"
+
+#: assets/src/admin/screens/Pro.js:589
+msgid "Coming next to Pro: A/B testing, CRM, Slack and webhook integrations, multiple locations and dynamic numbers, white-label and scheduled email reports."
+msgstr "Pro में आगे आने वाला: A/B टेस्टिंग, CRM, Slack और वेबहुक इंटीग्रेशन, कई लोकेशन और डायनेमिक नंबर, व्हाइट-लेबल और शेड्यूल की गई ईमेल रिपोर्ट।"
+
+#: assets/src/admin/screens/Pro.js:599
+msgid "Ready for more calls and leads?"
+msgstr "ज़्यादा कॉल और लीड के लिए तैयार हैं?"
+
+#: assets/src/admin/screens/Pro.js:605
+msgid "Install Pro next to the free plugin. Your widgets, actions and settings stay exactly as they are."
+msgstr "Pro को मुफ़्त प्लगइन के साथ इंस्टॉल करें। आपके विजेट, ऐक्शन और सेटिंग्स बिल्कुल वैसे ही रहेंगे।"
+
+#: assets/src/admin/screens/Schedules.js:104
+msgid "Save schedule"
+msgstr "शेड्यूल सहेजें"
+
+#: assets/src/admin/screens/Schedules.js:104
+msgid "Create schedule"
+msgstr "शेड्यूल बनाएँ"
+
+#: assets/src/admin/screens/Schedules.js:11
+msgid "Monday"
+msgstr "सोमवार"
+
+#: assets/src/admin/screens/Schedules.js:115
+msgid "Timezone"
+msgstr "टाइमज़ोन"
+
+#. translators: %s: timezone
+#: assets/src/admin/screens/Schedules.js:118
+#, php-format
+msgid "Site timezone (%s)"
+msgstr "साइट का टाइमज़ोन (%s)"
+
+#: assets/src/admin/screens/Schedules.js:12
+msgid "Tuesday"
+msgstr "मंगलवार"
+
+#: assets/src/admin/screens/Schedules.js:129
+msgid "Weekly hours"
+msgstr "साप्ताहिक समय"
+
+#: assets/src/admin/screens/Schedules.js:13
+msgid "Wednesday"
+msgstr "बुधवार"
+
+#: assets/src/admin/screens/Schedules.js:139
+msgid "Copy Monday's hours to Tuesday–Friday"
+msgstr "सोमवार का समय मंगलवार–शुक्रवार पर कॉपी करें"
+
+#: assets/src/admin/screens/Schedules.js:14
+msgid "Thursday"
+msgstr "गुरुवार"
+
+#: assets/src/admin/screens/Schedules.js:141
+msgid "A closing time earlier than the opening time runs past midnight (e.g. 20:00–02:00)."
+msgstr "खुलने के समय से पहले का बंद होने का समय आधी रात के बाद तक चलता है (जैसे 20:00–02:00)।"
+
+#: assets/src/admin/screens/Schedules.js:143
+msgid "Holidays & closures"
+msgstr "छुट्टियाँ और बंद के दिन"
+
+#: assets/src/admin/screens/Schedules.js:146
+msgid "First closed day"
+msgstr "बंद का पहला दिन"
+
+#: assets/src/admin/screens/Schedules.js:148
+msgid "Last closed day"
+msgstr "बंद का आख़िरी दिन"
+
+#: assets/src/admin/screens/Schedules.js:149
+msgid "Label (optional)"
+msgstr "लेबल (वैकल्पिक)"
+
+#: assets/src/admin/screens/Schedules.js:149
+msgid "Label"
+msgstr "लेबल"
+
+#: assets/src/admin/screens/Schedules.js:15
+msgid "Friday"
+msgstr "शुक्रवार"
+
+#: assets/src/admin/screens/Schedules.js:150
+msgid "Remove closure"
+msgstr "बंद का समय हटाएँ"
+
+#: assets/src/admin/screens/Schedules.js:155
+msgid "Add closure"
+msgstr "बंद का समय जोड़ें"
+
+#: assets/src/admin/screens/Schedules.js:158
+msgid "Special opening hours"
+msgstr "विशेष खुलने का समय"
+
+#: assets/src/admin/screens/Schedules.js:16
+msgid "Saturday"
+msgstr "शनिवार"
+
+#: assets/src/admin/screens/Schedules.js:161
+msgid "Date"
+msgstr "तारीख़"
+
+#: assets/src/admin/screens/Schedules.js:163
+msgid "Remove special hours"
+msgstr "विशेष समय हटाएँ"
+
+#: assets/src/admin/screens/Schedules.js:168
+msgid "Add special hours for a date"
+msgstr "किसी तारीख़ के लिए विशेष समय जोड़ें"
+
+#: assets/src/admin/screens/Schedules.js:17
+msgid "Sunday"
+msgstr "रविवार"
+
+#: assets/src/admin/screens/Schedules.js:171
+msgid "Active period (optional)"
+msgstr "सक्रिय अवधि (वैकल्पिक)"
+
+#: assets/src/admin/screens/Schedules.js:173
+msgid "Starts"
+msgstr "शुरू"
+
+#: assets/src/admin/screens/Schedules.js:175
+msgid "Ends"
+msgstr "समाप्त"
+
+#: assets/src/admin/screens/Schedules.js:177
+msgid "Outside this period the schedule counts as closed. Leave empty to run indefinitely."
+msgstr "इस अवधि के बाहर शेड्यूल बंद माना जाता है। हमेशा चलाने के लिए खाली छोड़ें।"
+
+#: assets/src/admin/screens/Schedules.js:185 assets/src/admin/screens/Schedules.js:271
+msgid "Open now"
+msgstr "अभी खुला है"
+
+#: assets/src/admin/screens/Schedules.js:185 assets/src/admin/screens/Schedules.js:271
+msgid "Closed now"
+msgstr "अभी बंद है"
+
+#. translators: %s: date/time
+#: assets/src/admin/screens/Schedules.js:192
+#, php-format
+msgid "Closes %s"
+msgstr "%s बंद होगा"
+
+#. translators: %s: date/time
+#: assets/src/admin/screens/Schedules.js:192
+#, php-format
+msgid "Opens %s"
+msgstr "%s खुलेगा"
+
+#: assets/src/admin/screens/Schedules.js:195
+msgid "Next 7 days"
+msgstr "अगले 7 दिन"
+
+#: assets/src/admin/screens/Schedules.js:236
+msgid "Business hours, holidays and special opening times. Use a schedule to hide a widget after hours, or to swap actions, e.g. show WhatsApp instead of the phone when you're closed."
+msgstr "व्यावसायिक समय, छुट्टियाँ और विशेष खुलने का समय। समय के बाद विजेट छिपाने या ऐक्शन बदलने के लिए शेड्यूल इस्तेमाल करें, जैसे बंद होने पर फ़ोन की जगह WhatsApp दिखाना।"
+
+#: assets/src/admin/screens/Schedules.js:251 assets/src/admin/screens/WidgetEditor.js:778
+msgid "No schedules yet"
+msgstr "अभी कोई शेड्यूल नहीं"
+
+#: assets/src/admin/screens/Schedules.js:251
+msgid "Create your business hours"
+msgstr "अपना व्यावसायिक समय बनाएँ"
+
+#: assets/src/admin/screens/Schedules.js:252
+msgid "Times follow your site's timezone by default, and pages stay correct even when they are cached."
+msgstr "समय डिफ़ॉल्ट रूप से आपकी साइट के टाइमज़ोन के हिसाब से चलता है, और पेज कैश होने पर भी सही रहते हैं।"
+
+#: assets/src/admin/screens/Schedules.js:26
+msgid "Closed"
+msgstr "बंद"
+
+#: assets/src/admin/screens/Schedules.js:267
+msgid "Mon"
+msgstr "सोम"
+
+#. translators: %d: number of widgets
+#: assets/src/admin/screens/Schedules.js:274
+#, php-format
+msgid "Used by %d widget"
+msgid_plural "Used by %d widgets"
+msgstr[0] "%d विजेट द्वारा इस्तेमाल"
+msgstr[1] "%d विजेट द्वारा इस्तेमाल"
+
+#: assets/src/admin/screens/Schedules.js:281
+msgid "Schedule duplicated."
+msgstr "शेड्यूल की कॉपी बनाई गई।"
+
+#. translators: %s: widget names
+#: assets/src/admin/screens/Schedules.js:296
+#, php-format
+msgid "These widgets will stop following a schedule and show at all times: %s."
+msgstr "ये विजेट शेड्यूल का पालन करना बंद कर देंगे और हर समय दिखेंगे: %s।"
+
+#: assets/src/admin/screens/Schedules.js:297
+msgid "Delete schedule"
+msgstr "शेड्यूल हटाएँ"
+
+#: assets/src/admin/screens/Schedules.js:306
+msgid "Schedule deleted."
+msgstr "शेड्यूल हटाया गया।"
+
+#: assets/src/admin/screens/Schedules.js:34
+msgid "Opens"
+msgstr "खुलता है"
+
+#: assets/src/admin/screens/Schedules.js:36
+msgid "Closes"
+msgstr "बंद होता है"
+
+#: assets/src/admin/screens/Schedules.js:37
+msgid "Remove these hours"
+msgstr "ये समय हटाएँ"
+
+#: assets/src/admin/screens/Schedules.js:43
+msgid "Add hours"
+msgstr "समय जोड़ें"
+
+#: assets/src/admin/screens/Schedules.js:43
+msgid "Open this day"
+msgstr "इस दिन खुला"
+
+#: assets/src/admin/screens/Schedules.js:51
+msgid "Business hours"
+msgstr "व्यावसायिक समय"
+
+#: assets/src/admin/screens/Schedules.js:81
+msgid "Schedule saved."
+msgstr "शेड्यूल सहेजा गया।"
+
+#: assets/src/admin/screens/Schedules.js:81
+msgid "Schedule created."
+msgstr "शेड्यूल बनाया गया।"
+
+#: assets/src/admin/screens/Schedules.js:94
+msgid "Edit schedule"
+msgstr "शेड्यूल संपादित करें"
+
+#: assets/src/admin/screens/Schedules.js:94 assets/src/admin/screens/Schedules.js:239 assets/src/admin/screens/WidgetEditor.js:791
+msgid "New schedule"
+msgstr "नया शेड्यूल"
+
+#: assets/src/admin/screens/Settings.js:105
+msgid "Settings sections"
+msgstr "सेटिंग्स के अनुभाग"
+
+#: assets/src/admin/screens/Settings.js:110
+msgid "Remove all data when the plugin is deleted"
+msgstr "प्लगइन हटाने पर सारा डेटा हटाएँ"
+
+#: assets/src/admin/screens/Settings.js:111
+msgid "When enabled, deleting the plugin from the Plugins screen permanently removes all widgets, actions, schedules, presets, statistics and settings. Deactivating never removes data."
+msgstr "सक्षम होने पर, प्लगइन स्क्रीन से प्लगइन हटाने पर सभी विजेट, ऐक्शन, शेड्यूल, प्रीसेट, आँकड़े और सेटिंग्स हमेशा के लिए हट जाते हैं। निष्क्रिय करने से कभी डेटा नहीं हटता।"
+
+#: assets/src/admin/screens/Settings.js:120
+msgid "Record clicks"
+msgstr "क्लिक दर्ज करें"
+
+#: assets/src/admin/screens/Settings.js:121
+msgid "Counts clicks on your contact actions and stores them on this site. No cookies, IP addresses or personal data are stored."
+msgstr "आपके संपर्क ऐक्शन पर हुए क्लिक गिनता है और उन्हें इसी साइट पर सहेजता है। कोई कुकी, IP पता या निजी डेटा सहेजा नहीं जाता।"
+
+#: assets/src/admin/screens/Settings.js:129
+msgid "Don't count my own clicks"
+msgstr "मेरे अपने क्लिक न गिनें"
+
+#: assets/src/admin/screens/Settings.js:130
+msgid "Clicks by logged-in users who can manage Bigloop Contact are ignored."
+msgstr "Bigloop Contact को प्रबंधित कर सकने वाले लॉग-इन उपयोगकर्ताओं के क्लिक अनदेखे किए जाते हैं।"
+
+#: assets/src/admin/screens/Settings.js:135
+msgid "Keep detailed click records for"
+msgstr "क्लिक का विस्तृत रिकॉर्ड इतने समय रखें"
+
+#: assets/src/admin/screens/Settings.js:136
+msgid "Daily totals are kept indefinitely. Detailed records (used for the top pages list) are deleted after this many days."
+msgstr "दैनिक योग हमेशा रखे जाते हैं। विस्तृत रिकॉर्ड (शीर्ष पेज सूची के लिए) इतने दिनों बाद हटा दिए जाते हैं।"
+
+#: assets/src/admin/screens/Settings.js:137
+msgid "days"
+msgstr "दिन"
+
+#: assets/src/admin/screens/Settings.js:147
+msgid "Send click events to Google Analytics"
+msgstr "क्लिक इवेंट Google Analytics को भेजें"
+
+#: assets/src/admin/screens/Settings.js:148
+msgid "Off by default. When you turn this on and your site already uses Google Analytics 4 or Google Tag Manager, each click is also sent to your own Google Analytics property as an event. This plugin never loads Google scripts itself."
+msgstr "डिफ़ॉल्ट रूप से बंद। इसे चालू करने पर, अगर आपकी साइट पहले से Google Analytics 4 या Google Tag Manager इस्तेमाल करती है, तो हर क्लिक आपकी अपनी Google Analytics प्रॉपर्टी को इवेंट के रूप में भी भेजा जाता है। यह प्लगइन ख़ुद कभी Google स्क्रिप्ट लोड नहीं करता।"
+
+#: assets/src/admin/screens/Settings.js:154
+msgid "Event name"
+msgstr "इवेंट का नाम"
+
+#: assets/src/admin/screens/Settings.js:155
+msgid "Parameters sent with the event: widget_id, action_id, action_type and link_text."
+msgstr "इवेंट के साथ भेजे जाने वाले पैरामीटर: widget_id, action_id, action_type और link_text।"
+
+#: assets/src/admin/screens/Settings.js:167
+msgid "Enable country targeting"
+msgstr "देश के अनुसार टारगेटिंग सक्षम करें"
+
+#: assets/src/admin/screens/Settings.js:168
+msgid "Lets display rules show or hide widgets by the visitor's country. The country is read from a header your host or CDN already adds (such as Cloudflare's). No external service is contacted and nothing is stored about visitors."
+msgstr "दिखाने के नियमों को विज़िटर के देश के अनुसार विजेट दिखाने या छिपाने देता है। देश उस हेडर से पढ़ा जाता है जिसे आपका होस्ट या CDN पहले से जोड़ता है (जैसे Cloudflare का)। किसी बाहरी सेवा से संपर्क नहीं किया जाता और विज़िटर के बारे में कुछ भी सहेजा नहीं जाता।"
+
+#: assets/src/admin/screens/Settings.js:176
+msgid "Country source"
+msgstr "देश का स्रोत"
+
+#: assets/src/admin/screens/Settings.js:181
+msgid "Automatic (Cloudflare, then server header)"
+msgstr "ऑटोमैटिक (Cloudflare, फिर सर्वर हेडर)"
+
+#: assets/src/admin/screens/Settings.js:182
+msgid "Cloudflare (CF-IPCountry)"
+msgstr "Cloudflare (CF-IPCountry)"
+
+#: assets/src/admin/screens/Settings.js:183
+msgid "Server variable set by my host"
+msgstr "मेरे होस्ट द्वारा सेट सर्वर वेरिएबल"
+
+#: assets/src/admin/screens/Settings.js:188
+msgid "Server variable name"
+msgstr "सर्वर वेरिएबल का नाम"
+
+#: assets/src/admin/screens/Settings.js:189
+msgid "For example GEOIP_COUNTRY_CODE or HTTP_X_COUNTRY_CODE. The name must contain GEO or COUNTRY."
+msgstr "उदाहरण के लिए GEOIP_COUNTRY_CODE या HTTP_X_COUNTRY_CODE। नाम में GEO या COUNTRY होना चाहिए।"
+
+#: assets/src/admin/screens/Settings.js:195
+msgid "Visitors whose country can't be determined never match \"is one of\" rules and are never excluded by \"is not one of\" rules."
+msgstr "जिन विज़िटर का देश पता नहीं चल पाता, वे \"इनमें से एक है\" नियमों से कभी मेल नहीं खाते और \"इनमें से कोई नहीं है\" नियमों से कभी बाहर नहीं होते।"
+
+#: assets/src/admin/screens/Settings.js:202
+msgid "Allow Editors to manage contact widgets"
+msgstr "एडिटर को संपर्क विजेट प्रबंधित करने दें"
+
+#: assets/src/admin/screens/Settings.js:203
+msgid "Administrators always have access. When enabled, users with the Editor role can also manage widgets, settings and analytics."
+msgstr "एडमिनिस्ट्रेटर के पास हमेशा पहुँच रहती है। सक्षम होने पर एडिटर भूमिका वाले उपयोगकर्ता भी विजेट, सेटिंग्स और एनालिटिक्स प्रबंधित कर सकते हैं।"
+
+#: assets/src/admin/screens/Settings.js:216
+msgid "Save settings"
+msgstr "सेटिंग्स सहेजें"
+
+#: assets/src/admin/screens/Settings.js:218
+msgid "You have unsaved changes."
+msgstr "आपके कुछ बदलाव सहेजे नहीं गए हैं।"
+
+#: assets/src/admin/screens/Settings.js:218
+msgid "All changes saved."
+msgstr "सभी बदलाव सहेजे गए।"
+
+#: assets/src/admin/screens/Settings.js:222
+msgid "Discard"
+msgstr "छोड़ें"
+
+#: assets/src/admin/screens/Settings.js:225 assets/src/admin/screens/WidgetEditor.js:312
+msgid "Save changes"
+msgstr "बदलाव सहेजें"
+
+#: assets/src/admin/screens/Settings.js:233
+msgid "Delete data on uninstall?"
+msgstr "अनइंस्टॉल करने पर डेटा हटाएँ?"
+
+#: assets/src/admin/screens/Settings.js:234
+msgid "If you later delete the plugin, all widgets, statistics and settings will be permanently removed. This cannot be undone. You can turn this off again at any time before deleting."
+msgstr "अगर आप बाद में प्लगइन हटाते हैं, तो सभी विजेट, आँकड़े और सेटिंग्स हमेशा के लिए हट जाएँगी। इसे पूर्ववत नहीं किया जा सकता। हटाने से पहले आप इसे कभी भी फिर से बंद कर सकते हैं।"
+
+#: assets/src/admin/screens/Settings.js:235
+msgid "Yes, enable"
+msgstr "हाँ, सक्षम करें"
+
+#: assets/src/admin/screens/Settings.js:63
+msgid "Settings saved."
+msgstr "सेटिंग्स सहेजी गईं।"
+
+#: assets/src/admin/screens/Settings.js:77
+msgid "Settings could not be loaded."
+msgstr "सेटिंग्स लोड नहीं हो सकीं।"
+
+#: assets/src/admin/screens/Settings.js:85
+msgid "General"
+msgstr "सामान्य"
+
+#: assets/src/admin/screens/Settings.js:87
+msgid "Access"
+msgstr "पहुँच"
+
+#: assets/src/admin/screens/Settings.js:88
+msgid "Privacy & location"
+msgstr "निजता और स्थान"
+
+#: assets/src/admin/screens/Settings.js:93
+msgid "Site-wide options for Bigloop Contact. Widget appearance and display rules are set per widget."
+msgstr "Bigloop Contact के लिए पूरी साइट के विकल्प। विजेट का रूप और दिखाने के नियम हर विजेट में अलग से तय होते हैं।"
+
+#: assets/src/admin/screens/WidgetEditor.js:1009
+msgid "Menu layout"
+msgstr "मेनू लेआउट"
+
+#: assets/src/admin/screens/WidgetEditor.js:1028
+msgid "Menu animation: the Sunflower and Full screen layouts have their own opening and closing animation."
+msgstr "मेनू एनिमेशन: सनफ़्लावर और फ़ुल स्क्रीन लेआउट का खुलने और बंद होने का अपना एनिमेशन है।"
+
+#: assets/src/admin/screens/WidgetEditor.js:1039
+msgid "Menu animation"
+msgstr "मेनू एनिमेशन"
+
+#: assets/src/admin/screens/WidgetEditor.js:1040
+msgid "How the options appear when the menu opens and leave when it closes."
+msgstr "मेनू खुलने पर विकल्प कैसे दिखते हैं और बंद होने पर कैसे जाते हैं।"
+
+#: assets/src/admin/screens/WidgetEditor.js:189
+msgid "Widget saved."
+msgstr "विजेट सहेजा गया।"
+
+#: assets/src/admin/screens/WidgetEditor.js:189
+msgid "Widget created."
+msgstr "विजेट बनाया गया।"
+
+#: assets/src/admin/screens/WidgetEditor.js:211
+msgid "The widget could not be loaded."
+msgstr "विजेट लोड नहीं हो सका।"
+
+#: assets/src/admin/screens/WidgetEditor.js:241
+msgid "has errors"
+msgstr "में त्रुटियाँ हैं"
+
+#: assets/src/admin/screens/WidgetEditor.js:246
+msgid "Layout"
+msgstr "लेआउट"
+
+#: assets/src/admin/screens/WidgetEditor.js:247
+msgid "Colors"
+msgstr "रंग"
+
+#: assets/src/admin/screens/WidgetEditor.js:248
+msgid "Typography"
+msgstr "टाइपोग्राफ़ी"
+
+#: assets/src/admin/screens/WidgetEditor.js:250
+msgid "Effects"
+msgstr "इफ़ेक्ट"
+
+#: assets/src/admin/screens/WidgetEditor.js:251
+msgid "Position"
+msgstr "पोज़िशन"
+
+#: assets/src/admin/screens/WidgetEditor.js:252
+msgid "Scheduling"
+msgstr "शेड्यूलिंग"
+
+#: assets/src/admin/screens/WidgetEditor.js:253
+msgid "Visibility"
+msgstr "दृश्यता"
+
+#: assets/src/admin/screens/WidgetEditor.js:254
+msgid "Advanced"
+msgstr "उन्नत"
+
+#. translators: %s: device name
+#: assets/src/admin/screens/WidgetEditor.js:277
+#, php-format
+msgid "Editing %s sizes. Fields left empty use the larger screen's value. Switch devices in the preview."
+msgstr "%s के आकार संपादित हो रहे हैं। खाली छोड़े गए फ़ील्ड बड़ी स्क्रीन का मान लेते हैं। प्रीव्यू में डिवाइस बदलें।"
+
+#: assets/src/admin/screens/WidgetEditor.js:291
+msgid "All widgets"
+msgstr "सभी विजेट"
+
+#: assets/src/admin/screens/WidgetEditor.js:294
+msgid "Untitled widget"
+msgstr "बिना नाम का विजेट"
+
+#: assets/src/admin/screens/WidgetEditor.js:295
+msgid "Live"
+msgstr "लाइव"
+
+#: assets/src/admin/screens/WidgetEditor.js:300
+msgid "Presets"
+msgstr "प्रीसेट"
+
+#: assets/src/admin/screens/WidgetEditor.js:302
+msgid "Save first to preview on your site"
+msgstr "अपनी साइट पर प्रीव्यू के लिए पहले सहेजें"
+
+#: assets/src/admin/screens/WidgetEditor.js:303
+msgid "View on site"
+msgstr "साइट पर देखें"
+
+#: assets/src/admin/screens/WidgetEditor.js:318
+msgid "Please fix the highlighted fields before saving."
+msgstr "सहेजने से पहले कृपया चिह्नित फ़ील्ड ठीक करें।"
+
+#: assets/src/admin/screens/WidgetEditor.js:329
+msgid "Widget settings"
+msgstr "विजेट सेटिंग्स"
+
+#: assets/src/admin/screens/WidgetEditor.js:334
+msgid "Widget name"
+msgstr "विजेट का नाम"
+
+#: assets/src/admin/screens/WidgetEditor.js:334
+msgid "For your reference in the dashboard."
+msgstr "डैशबोर्ड में आपकी पहचान के लिए।"
+
+#: assets/src/admin/screens/WidgetEditor.js:334
+msgid "e.g. Main contact menu"
+msgstr "जैसे मुख्य संपर्क मेनू"
+
+#: assets/src/admin/screens/WidgetEditor.js:336
+msgid "Widget type"
+msgstr "विजेट प्रकार"
+
+#: assets/src/admin/screens/WidgetEditor.js:342
+msgid "One floating button for one action, e.g. \"Call us\"."
+msgstr "एक ऐक्शन के लिए एक फ़्लोटिंग बटन, जैसे \"हमें कॉल करें\"।"
+
+#: assets/src/admin/screens/WidgetEditor.js:343
+msgid "A floating button that opens several contact options."
+msgstr "एक फ़्लोटिंग बटन जो कई संपर्क विकल्प खोलता है।"
+
+#: assets/src/admin/screens/WidgetEditor.js:344
+msgid "A sticky bar across the top or bottom, ideal on mobile."
+msgstr "ऊपर या नीचे एक स्थिर बार, मोबाइल के लिए आदर्श।"
+
+#: assets/src/admin/screens/WidgetEditor.js:350
+msgid "Button text"
+msgstr "बटन टेक्स्ट"
+
+#: assets/src/admin/screens/WidgetEditor.js:350
+msgid "Button text (optional)"
+msgstr "बटन टेक्स्ट (वैकल्पिक)"
+
+#: assets/src/admin/screens/WidgetEditor.js:351
+msgid "Read by screen readers, and shown when \"Show text\" is on. Defaults to \"Contact us\"."
+msgstr "स्क्रीन रीडर इसे पढ़ते हैं, और \"टेक्स्ट दिखाएँ\" चालू होने पर यह दिखता है। डिफ़ॉल्ट: \"हमसे संपर्क करें\"।"
+
+#: assets/src/admin/screens/WidgetEditor.js:351
+msgid "Defaults to the action's label."
+msgstr "डिफ़ॉल्ट रूप से ऐक्शन का लेबल।"
+
+#: assets/src/admin/screens/WidgetEditor.js:360
+msgid "List name for screen readers"
+msgstr "स्क्रीन रीडर के लिए सूची का नाम"
+
+#: assets/src/admin/screens/WidgetEditor.js:360
+msgid "Defaults to \"Contact options\"."
+msgstr "डिफ़ॉल्ट: \"संपर्क विकल्प\"।"
+
+#: assets/src/admin/screens/WidgetEditor.js:369
+msgid "A single button opens one action."
+msgstr "एक बटन एक ऐक्शन खोलता है।"
+
+#: assets/src/admin/screens/WidgetEditor.js:370
+msgid "Add the contact options to show, in order. Visitors see the first one closest to the button."
+msgstr "दिखाने वाले संपर्क विकल्प क्रम से जोड़ें। विज़िटर को पहला विकल्प बटन के सबसे पास दिखता है।"
+
+#: assets/src/admin/screens/WidgetEditor.js:374
+msgid "No actions in this widget yet"
+msgstr "इस विजेट में अभी कोई ऐक्शन नहीं"
+
+#: assets/src/admin/screens/WidgetEditor.js:376
+msgid "Choose from your action library below, or create a new one."
+msgstr "नीचे अपनी ऐक्शन लाइब्रेरी से चुनें, या नया बनाएँ।"
+
+#: assets/src/admin/screens/WidgetEditor.js:377
+msgid "Create your first action, such as a phone number or WhatsApp chat."
+msgstr "अपना पहला ऐक्शन बनाएँ, जैसे फ़ोन नंबर या WhatsApp चैट।"
+
+#: assets/src/admin/screens/WidgetEditor.js:388
+msgid "Missing action"
+msgstr "ग़ायब ऐक्शन"
+
+#: assets/src/admin/screens/WidgetEditor.js:390
+msgid "Disabled: hidden from visitors"
+msgstr "अक्षम: विज़िटर से छिपा"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/WidgetEditor.js:398
+#, php-format
+msgid "Label for %s in this widget"
+msgstr "इस विजेट में %s का लेबल"
+
+#: assets/src/admin/screens/WidgetEditor.js:403 assets/src/admin/screens/Widgets.js:279
+msgid "Move up"
+msgstr "ऊपर ले जाएँ"
+
+#: assets/src/admin/screens/WidgetEditor.js:404 assets/src/admin/screens/Widgets.js:282
+msgid "Move down"
+msgstr "नीचे ले जाएँ"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/WidgetEditor.js:405
+#, php-format
+msgid "Remove %s from this widget"
+msgstr "%s को इस विजेट से हटाएँ"
+
+#: assets/src/admin/screens/WidgetEditor.js:416
+msgid "Add an action from your library"
+msgstr "अपनी लाइब्रेरी से ऐक्शन जोड़ें"
+
+#: assets/src/admin/screens/WidgetEditor.js:427
+msgid "Add from library…"
+msgstr "लाइब्रेरी से जोड़ें…"
+
+#: assets/src/admin/screens/WidgetEditor.js:431 assets/src/block/index.js:33
+msgid "disabled"
+msgstr "अक्षम"
+
+#: assets/src/admin/screens/WidgetEditor.js:438
+msgid "Create new action"
+msgstr "नया ऐक्शन बनाएँ"
+
+#: assets/src/admin/screens/WidgetEditor.js:451
+msgid "Shape"
+msgstr "आकार"
+
+#: assets/src/admin/screens/WidgetEditor.js:452
+msgid "Corner radius"
+msgstr "कोने की गोलाई"
+
+#: assets/src/admin/screens/WidgetEditor.js:454
+msgid "Button size"
+msgstr "बटन का आकार"
+
+#: assets/src/admin/screens/WidgetEditor.js:455
+msgid "Space between options"
+msgstr "विकल्पों के बीच दूरी"
+
+#: assets/src/admin/screens/WidgetEditor.js:457
+msgid "Size presets"
+msgstr "आकार प्रीसेट"
+
+#: assets/src/admin/screens/WidgetEditor.js:467
+msgid "Show text next to the icon"
+msgstr "आइकन के बगल में टेक्स्ट दिखाएँ"
+
+#: assets/src/admin/screens/WidgetEditor.js:473
+msgid "Option labels in the open menu"
+msgstr "खुले मेनू में विकल्पों के लेबल"
+
+#: assets/src/admin/screens/WidgetEditor.js:477
+msgid "Show labels"
+msgstr "लेबल दिखाएँ"
+
+#: assets/src/admin/screens/WidgetEditor.js:478
+msgid "Icons only (tooltip on hover)"
+msgstr "सिर्फ़ आइकन (होवर पर टूलटिप)"
+
+#: assets/src/admin/screens/WidgetEditor.js:487
+msgid "Placement"
+msgstr "स्थान"
+
+#: assets/src/admin/screens/WidgetEditor.js:487
+msgid "Bottom"
+msgstr "नीचे"
+
+#: assets/src/admin/screens/WidgetEditor.js:487
+msgid "Top"
+msgstr "ऊपर"
+
+#: assets/src/admin/screens/WidgetEditor.js:488
+msgid "Width"
+msgstr "चौड़ाई"
+
+#: assets/src/admin/screens/WidgetEditor.js:488
+msgid "Full width"
+msgstr "पूरी चौड़ाई"
+
+#: assets/src/admin/screens/WidgetEditor.js:488
+msgid "Floating pill"
+msgstr "फ़्लोटिंग पिल"
+
+#: assets/src/admin/screens/WidgetEditor.js:491
+msgid "Item layout"
+msgstr "आइटम लेआउट"
+
+#: assets/src/admin/screens/WidgetEditor.js:495
+msgid "Icon above text"
+msgstr "आइकन टेक्स्ट के ऊपर"
+
+#: assets/src/admin/screens/WidgetEditor.js:496
+msgid "Icon beside text"
+msgstr "आइकन टेक्स्ट के बगल में"
+
+#: assets/src/admin/screens/WidgetEditor.js:497
+msgid "Icons only"
+msgstr "सिर्फ़ आइकन"
+
+#: assets/src/admin/screens/WidgetEditor.js:498
+msgid "Text only"
+msgstr "सिर्फ़ टेक्स्ट"
+
+#: assets/src/admin/screens/WidgetEditor.js:503
+msgid "Bar height on mobile"
+msgstr "मोबाइल पर बार की ऊँचाई"
+
+#: assets/src/admin/screens/WidgetEditor.js:503
+msgid "Empty uses the desktop height."
+msgstr "खाली छोड़ने पर डेस्कटॉप की ऊँचाई इस्तेमाल होती है।"
+
+#: assets/src/admin/screens/WidgetEditor.js:505
+msgid "Bar height"
+msgstr "बार की ऊँचाई"
+
+#: assets/src/admin/screens/WidgetEditor.js:507
+msgid "Vertical padding"
+msgstr "ऊपर-नीचे पैडिंग"
+
+#: assets/src/admin/screens/WidgetEditor.js:509
+msgid "Equal-width actions"
+msgstr "बराबर चौड़ाई वाले ऐक्शन"
+
+#: assets/src/admin/screens/WidgetEditor.js:509
+msgid "Off: each action is only as wide as its content."
+msgstr "बंद: हर ऐक्शन सिर्फ़ अपनी सामग्री जितना चौड़ा होता है।"
+
+#: assets/src/admin/screens/WidgetEditor.js:510
+msgid "Dividers between actions"
+msgstr "ऐक्शन के बीच डिवाइडर"
+
+#: assets/src/admin/screens/WidgetEditor.js:511 assets/src/admin/screens/WidgetEditor.js:696
+msgid "Shadow"
+msgstr "छाया"
+
+#: assets/src/admin/screens/WidgetEditor.js:512
+msgid "Keep page content clear of the bar"
+msgstr "पेज की सामग्री को बार से न ढकने दें"
+
+#: assets/src/admin/screens/WidgetEditor.js:512
+msgid "Adds space at the edge of the page so the bar never covers your footer or header."
+msgstr "पेज के किनारे पर जगह जोड़ता है ताकि बार कभी आपके फ़ुटर या हेडर को न ढके।"
+
+#: assets/src/admin/screens/WidgetEditor.js:523
+msgid "Button style"
+msgstr "बटन स्टाइल"
+
+#: assets/src/admin/screens/WidgetEditor.js:527
+msgid "Solid"
+msgstr "ठोस"
+
+#: assets/src/admin/screens/WidgetEditor.js:528
+msgid "Gradient"
+msgstr "ग्रेडिएंट"
+
+#: assets/src/admin/screens/WidgetEditor.js:529
+msgid "Outline"
+msgstr "आउटलाइन"
+
+#: assets/src/admin/screens/WidgetEditor.js:530
+msgid "Minimal"
+msgstr "मिनिमल"
+
+#: assets/src/admin/screens/WidgetEditor.js:531
+msgid "Transparent"
+msgstr "पारदर्शी"
+
+#: assets/src/admin/screens/WidgetEditor.js:535
+msgid "Button colour"
+msgstr "बटन का रंग"
+
+#: assets/src/admin/screens/WidgetEditor.js:535
+msgid "Accent colour"
+msgstr "एक्सेंट रंग"
+
+#: assets/src/admin/screens/WidgetEditor.js:535
+msgid "Empty uses the action's colour."
+msgstr "खाली छोड़ने पर ऐक्शन का रंग इस्तेमाल होता है।"
+
+#: assets/src/admin/screens/WidgetEditor.js:540
+msgid "Gradient end colour"
+msgstr "ग्रेडिएंट का अंतिम रंग"
+
+#: assets/src/admin/screens/WidgetEditor.js:541
+msgid "Gradient angle"
+msgstr "ग्रेडिएंट का कोण"
+
+#: assets/src/admin/screens/WidgetEditor.js:544
+msgid "Hover & pressed"
+msgstr "होवर और दबाने पर"
+
+#: assets/src/admin/screens/WidgetEditor.js:546
+msgid "Hover background"
+msgstr "होवर पर बैकग्राउंड"
+
+#: assets/src/admin/screens/WidgetEditor.js:546
+msgid "Empty keeps the normal colour."
+msgstr "खाली छोड़ने पर सामान्य रंग रहता है।"
+
+#: assets/src/admin/screens/WidgetEditor.js:547
+msgid "Hover icon & text"
+msgstr "होवर पर आइकन और टेक्स्ट"
+
+#: assets/src/admin/screens/WidgetEditor.js:549
+msgid "Pressed background"
+msgstr "दबाने पर बैकग्राउंड"
+
+#: assets/src/admin/screens/WidgetEditor.js:549
+msgid "Empty uses the hover colour."
+msgstr "खाली छोड़ने पर होवर का रंग इस्तेमाल होता है।"
+
+#: assets/src/admin/screens/WidgetEditor.js:550
+msgid "Border"
+msgstr "बॉर्डर"
+
+#: assets/src/admin/screens/WidgetEditor.js:552
+msgid "Border width"
+msgstr "बॉर्डर की मोटाई"
+
+#: assets/src/admin/screens/WidgetEditor.js:553
+msgid "Border colour"
+msgstr "बॉर्डर का रंग"
+
+#: assets/src/admin/screens/WidgetEditor.js:557
+msgid "Menu option labels"
+msgstr "मेनू विकल्पों के लेबल"
+
+#: assets/src/admin/screens/WidgetEditor.js:559
+msgid "Label background"
+msgstr "लेबल का बैकग्राउंड"
+
+#: assets/src/admin/screens/WidgetEditor.js:56
+msgid "Stack"
+msgstr "स्टैक"
+
+#: assets/src/admin/screens/WidgetEditor.js:56
+msgid "Options stack next to the button."
+msgstr "विकल्प बटन के बगल में एक के ऊपर एक लगते हैं।"
+
+#: assets/src/admin/screens/WidgetEditor.js:560
+msgid "Label text"
+msgstr "लेबल टेक्स्ट"
+
+#: assets/src/admin/screens/WidgetEditor.js:564
+msgid "Tooltips"
+msgstr "टूलटिप"
+
+#: assets/src/admin/screens/WidgetEditor.js:566
+msgid "Tooltip background"
+msgstr "टूलटिप बैकग्राउंड"
+
+#: assets/src/admin/screens/WidgetEditor.js:567
+msgid "Tooltip text"
+msgstr "टूलटिप टेक्स्ट"
+
+#: assets/src/admin/screens/WidgetEditor.js:569
+msgid "Each action's own icon colour is set in the Actions library."
+msgstr "हर ऐक्शन के आइकन का रंग ऐक्शन लाइब्रेरी में तय होता है।"
+
+#: assets/src/admin/screens/WidgetEditor.js:57
+msgid "Sunflower"
+msgstr "सनफ़्लावर"
+
+#: assets/src/admin/screens/WidgetEditor.js:57
+msgid "Options fan out around the button in two arcs."
+msgstr "विकल्प बटन के चारों ओर दो चापों में फैलते हैं।"
+
+#: assets/src/admin/screens/WidgetEditor.js:574
+msgid "Use each action's colour as the background"
+msgstr "हर ऐक्शन का रंग बैकग्राउंड के रूप में इस्तेमाल करें"
+
+#: assets/src/admin/screens/WidgetEditor.js:577
+msgid "Bar background"
+msgstr "बार का बैकग्राउंड"
+
+#: assets/src/admin/screens/WidgetEditor.js:578
+msgid "Bar text colour"
+msgstr "बार के टेक्स्ट का रंग"
+
+#: assets/src/admin/screens/WidgetEditor.js:58
+msgid "Full screen"
+msgstr "फ़ुल स्क्रीन"
+
+#: assets/src/admin/screens/WidgetEditor.js:58
+msgid "A frosted-glass screen with large buttons in the middle."
+msgstr "बीच में बड़े बटन वाली पारभासी काँच जैसी स्क्रीन।"
+
+#: assets/src/admin/screens/WidgetEditor.js:581
+msgid "Divider colour"
+msgstr "डिवाइडर का रंग"
+
+#: assets/src/admin/screens/WidgetEditor.js:581
+msgid "Empty uses a faint tint of the text colour."
+msgstr "खाली छोड़ने पर टेक्स्ट रंग का हल्का शेड इस्तेमाल होता है।"
+
+#: assets/src/admin/screens/WidgetEditor.js:592
+msgid "Font"
+msgstr "फ़ॉन्ट"
+
+#: assets/src/admin/screens/WidgetEditor.js:596
+msgid "System UI (fast, crisp)"
+msgstr "सिस्टम UI (तेज़, साफ़)"
+
+#: assets/src/admin/screens/WidgetEditor.js:597
+msgid "Same as my theme"
+msgstr "मेरी थीम जैसा"
+
+#: assets/src/admin/screens/WidgetEditor.js:599
+msgid "Serif"
+msgstr "सेरिफ़"
+
+#: assets/src/admin/screens/WidgetEditor.js:600
+msgid "Monospace"
+msgstr "मोनोस्पेस"
+
+#: assets/src/admin/screens/WidgetEditor.js:601
+msgid "Custom font name…"
+msgstr "कस्टम फ़ॉन्ट का नाम…"
+
+#: assets/src/admin/screens/WidgetEditor.js:604
+msgid "Font family name"
+msgstr "फ़ॉन्ट फ़ैमिली का नाम"
+
+#: assets/src/admin/screens/WidgetEditor.js:604
+msgid "A font your theme already loads, e.g. Inter. No external fonts are loaded by this plugin."
+msgstr "ऐसा फ़ॉन्ट जिसे आपकी थीम पहले से लोड करती है, जैसे Inter। यह प्लगइन कोई बाहरी फ़ॉन्ट लोड नहीं करता।"
+
+#: assets/src/admin/screens/WidgetEditor.js:607
+msgid "Font size"
+msgstr "फ़ॉन्ट आकार"
+
+#: assets/src/admin/screens/WidgetEditor.js:609
+msgid "Font weight"
+msgstr "फ़ॉन्ट की मोटाई"
+
+#: assets/src/admin/screens/WidgetEditor.js:613
+msgid "Regular"
+msgstr "सामान्य"
+
+#: assets/src/admin/screens/WidgetEditor.js:614 assets/src/admin/screens/WidgetEditor.js:702
+msgid "Medium"
+msgstr "मीडियम"
+
+#: assets/src/admin/screens/WidgetEditor.js:615
+msgid "Semibold"
+msgstr "सेमीबोल्ड"
+
+#: assets/src/admin/screens/WidgetEditor.js:616
+msgid "Bold"
+msgstr "बोल्ड"
+
+#: assets/src/admin/screens/WidgetEditor.js:617
+msgid "Extra bold"
+msgstr "एक्स्ट्रा बोल्ड"
+
+#: assets/src/admin/screens/WidgetEditor.js:622
+msgid "Line height"
+msgstr "पंक्ति की ऊँचाई"
+
+#: assets/src/admin/screens/WidgetEditor.js:623
+msgid "Letter spacing"
+msgstr "अक्षरों के बीच दूरी"
+
+#: assets/src/admin/screens/WidgetEditor.js:623
+msgid "In tenths of a pixel, e.g. 5 = 0.5px."
+msgstr "पिक्सेल के दसवें हिस्से में, जैसे 5 = 0.5px।"
+
+#: assets/src/admin/screens/WidgetEditor.js:626
+msgid "Text case"
+msgstr "अक्षरों का केस"
+
+#: assets/src/admin/screens/WidgetEditor.js:630
+msgid "As typed"
+msgstr "जैसा टाइप किया"
+
+#: assets/src/admin/screens/WidgetEditor.js:638
+msgid "Text alignment"
+msgstr "टेक्स्ट संरेखण"
+
+#: assets/src/admin/screens/WidgetEditor.js:643
+msgid "Centre"
+msgstr "बीच में"
+
+#: assets/src/admin/screens/WidgetEditor.js:648
+msgid "Applies to button text, menu labels and contact bar labels. Labels, tooltips and screen-reader text are edited per action and in the Content tab."
+msgstr "बटन टेक्स्ट, मेनू लेबल और संपर्क बार लेबल पर लागू होता है। लेबल, टूलटिप और स्क्रीन रीडर टेक्स्ट हर ऐक्शन में और कंटेंट टैब में संपादित होते हैं।"
+
+#: assets/src/admin/screens/WidgetEditor.js:658
+msgid "Button icon"
+msgstr "बटन आइकन"
+
+#: assets/src/admin/screens/WidgetEditor.js:660
+msgid "Default (chat bubble)"
+msgstr "डिफ़ॉल्ट (चैट बबल)"
+
+#: assets/src/admin/screens/WidgetEditor.js:660
+msgid "Action's icon"
+msgstr "ऐक्शन का आइकन"
+
+#: assets/src/admin/screens/WidgetEditor.js:666
+msgid "Close icon"
+msgstr "बंद करने का आइकन"
+
+#: assets/src/admin/screens/WidgetEditor.js:676 assets/src/admin/screens/WidgetEditor.js:678
+msgid "Icon size"
+msgstr "आइकन का आकार"
+
+#: assets/src/admin/screens/WidgetEditor.js:681
+msgid "Rotate the icon when the menu opens"
+msgstr "मेनू खुलने पर आइकन घुमाएँ"
+
+#: assets/src/admin/screens/WidgetEditor.js:683
+msgid "Each action's icon and colours are chosen in the Actions library."
+msgstr "हर ऐक्शन का आइकन और रंग ऐक्शन लाइब्रेरी में चुने जाते हैं।"
+
+#: assets/src/admin/screens/WidgetEditor.js:685
+msgid "Open Actions"
+msgstr "ऐक्शन खोलें"
+
+#: assets/src/admin/screens/WidgetEditor.js:700 assets/src/admin/screens/WidgetEditor.js:714 assets/src/admin/screens/WidgetEditor.js:723 assets/src/admin/screens/WidgetEditor.js:737 assets/src/admin/screens/Widgets.js:251
+msgid "None"
+msgstr "कोई नहीं"
+
+#: assets/src/admin/screens/WidgetEditor.js:701
+msgid "Subtle"
+msgstr "हल्का"
+
+#: assets/src/admin/screens/WidgetEditor.js:703
+msgid "Strong"
+msgstr "तेज़"
+
+#: assets/src/admin/screens/WidgetEditor.js:707
+msgid "Hover effect"
+msgstr "होवर इफ़ेक्ट"
+
+#: assets/src/admin/screens/WidgetEditor.js:711
+msgid "Lift"
+msgstr "ऊपर उठना"
+
+#: assets/src/admin/screens/WidgetEditor.js:712
+msgid "Grow"
+msgstr "बड़ा होना"
+
+#: assets/src/admin/screens/WidgetEditor.js:713
+msgid "Glow"
+msgstr "चमक"
+
+#: assets/src/admin/screens/WidgetEditor.js:718
+msgid "Attention effect"
+msgstr "ध्यान खींचने वाला इफ़ेक्ट"
+
+#: assets/src/admin/screens/WidgetEditor.js:719
+msgid "Repeats gently every few seconds. Use sparingly."
+msgstr "हर कुछ सेकंड में धीरे से दोहराता है। कम इस्तेमाल करें।"
+
+#: assets/src/admin/screens/WidgetEditor.js:724
+msgid "Pulse"
+msgstr "पल्स"
+
+#: assets/src/admin/screens/WidgetEditor.js:725 assets/src/admin/screens/WidgetEditor.js:741
+msgid "Bounce"
+msgstr "उछाल"
+
+#: assets/src/admin/screens/WidgetEditor.js:726
+msgid "Shake"
+msgstr "हिलना"
+
+#: assets/src/admin/screens/WidgetEditor.js:733
+msgid "Entrance animation"
+msgstr "एंट्री एनिमेशन"
+
+#: assets/src/admin/screens/WidgetEditor.js:738
+msgid "Fade"
+msgstr "फ़ेड"
+
+#: assets/src/admin/screens/WidgetEditor.js:739
+msgid "Slide up"
+msgstr "ऊपर स्लाइड"
+
+#: assets/src/admin/screens/WidgetEditor.js:740
+msgid "Zoom"
+msgstr "ज़ूम"
+
+#: assets/src/admin/screens/WidgetEditor.js:744
+msgid "Enable animations"
+msgstr "एनिमेशन सक्षम करें"
+
+#: assets/src/admin/screens/WidgetEditor.js:744
+msgid "Turn off to remove all motion from this widget. Animations are always off for visitors who ask their device for reduced motion."
+msgstr "इस विजेट से सारी हलचल हटाने के लिए बंद करें। जिन विज़िटर ने अपने डिवाइस पर कम मोशन चुना है, उनके लिए एनिमेशन हमेशा बंद रहते हैं।"
+
+#: assets/src/admin/screens/WidgetEditor.js:75
+msgid "Circle"
+msgstr "गोला"
+
+#: assets/src/admin/screens/WidgetEditor.js:759
+msgid "Custom tablet position"
+msgstr "टैबलेट के लिए अलग पोज़िशन"
+
+#: assets/src/admin/screens/WidgetEditor.js:759
+msgid "Off: tablets use the desktop position."
+msgstr "बंद: टैबलेट डेस्कटॉप वाली पोज़िशन इस्तेमाल करते हैं।"
+
+#: assets/src/admin/screens/WidgetEditor.js:76
+msgid "Squircle"
+msgstr "स्क्वर्कल"
+
+#. translators: %s: device
+#: assets/src/admin/screens/WidgetEditor.js:762
+#, php-format
+msgid "Screen position (%s)"
+msgstr "स्क्रीन पोज़िशन (%s)"
+
+#: assets/src/admin/screens/WidgetEditor.js:763
+msgid "Side offset"
+msgstr "साइड ऑफ़सेट"
+
+#: assets/src/admin/screens/WidgetEditor.js:764
+msgid "Vertical offset"
+msgstr "वर्टिकल ऑफ़सेट"
+
+#: assets/src/admin/screens/WidgetEditor.js:77 assets/src/admin/screens/WidgetEditor.js:598
+msgid "Rounded"
+msgstr "गोल कोने"
+
+#: assets/src/admin/screens/WidgetEditor.js:774
+msgid "Follow a schedule"
+msgstr "शेड्यूल का पालन करें"
+
+#: assets/src/admin/screens/WidgetEditor.js:774
+msgid "Change what this widget shows depending on your business hours. Pages stay correct even when they are cached."
+msgstr "अपने व्यावसायिक समय के अनुसार बदलें कि यह विजेट क्या दिखाए। पेज कैश होने पर भी सही रहते हैं।"
+
+#: assets/src/admin/screens/WidgetEditor.js:778
+msgid "Create a schedule"
+msgstr "शेड्यूल बनाएँ"
+
+#: assets/src/admin/screens/WidgetEditor.js:779
+msgid "Set your opening hours once and reuse them in any widget."
+msgstr "अपने खुलने का समय एक बार तय करें और किसी भी विजेट में फिर से इस्तेमाल करें।"
+
+#: assets/src/admin/screens/WidgetEditor.js:78
+msgid "Square"
+msgstr "चौकोर"
+
+#: assets/src/admin/screens/WidgetEditor.js:784
+msgid "Schedule"
+msgstr "शेड्यूल"
+
+#: assets/src/admin/screens/WidgetEditor.js:788
+msgid "Choose a schedule…"
+msgstr "शेड्यूल चुनें…"
+
+#: assets/src/admin/screens/WidgetEditor.js:788
+msgid "open now"
+msgstr "अभी खुला"
+
+#: assets/src/admin/screens/WidgetEditor.js:788
+msgid "closed now"
+msgstr "अभी बंद"
+
+#: assets/src/admin/screens/WidgetEditor.js:79
+msgid "Pill"
+msgstr "पिल"
+
+#: assets/src/admin/screens/WidgetEditor.js:80
+msgid "Custom"
+msgstr "कस्टम"
+
+#: assets/src/admin/screens/WidgetEditor.js:804
+msgid "Outside opening hours"
+msgstr "खुलने के समय के बाहर"
+
+#: assets/src/admin/screens/WidgetEditor.js:808
+msgid "Show after-hours actions"
+msgstr "समय के बाद वाले ऐक्शन दिखाएँ"
+
+#: assets/src/admin/screens/WidgetEditor.js:809
+msgid "Hide the widget"
+msgstr "विजेट छिपाएँ"
+
+#: assets/src/admin/screens/WidgetEditor.js:814
+msgid "When each action shows"
+msgstr "हर ऐक्शन कब दिखे"
+
+#: assets/src/admin/screens/WidgetEditor.js:815
+msgid "Add actions on the Actions tab first."
+msgstr "पहले ऐक्शन टैब में ऐक्शन जोड़ें।"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/WidgetEditor.js:821
+#, php-format
+msgid "When to show %s"
+msgstr "%s कब दिखाएँ"
+
+#: assets/src/admin/screens/WidgetEditor.js:822
+msgid "Always"
+msgstr "हमेशा"
+
+#: assets/src/admin/screens/WidgetEditor.js:823
+msgid "Only during opening hours"
+msgstr "सिर्फ़ खुलने के समय में"
+
+#: assets/src/admin/screens/WidgetEditor.js:824
+msgid "Only outside opening hours"
+msgstr "सिर्फ़ खुलने के समय के बाहर"
+
+#: assets/src/admin/screens/WidgetEditor.js:829
+msgid "No action shows during opening hours, so the widget will be hidden then."
+msgstr "खुलने के समय में कोई ऐक्शन नहीं दिखता, इसलिए उस दौरान विजेट छिपा रहेगा।"
+
+#: assets/src/admin/screens/WidgetEditor.js:830
+msgid "No action shows outside opening hours, so the widget will be hidden then."
+msgstr "खुलने के समय के बाहर कोई ऐक्शन नहीं दिखता, इसलिए उस दौरान विजेट छिपा रहेगा।"
+
+#: assets/src/admin/screens/WidgetEditor.js:831
+msgid "Example: show \"Call us\" only during opening hours and \"WhatsApp\" only outside them."
+msgstr "उदाहरण: \"हमें कॉल करें\" सिर्फ़ खुलने के समय में और \"WhatsApp\" सिर्फ़ उसके बाहर दिखाएँ।"
+
+#: assets/src/admin/screens/WidgetEditor.js:834
+msgid "The preview always shows every action."
+msgstr "प्रीव्यू में हमेशा सभी ऐक्शन दिखते हैं।"
+
+#: assets/src/admin/screens/WidgetEditor.js:842
+msgid "Choose the devices that show this widget."
+msgstr "वे डिवाइस चुनें जिन पर यह विजेट दिखे।"
+
+#: assets/src/admin/screens/WidgetEditor.js:844
+msgid "Screens wider than 1024px"
+msgstr "1024px से चौड़ी स्क्रीन"
+
+#: assets/src/admin/screens/WidgetEditor.js:845
+msgid "768–1024px"
+msgstr "768–1024px"
+
+#: assets/src/admin/screens/WidgetEditor.js:846
+msgid "Up to 767px"
+msgstr "767px तक"
+
+#: assets/src/admin/screens/WidgetEditor.js:848
+msgid "This widget is hidden on all devices."
+msgstr "यह विजेट सभी डिवाइस पर छिपा है।"
+
+#. translators: %s: device
+#: assets/src/admin/screens/WidgetEditor.js:849
+#, php-format
+msgid "Hidden on %s, so the preview for this device is empty."
+msgstr "%s पर छिपा है, इसलिए इस डिवाइस का प्रीव्यू ख़ाली है।"
+
+#: assets/src/admin/screens/WidgetEditor.js:851
+msgid "Pages"
+msgstr "पेज"
+
+#: assets/src/admin/screens/WidgetEditor.js:854
+msgid "When it appears"
+msgstr "यह कब दिखता है"
+
+#: assets/src/admin/screens/WidgetEditor.js:856
+msgid "After scrolling"
+msgstr "स्क्रॉल करने के बाद"
+
+#: assets/src/admin/screens/WidgetEditor.js:857
+msgid "Unit"
+msgstr "इकाई"
+
+#: assets/src/admin/screens/WidgetEditor.js:857
+msgid "% of page"
+msgstr "पेज का %"
+
+#: assets/src/admin/screens/WidgetEditor.js:858
+msgid "After a delay"
+msgstr "कुछ देर बाद"
+
+#: assets/src/admin/screens/WidgetEditor.js:858
+msgid "sec"
+msgstr "सेकंड"
+
+#: assets/src/admin/screens/WidgetEditor.js:860
+msgid "Leave both at 0 to show the widget straight away. Once shown, it stays visible."
+msgstr "विजेट तुरंत दिखाने के लिए दोनों को 0 रहने दें। एक बार दिखने के बाद यह दिखता रहता है।"
+
+#: assets/src/admin/screens/WidgetEditor.js:866
+msgid "Stacking order (z-index)"
+msgstr "परतों का क्रम (z-index)"
+
+#: assets/src/admin/screens/WidgetEditor.js:866
+msgid "Raise this if another element on your site covers the widget."
+msgstr "अगर आपकी साइट का कोई दूसरा हिस्सा विजेट को ढक रहा है तो इसे बढ़ाएँ।"
+
+#: assets/src/admin/screens/WidgetEditor.js:867
+msgid "Extra CSS classes"
+msgstr "अतिरिक्त CSS क्लास"
+
+#: assets/src/admin/screens/WidgetEditor.js:867
+msgid "Space-separated, for your own styling."
+msgstr "स्पेस से अलग की गई, आपकी अपनी स्टाइलिंग के लिए।"
+
+#: assets/src/admin/screens/WidgetEditor.js:870
+msgid "Embed this widget"
+msgstr "यह विजेट एम्बेड करें"
+
+#: assets/src/admin/screens/WidgetEditor.js:872
+msgid "Shows the actions as buttons inside a page. Add display=\"floating\" to show it floating on that page only. In the block editor, use the \"Contact Widget\" block."
+msgstr "ऐक्शन को पेज के अंदर बटन के रूप में दिखाता है। सिर्फ़ उसी पेज पर फ़्लोटिंग दिखाने के लिए display=\"floating\" जोड़ें। ब्लॉक एडिटर में \"संपर्क विजेट\" ब्लॉक इस्तेमाल करें।"
+
+#: assets/src/admin/screens/WidgetEditor.js:927
+msgid "Discard unsaved changes?"
+msgstr "बिना सहेजे बदलाव छोड़ें?"
+
+#: assets/src/admin/screens/WidgetEditor.js:928
+msgid "Your changes to this widget have not been saved."
+msgstr "इस विजेट में आपके बदलाव सहेजे नहीं गए हैं।"
+
+#: assets/src/admin/screens/WidgetEditor.js:929
+msgid "Discard changes"
+msgstr "बदलाव छोड़ें"
+
+#: assets/src/admin/screens/WidgetEditor.js:930
+msgid "Keep editing"
+msgstr "संपादन जारी रखें"
+
+#: assets/src/admin/screens/WidgetEditor.js:943
+msgid "Switch to a single button?"
+msgstr "एक बटन पर बदलें?"
+
+#: assets/src/admin/screens/WidgetEditor.js:944
+msgid "A single button opens one action. Only the first action in this widget will be kept."
+msgstr "एक बटन एक ऐक्शन खोलता है। इस विजेट में सिर्फ़ पहला ऐक्शन रखा जाएगा।"
+
+#: assets/src/admin/screens/WidgetEditor.js:945
+msgid "Keep first action"
+msgstr "पहला ऐक्शन रखें"
+
+#. translators: 1: saved choice, 2: free choice
+#: assets/src/admin/screens/WidgetEditor.js:975
+#, php-format
+msgid "This widget is set to %1$s, which needs Bigloop Call Button Pro. Visitors see %2$s until Pro is active."
+msgstr "यह विजेट %1$s पर सेट है, जिसके लिए Bigloop Call Button Pro चाहिए। Pro सक्रिय होने तक विज़िटर को %2$s दिखेगा।"
+
+#: assets/src/admin/screens/WidgetEditor.js:982
+msgid "Choices marked Pro come with Bigloop Call Button Pro."
+msgstr "Pro चिह्न वाले विकल्प Bigloop Call Button Pro के साथ आते हैं।"
+
+#: assets/src/admin/screens/Widgets.js:109
+msgid "Widget deleted."
+msgstr "विजेट हटाया गया।"
+
+#: assets/src/admin/screens/Widgets.js:141
+msgid "Floating buttons, expandable menus and contact bars. There is no limit on how many you create."
+msgstr "फ़्लोटिंग बटन, खुलने वाले मेनू और संपर्क बार। आप जितने चाहें उतने बना सकते हैं।"
+
+#: assets/src/admin/screens/Widgets.js:150
+msgid "Widgets could not be loaded."
+msgstr "विजेट लोड नहीं हो सके।"
+
+#: assets/src/admin/screens/Widgets.js:160
+msgid "Search widgets"
+msgstr "विजेट खोजें"
+
+#: assets/src/admin/screens/Widgets.js:161
+msgid "Search widgets…"
+msgstr "विजेट खोजें…"
+
+#: assets/src/admin/screens/Widgets.js:17
+msgid "Single button"
+msgstr "एक बटन"
+
+#: assets/src/admin/screens/Widgets.js:173
+msgid "Filter by status"
+msgstr "स्थिति से फ़िल्टर करें"
+
+#: assets/src/admin/screens/Widgets.js:175
+msgid "Any status"
+msgstr "कोई भी स्थिति"
+
+#: assets/src/admin/screens/Widgets.js:18
+msgid "Expandable menu"
+msgstr "खुलने वाला मेनू"
+
+#: assets/src/admin/screens/Widgets.js:181
+msgid "Sort by"
+msgstr "इसके अनुसार क्रमबद्ध करें"
+
+#: assets/src/admin/screens/Widgets.js:19
+msgid "Contact bar"
+msgstr "संपर्क बार"
+
+#: assets/src/admin/screens/Widgets.js:190
+msgid "Custom order"
+msgstr "कस्टम क्रम"
+
+#: assets/src/admin/screens/Widgets.js:191
+msgid "Name A–Z"
+msgstr "नाम A–Z"
+
+#: assets/src/admin/screens/Widgets.js:192
+msgid "Newest first"
+msgstr "सबसे नया पहले"
+
+#: assets/src/admin/screens/Widgets.js:193
+msgid "Oldest first"
+msgstr "सबसे पुराना पहले"
+
+#: assets/src/admin/screens/Widgets.js:194
+msgid "Most clicks"
+msgstr "सबसे ज़्यादा क्लिक"
+
+#: assets/src/admin/screens/Widgets.js:217
+msgid "Start with a floating call button, a WhatsApp button, a menu of several contact options, or a sticky contact bar for mobile."
+msgstr "फ़्लोटिंग कॉल बटन, WhatsApp बटन, कई संपर्क विकल्पों वाले मेनू, या मोबाइल के लिए स्थिर संपर्क बार से शुरुआत करें।"
+
+#: assets/src/admin/screens/Widgets.js:228
+msgid "Shows on"
+msgstr "कहाँ दिखता है"
+
+#: assets/src/admin/screens/Widgets.js:230
+msgid "Created"
+msgstr "बनाया गया"
+
+#: assets/src/admin/screens/Widgets.js:231
+msgid "Status"
+msgstr "स्थिति"
+
+#: assets/src/admin/screens/Widgets.js:232
+msgid "Manage"
+msgstr "प्रबंधित करें"
+
+#: assets/src/admin/screens/Widgets.js:256
+msgid "Opening hours only"
+msgstr "सिर्फ़ खुलने के समय में"
+
+#: assets/src/admin/screens/Widgets.js:256
+msgid "Follows a schedule"
+msgstr "शेड्यूल का पालन करता है"
+
+#. translators: %s: widget name
+#: assets/src/admin/screens/Widgets.js:280
+#, php-format
+msgid "Move %s up"
+msgstr "%s को ऊपर ले जाएँ"
+
+#. translators: %s: widget name
+#: assets/src/admin/screens/Widgets.js:283
+#, php-format
+msgid "Move %s down"
+msgstr "%s को नीचे ले जाएँ"
+
+#: assets/src/admin/screens/Widgets.js:290
+msgid "Preview on site"
+msgstr "साइट पर प्रीव्यू करें"
+
+#. translators: %s: widget name
+#: assets/src/admin/screens/Widgets.js:291
+#, php-format
+msgid "Preview %s on your site (opens in a new tab)"
+msgstr "अपनी साइट पर %s का प्रीव्यू करें (नए टैब में खुलता है)"
+
+#: assets/src/admin/screens/Widgets.js:306
+msgid "No widgets match your filters."
+msgstr "आपके फ़िल्टर से कोई विजेट मेल नहीं खाता।"
+
+#: assets/src/admin/screens/Widgets.js:316
+msgid "Pagination"
+msgstr "पेज नंबरिंग"
+
+#. translators: 1: current page, 2: total pages, 3: total widgets
+#: assets/src/admin/screens/Widgets.js:318
+#, php-format
+msgid "Page %1$d of %2$d · %3$d widgets"
+msgstr "पेज %1$d / %2$d · %3$d विजेट"
+
+#: assets/src/admin/screens/Widgets.js:32
+msgid "Entire site"
+msgstr "पूरी साइट"
+
+#: assets/src/admin/screens/Widgets.js:322
+msgid "Previous"
+msgstr "पिछला"
+
+#: assets/src/admin/screens/Widgets.js:325
+msgid "Next"
+msgstr "अगला"
+
+#: assets/src/admin/screens/Widgets.js:335
+msgid "The widget will be removed from your site. Its actions stay in your library. This cannot be undone."
+msgstr "विजेट आपकी साइट से हटा दिया जाएगा। इसके ऐक्शन आपकी लाइब्रेरी में रहेंगे। इसे पूर्ववत नहीं किया जा सकता।"
+
+#: assets/src/admin/screens/Widgets.js:336
+msgid "Delete widget"
+msgstr "विजेट हटाएँ"
+
+#: assets/src/admin/screens/Widgets.js:35
+msgid "Pages matching 1 condition"
+msgstr "1 शर्त से मेल खाने वाले पेज"
+
+#. translators: %d: number of conditions
+#: assets/src/admin/screens/Widgets.js:38
+#, php-format
+msgid "Pages matching any of %d conditions"
+msgstr "%d शर्तों में से किसी एक से मेल खाने वाले पेज"
+
+#. translators: %d: number of conditions
+#: assets/src/admin/screens/Widgets.js:39
+#, php-format
+msgid "Pages matching all %d conditions"
+msgstr "सभी %d शर्तों से मेल खाने वाले पेज"
+
+#: assets/src/admin/screens/Widgets.js:49
+msgid "All devices"
+msgstr "सभी डिवाइस"
+
+#: assets/src/admin/screens/Widgets.js:52
+msgid "No devices"
+msgstr "कोई डिवाइस नहीं"
+
+#: assets/src/admin/screens/Widgets.js:88
+msgid "Widget enabled. It is now live on your site."
+msgstr "विजेट सक्षम किया गया। अब यह आपकी साइट पर लाइव है।"
+
+#: assets/src/admin/screens/Widgets.js:88
+msgid "Widget disabled."
+msgstr "विजेट अक्षम किया गया।"
+
+#: assets/src/admin/screens/Widgets.js:99
+msgid "Widget duplicated. The copy is disabled until you enable it."
+msgstr "विजेट की कॉपी बनाई गई। कॉपी तब तक अक्षम रहेगी जब तक आप उसे सक्षम नहीं करते।"
+
+#: assets/src/block/index.js:30
+msgid "Choose a widget…"
+msgstr "विजेट चुनें…"
+
+#: assets/src/block/index.js:55
+msgid "Buttons in the content"
+msgstr "सामग्री में बटन"
+
+#: assets/src/block/index.js:56
+msgid "Floating widget on this page"
+msgstr "इस पेज पर फ़्लोटिंग विजेट"
+
+#: assets/src/block/index.js:89
+msgid "Choose which contact widget to show."
+msgstr "चुनें कि कौन-सा संपर्क विजेट दिखाना है।"
+
+#: assets/src/block/index.js:89
+msgid "You have no contact widgets yet. Create one under Bigloop Contact → Create Widget."
+msgstr "आपके पास अभी कोई संपर्क विजेट नहीं है। Bigloop Contact → विजेट बनाएँ में एक बनाएँ।"
+
+#: assets/src/block/index.js:95
+msgid "This widget will float on the page when viewed on the site."
+msgstr "साइट पर देखने पर यह विजेट पेज पर तैरता दिखेगा।"
+
+#: assets/src/block/index.js:99
+msgid "This widget is disabled, so nothing will show on the site. Enable it under Bigloop Contact → Contact Widgets."
+msgstr "यह विजेट अक्षम है, इसलिए साइट पर कुछ नहीं दिखेगा। इसे Bigloop Contact → संपर्क विजेट में सक्षम करें।"
+
+#: blocks/contact-widget/block.json
+msgctxt "block title"
+msgid "Contact Widget"
+msgstr "संपर्क विजेट"
+
+#: blocks/contact-widget/block.json
+msgctxt "block description"
+msgid "Show one of your Bigloop contact widgets as buttons in the content, or as a floating widget on this page."
+msgstr "अपने Bigloop संपर्क विजेट में से एक को सामग्री में बटन के रूप में, या इस पेज पर फ़्लोटिंग विजेट के रूप में दिखाएँ।"
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "call"
+msgstr "कॉल"
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "phone"
+msgstr "फ़ोन"
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "whatsapp"
+msgstr "whatsapp"
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "contact"
+msgstr "संपर्क"
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "button"
+msgstr "बटन"
+
+#: includes/Actions/ActionTypeRegistry.php:102 assets/src/admin/lib/labels.js:11
+msgid "Phone call"
+msgstr "फ़ोन कॉल"
+
+#: includes/Actions/ActionTypeRegistry.php:103
+msgid "Starts a phone call on mobile devices and calling apps."
+msgstr "मोबाइल डिवाइस और कॉलिंग ऐप पर फ़ोन कॉल शुरू करता है।"
+
+#: includes/Actions/ActionTypeRegistry.php:113 includes/Actions/ActionTypeRegistry.php:135
+msgid "Phone number"
+msgstr "फ़ोन नंबर"
+
+#: includes/Actions/ActionTypeRegistry.php:116
+msgid "Include the country code for visitors calling from abroad. Add an extension after a comma."
+msgstr "विदेश से कॉल करने वाले विज़िटर के लिए देश कोड शामिल करें। एक्सटेंशन कॉमा के बाद जोड़ें।"
+
+#: includes/Actions/ActionTypeRegistry.php:124 assets/src/admin/lib/labels.js:12
+msgid "SMS"
+msgstr "SMS"
+
+#: includes/Actions/ActionTypeRegistry.php:125
+msgid "Opens a new text message."
+msgstr "नया टेक्स्ट मैसेज खोलता है।"
+
+#: includes/Actions/ActionTypeRegistry.php:141 includes/Actions/ActionTypeRegistry.php:164
+msgid "Pre-filled message (optional)"
+msgstr "पहले से भरा संदेश (वैकल्पिक)"
+
+#: includes/Actions/ActionTypeRegistry.php:151 assets/src/admin/lib/labels.js:13 assets/src/admin/screens/Pro.js:119
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#: includes/Actions/ActionTypeRegistry.php:152
+msgid "Opens a WhatsApp chat with your number."
+msgstr "आपके नंबर के साथ WhatsApp चैट खोलता है।"
+
+#: includes/Actions/ActionTypeRegistry.php:173 assets/src/admin/lib/labels.js:14 assets/src/admin/screens/Pro.js:120
+msgid "Email"
+msgstr "ईमेल"
+
+#: includes/Actions/ActionTypeRegistry.php:174
+msgid "Opens a new email in the visitor's mail app."
+msgstr "विज़िटर के मेल ऐप में नया ईमेल खोलता है।"
+
+#: includes/Actions/ActionTypeRegistry.php:184
+msgid "Email address"
+msgstr "ईमेल पता"
+
+#: includes/Actions/ActionTypeRegistry.php:190
+msgid "Subject (optional)"
+msgstr "विषय (वैकल्पिक)"
+
+#: includes/Actions/ActionTypeRegistry.php:195
+msgid "Message (optional)"
+msgstr "संदेश (वैकल्पिक)"
+
+#: includes/Actions/ActionTypeRegistry.php:209 assets/src/admin/lib/labels.js:15
+msgid "Map location"
+msgstr "मानचित्र पर स्थान"
+
+#: includes/Actions/ActionTypeRegistry.php:210
+msgid "Shows your location in Google Maps."
+msgstr "Google Maps में आपका स्थान दिखाता है।"
+
+#: includes/Actions/ActionTypeRegistry.php:221
+msgid "Address, place name or coordinates"
+msgstr "पता, जगह का नाम या निर्देशांक"
+
+#: includes/Actions/ActionTypeRegistry.php:228
+msgid "Google Place ID (optional, for exact matching)"
+msgstr "Google Place ID (वैकल्पिक, सटीक मिलान के लिए)"
+
+#: includes/Actions/ActionTypeRegistry.php:242 assets/src/admin/lib/labels.js:16
+msgid "Directions"
+msgstr "रास्ता"
+
+#: includes/Actions/ActionTypeRegistry.php:243
+msgid "Opens turn-by-turn directions to your location."
+msgstr "आपके स्थान तक कदम-दर-कदम रास्ता खोलता है।"
+
+#: includes/Actions/ActionTypeRegistry.php:254
+msgid "Destination address or coordinates"
+msgstr "गंतव्य का पता या निर्देशांक"
+
+#: includes/Actions/ActionTypeRegistry.php:261
+msgid "Google Place ID (optional)"
+msgstr "Google Place ID (वैकल्पिक)"
+
+#: includes/Actions/ActionTypeRegistry.php:275 assets/src/admin/lib/labels.js:18
+msgid "Appointment booking"
+msgstr "अपॉइंटमेंट बुकिंग"
+
+#: includes/Actions/ActionTypeRegistry.php:276
+msgid "Links to your booking page or scheduling tool."
+msgstr "आपके बुकिंग पेज या शेड्यूलिंग टूल का लिंक।"
+
+#: includes/Actions/ActionTypeRegistry.php:287
+msgid "Booking page URL"
+msgstr "बुकिंग पेज का URL"
+
+#: includes/Actions/ActionTypeRegistry.php:297 assets/src/admin/lib/labels.js:17
+msgid "Website link"
+msgstr "वेबसाइट लिंक"
+
+#: includes/Actions/ActionTypeRegistry.php:298
+msgid "Links to any web page, such as a contact form."
+msgstr "किसी भी वेब पेज का लिंक, जैसे संपर्क फ़ॉर्म।"
+
+#: includes/Actions/ActionTypeRegistry.php:308
+msgid "Page URL"
+msgstr "पेज URL"
+
+#: includes/Actions/ActionTypeRegistry.php:318
+msgid "Custom link"
+msgstr "कस्टम लिंक"
+
+#: includes/Actions/ActionTypeRegistry.php:319
+msgid "Any link, including app links such as skype: or facetime:."
+msgstr "कोई भी लिंक, जिसमें skype: या facetime: जैसे ऐप लिंक भी शामिल हैं।"
+
+#: includes/Actions/ActionTypeRegistry.php:329
+msgid "Link"
+msgstr "लिंक"
+
+#: includes/Actions/ActionTypeRegistry.php:339
+msgid "Telegram"
+msgstr "Telegram"
+
+#: includes/Actions/ActionTypeRegistry.php:340
+msgid "Opens a Telegram chat with your username."
+msgstr "आपके यूज़रनेम के साथ Telegram चैट खोलता है।"
+
+#: includes/Actions/ActionTypeRegistry.php:351
+msgid "Telegram username"
+msgstr "Telegram यूज़रनेम"
+
+#: includes/Actions/ActionTypeRegistry.php:355
+msgid "Telegram usernames are 5–32 characters: letters, numbers and underscores, starting with a letter."
+msgstr "Telegram यूज़रनेम 5–32 अक्षरों के होते हैं: अक्षर, अंक और अंडरस्कोर, और अक्षर से शुरू होते हैं।"
+
+#: includes/Actions/ActionTypeRegistry.php:363
+msgid "Messenger"
+msgstr "Messenger"
+
+#: includes/Actions/ActionTypeRegistry.php:364
+msgid "Opens a Facebook Messenger chat with your page."
+msgstr "आपके पेज के साथ Facebook Messenger चैट खोलता है।"
+
+#: includes/Actions/ActionTypeRegistry.php:375
+msgid "Facebook page username"
+msgstr "Facebook पेज का यूज़रनेम"
+
+#: includes/Actions/ActionTypeRegistry.php:379
+msgid "Use your page username (letters, numbers and dots), as in facebook.com/yourpage."
+msgstr "अपने पेज का यूज़रनेम (अक्षर, अंक और डॉट) इस्तेमाल करें, जैसे facebook.com/yourpage में।"
+
+#: includes/Actions/ActionTypeRegistry.php:387
+msgid "Viber"
+msgstr "Viber"
+
+#: includes/Actions/ActionTypeRegistry.php:388
+msgid "Opens a Viber chat with your number (Viber app required)."
+msgstr "आपके नंबर के साथ Viber चैट खोलता है (Viber ऐप ज़रूरी)।"
+
+#: includes/Actions/ActionTypeRegistry.php:401
+msgid "Signal"
+msgstr "Signal"
+
+#: includes/Actions/ActionTypeRegistry.php:402
+msgid "Opens a Signal chat with your number."
+msgstr "आपके नंबर के साथ Signal चैट खोलता है।"
+
+#: includes/Actions/ActionTypeRegistry.php:416
+msgid "LINE"
+msgstr "LINE"
+
+#: includes/Actions/ActionTypeRegistry.php:417
+msgid "Opens your LINE account so visitors can add and message you."
+msgstr "आपका LINE खाता खोलता है ताकि विज़िटर आपको जोड़कर मैसेज भेज सकें।"
+
+#: includes/Actions/ActionTypeRegistry.php:428
+msgid "LINE Official Account ID"
+msgstr "LINE Official Account ID"
+
+#: includes/Actions/ActionTypeRegistry.php:432
+msgid "Enter your LINE Official Account ID, as shown in LINE Official Account Manager (e.g. @yourshop)."
+msgstr "अपनी LINE Official Account ID डालें, जैसी LINE Official Account Manager में दिखती है (जैसे @yourshop)।"
+
+#: includes/Actions/ActionTypeRegistry.php:95
+msgid "Phone number (with country code)"
+msgstr "फ़ोन नंबर (देश कोड के साथ)"
+
+#: includes/Actions/FieldValidator.php:110
+msgid "Phone numbers may contain digits, spaces, +, -, ( ) and an extension."
+msgstr "फ़ोन नंबर में अंक, स्पेस, +, -, ( ) और एक्सटेंशन हो सकते हैं।"
+
+#: includes/Actions/FieldValidator.php:115
+msgid "Enter a phone number with 3 to 17 digits."
+msgstr "3 से 17 अंकों वाला फ़ोन नंबर डालें।"
+
+#: includes/Actions/FieldValidator.php:45
+msgid "This field is required."
+msgstr "यह फ़ील्ड ज़रूरी है।"
+
+#: includes/Actions/FieldValidator.php:48 includes/Domain/WidgetSanitizer.php:613
+msgid "Invalid value."
+msgstr "अमान्य मान।"
+
+#: includes/Actions/FieldValidator.php:59
+msgid "Enter the full international number including the country code, e.g. +1 555 123 4567."
+msgstr "देश कोड सहित पूरा अंतरराष्ट्रीय नंबर डालें, जैसे +1 555 123 4567।"
+
+#: includes/Actions/FieldValidator.php:65
+msgid "Enter a valid email address."
+msgstr "मान्य ईमेल पता डालें।"
+
+#: includes/Actions/FieldValidator.php:71
+msgid "Enter a full web address starting with https:// or http://."
+msgstr "https:// या http:// से शुरू होने वाला पूरा वेब पता डालें।"
+
+#: includes/Actions/FieldValidator.php:75
+msgid "Enter a full link with an allowed protocol (for example https://, tel:, sms: or mailto:)."
+msgstr "अनुमत प्रोटोकॉल वाला पूरा लिंक डालें (जैसे https://, tel:, sms: या mailto:)।"
+
+#. translators: %d: max characters
+#: includes/Actions/FieldValidator.php:79 includes/Actions/FieldValidator.php:92 includes/Domain/WidgetSanitizer.php:599 includes/Domain/ActionSanitizer.php:78
+#, php-format
+msgid "Use %d characters or fewer."
+msgstr "%d या उससे कम अक्षर इस्तेमाल करें।"
+
+#: includes/Actions/FieldValidator.php:84
+msgid "Enter a valid username."
+msgstr "मान्य यूज़रनेम डालें।"
+
+#: includes/Actions/FieldValidator.php:87
+msgid "This does not look like a Google Place ID."
+msgstr "यह Google Place ID जैसा नहीं लगता।"
+
+#: includes/Admin/AdminApp.php:103
+msgid "Bigloop Contact admin assets are missing. If you installed from source, run \"npm run build\"."
+msgstr "Bigloop Contact की एडमिन फ़ाइलें मौजूद नहीं हैं। अगर आपने सोर्स से इंस्टॉल किया है, तो \"npm run build\" चलाएँ।"
+
+#: includes/Admin/AdminApp.php:225
+msgid "Dashboard"
+msgstr "डैशबोर्ड"
+
+#: includes/Admin/AdminApp.php:226 includes/Admin/Pages.php:59 includes/Admin/Pages.php:60 assets/src/admin/screens/Overview.js:54 assets/src/admin/screens/Settings.js:76 assets/src/admin/screens/Settings.js:93
+msgid "Settings"
+msgstr "सेटिंग्स"
+
+#: includes/Admin/AdminApp.php:229 assets/src/admin/App.js:130
+msgid "Get Pro"
+msgstr "Pro पाएँ"
+
+#: includes/Admin/AdminApp.php:41 includes/Admin/AdminApp.php:42 includes/Admin/AdminApp.php:53 includes/Admin/AdminApp.php:81 assets/src/admin/App.js:96
+msgid "Bigloop Contact"
+msgstr "Bigloop Contact"
+
+#: includes/Admin/AdminApp.php:82 assets/src/admin/screens/WidgetEditor.js:788
+msgid "Loading…"
+msgstr "लोड हो रहा है…"
+
+#: includes/Admin/AdminApp.php:83
+msgid "Bigloop Contact needs JavaScript enabled in your browser to show its dashboard."
+msgstr "डैशबोर्ड दिखाने के लिए Bigloop Contact को आपके ब्राउज़र में JavaScript चालू होना चाहिए।"
+
+#: includes/Admin/Pages.php:29 includes/Admin/Pages.php:30 assets/src/admin/screens/Overview.js:36
+msgid "Overview"
+msgstr "ओवरव्यू"
+
+#: includes/Admin/Pages.php:34 includes/Admin/Pages.php:35 assets/src/admin/screens/Widgets.js:140
+msgid "Contact Widgets"
+msgstr "संपर्क विजेट"
+
+#: includes/Admin/Pages.php:39 includes/Admin/Pages.php:40
+msgid "Create Widget"
+msgstr "विजेट बनाएँ"
+
+#: includes/Admin/Pages.php:44 includes/Admin/Pages.php:45 assets/src/admin/screens/Actions.js:102 assets/src/admin/screens/Actions.js:165 assets/src/admin/screens/WidgetEditor.js:245 assets/src/admin/screens/Widgets.js:227
+msgid "Actions"
+msgstr "ऐक्शन"
+
+#: includes/Admin/Pages.php:49 includes/Admin/Pages.php:50 includes/PostTypes/PostTypes.php:34 assets/src/admin/screens/Schedules.js:235
+msgid "Schedules"
+msgstr "शेड्यूल"
+
+#: includes/Admin/Pages.php:54 includes/Admin/Pages.php:55 assets/src/admin/screens/Analytics.js:210 assets/src/admin/screens/Settings.js:86
+msgid "Analytics"
+msgstr "एनालिटिक्स"
+
+#: includes/Admin/Pages.php:64 includes/Admin/Pages.php:65 assets/src/admin/screens/Help.js:11
+msgid "Help & Support"
+msgstr "सहायता और सपोर्ट"
+
+#: includes/Admin/Pages.php:69 includes/Admin/Pages.php:70
+msgid "Pro & Licensing"
+msgstr "Pro और लाइसेंस"
+
+#: includes/Admin/PrivacyPolicy.php:26
+msgid "Bigloop Call Button & Contact Bar adds contact buttons (phone, WhatsApp, email and others) to this site. The text below describes what it stores. Adjust it to match your settings: remove the Google Analytics paragraph unless you turned on Google Analytics events, and the country paragraph unless you turned on country targeting."
+msgstr "Bigloop Call Button & Contact Bar इस साइट पर संपर्क बटन (फ़ोन, WhatsApp, ईमेल और अन्य) जोड़ता है। नीचे का टेक्स्ट बताता है कि यह क्या सहेजता है। इसे अपनी सेटिंग्स के अनुसार बदलें: अगर आपने Google Analytics इवेंट चालू नहीं किए हैं तो Google Analytics वाला पैराग्राफ़ हटाएँ, और अगर आपने देश के अनुसार टारगेटिंग चालू नहीं की है तो देश वाला पैराग्राफ़ हटाएँ।"
+
+#: includes/Admin/PrivacyPolicy.php:27
+msgid "Suggested text:"
+msgstr "सुझाया गया टेक्स्ट:"
+
+#: includes/Admin/PrivacyPolicy.php:28
+msgid "When you use one of the contact buttons on this site, we record anonymous usage statistics on our own server: which button was used, the type of device (desktop, tablet or mobile), the page and the time. We do not store your IP address, browser details, cookies or any information that identifies you, and these statistics are never shared with third parties."
+msgstr "जब आप इस साइट के किसी संपर्क बटन का इस्तेमाल करते हैं, तो हम अपने सर्वर पर गुमनाम उपयोग आँकड़े दर्ज करते हैं: कौन-सा बटन इस्तेमाल हुआ, डिवाइस का प्रकार (डेस्कटॉप, टैबलेट या मोबाइल), पेज और समय। हम आपका IP पता, ब्राउज़र विवरण, कुकीज़ या आपकी पहचान बताने वाली कोई जानकारी नहीं सहेजते, और ये आँकड़े कभी किसी तीसरे पक्ष के साथ साझा नहीं किए जाते।"
+
+#: includes/Admin/PrivacyPolicy.php:29
+msgid "If this site uses Google Analytics, a button click may also be reported to Google Analytics as an event, under Google's privacy policy."
+msgstr "अगर यह साइट Google Analytics इस्तेमाल करती है, तो Google की निजता नीति के तहत बटन क्लिक को इवेंट के रूप में Google Analytics को भी भेजा जा सकता है।"
+
+#: includes/Admin/PrivacyPolicy.php:30
+msgid "Some buttons may be shown or hidden depending on your country. The country is provided by our hosting or CDN provider and is not stored on our server; your browser keeps the two-letter country code in session storage until you close the tab, so it is not looked up on every page. Choosing a button opens the corresponding app or service (for example your phone app, WhatsApp or email), and that service's own privacy policy applies."
+msgstr "कुछ बटन आपके देश के अनुसार दिखाए या छिपाए जा सकते हैं। देश की जानकारी हमारा होस्टिंग या CDN प्रदाता देता है और यह हमारे सर्वर पर सहेजी नहीं जाती; आपका ब्राउज़र दो अक्षरों वाला देश कोड टैब बंद होने तक सेशन स्टोरेज में रखता है, ताकि हर पेज पर इसे दोबारा न देखा जाए। कोई बटन चुनने पर संबंधित ऐप या सेवा खुलती है (जैसे आपका फ़ोन ऐप, WhatsApp या ईमेल), और उस सेवा की अपनी निजता नीति लागू होती है।"
+
+#: includes/Admin/PrivacyPolicy.php:32 assets/src/admin/screens/Overview.js:200
+msgid "Bigloop Call Button & Contact Bar"
+msgstr "Bigloop Call Button & Contact Bar"
+
+#: includes/Conditions/ConditionRegistry.php:151
+msgid "Choose a condition."
+msgstr "एक शर्त चुनें।"
+
+#: includes/Conditions/ConditionRegistry.php:155
+msgid "Choose how this condition should match."
+msgstr "चुनें कि यह शर्त कैसे मेल खाए।"
+
+#: includes/Conditions/ConditionRegistry.php:193
+msgid "Choose a value for this condition."
+msgstr "इस शर्त के लिए मान चुनें।"
+
+#: includes/Conditions/ConditionRegistry.php:213 includes/Conditions/ConditionRegistry.php:351
+msgid "is"
+msgstr "है"
+
+#: includes/Conditions/ConditionRegistry.php:214
+msgid "is not"
+msgstr "नहीं है"
+
+#: includes/Conditions/ConditionRegistry.php:230
+msgid "Page"
+msgstr "पेज"
+
+#: includes/Conditions/ConditionRegistry.php:231 includes/Conditions/ConditionRegistry.php:243 includes/Conditions/ConditionRegistry.php:255 includes/Conditions/ConditionRegistry.php:270 includes/Conditions/ConditionRegistry.php:285 assets/src/admin/screens/WidgetEditor.js:244
+msgid "Content"
+msgstr "सामग्री"
+
+#: includes/Conditions/ConditionRegistry.php:242
+msgid "Post"
+msgstr "पोस्ट"
+
+#: includes/Conditions/ConditionRegistry.php:254
+msgid "Post type"
+msgstr "पोस्ट प्रकार"
+
+#: includes/Conditions/ConditionRegistry.php:269
+msgid "Category, tag or taxonomy"
+msgstr "श्रेणी, टैग या टैक्सोनॉमी"
+
+#: includes/Conditions/ConditionRegistry.php:272
+msgid "has / is in"
+msgstr "है / में है"
+
+#: includes/Conditions/ConditionRegistry.php:273
+msgid "does not have"
+msgstr "नहीं है"
+
+#: includes/Conditions/ConditionRegistry.php:284
+msgid "Special page"
+msgstr "विशेष पेज"
+
+#: includes/Conditions/ConditionRegistry.php:299
+msgid "URL path"
+msgstr "URL पाथ"
+
+#: includes/Conditions/ConditionRegistry.php:300 includes/Conditions/ConditionRegistry.php:333
+msgid "Address"
+msgstr "पता"
+
+#: includes/Conditions/ConditionRegistry.php:302
+msgid "contains"
+msgstr "में शामिल है"
+
+#: includes/Conditions/ConditionRegistry.php:303
+msgid "does not contain"
+msgstr "में शामिल नहीं है"
+
+#: includes/Conditions/ConditionRegistry.php:304
+msgid "starts with"
+msgstr "से शुरू होता है"
+
+#: includes/Conditions/ConditionRegistry.php:305
+msgid "ends with"
+msgstr "पर ख़त्म होता है"
+
+#: includes/Conditions/ConditionRegistry.php:306
+msgid "is exactly"
+msgstr "ठीक-ठीक है"
+
+#: includes/Conditions/ConditionRegistry.php:332
+msgid "URL parameter"
+msgstr "URL पैरामीटर"
+
+#: includes/Conditions/ConditionRegistry.php:335
+msgid "is present"
+msgstr "मौजूद है"
+
+#: includes/Conditions/ConditionRegistry.php:336
+msgid "is not present"
+msgstr "मौजूद नहीं है"
+
+#: includes/Conditions/ConditionRegistry.php:337
+msgid "equals"
+msgstr "बराबर है"
+
+#: includes/Conditions/ConditionRegistry.php:341
+msgid "Checked in the visitor's browser, so it works with page caching (e.g. ?utm_source=google)."
+msgstr "विज़िटर के ब्राउज़र में जाँचा जाता है, इसलिए यह पेज कैशिंग के साथ काम करता है (जैसे ?utm_source=google)।"
+
+#: includes/Conditions/ConditionRegistry.php:349 includes/Conditions/ConditionRegistry.php:350 includes/Conditions/ConditionRegistry.php:364 includes/Conditions/ConditionRegistry.php:382
+msgid "Visitor"
+msgstr "विज़िटर"
+
+#: includes/Conditions/ConditionRegistry.php:363
+msgid "Country"
+msgstr "देश"
+
+#: includes/Conditions/ConditionRegistry.php:366 includes/Conditions/ConditionRegistry.php:384
+msgid "is one of"
+msgstr "इनमें से एक है"
+
+#: includes/Conditions/ConditionRegistry.php:367 includes/Conditions/ConditionRegistry.php:385
+msgid "is not one of"
+msgstr "इनमें से कोई नहीं है"
+
+#: includes/Conditions/ConditionRegistry.php:372
+msgid "Needs country detection turned on in Settings → Privacy & location."
+msgstr "सेटिंग्स → निजता और स्थान में देश की पहचान चालू होनी चाहिए।"
+
+#: includes/Conditions/ConditionRegistry.php:381
+msgid "Language"
+msgstr "भाषा"
+
+#: includes/Conditions/ConditionRegistry.php:393
+msgid "Uses the language chosen in WPML or Polylang, or the site language."
+msgstr "WPML या Polylang में चुनी गई भाषा, या साइट की भाषा इस्तेमाल करता है।"
+
+#: includes/Conditions/ConditionRegistry.php:403
+msgid "Product"
+msgstr "प्रोडक्ट"
+
+#: includes/Conditions/ConditionRegistry.php:416
+msgid "Product category"
+msgstr "प्रोडक्ट श्रेणी"
+
+#: includes/Conditions/ConditionRegistry.php:419
+msgid "is in"
+msgstr "में है"
+
+#: includes/Conditions/ConditionRegistry.php:420
+msgid "is not in"
+msgstr "में नहीं है"
+
+#: includes/Conditions/ConditionRegistry.php:432
+msgid "Shop page"
+msgstr "शॉप पेज"
+
+#. translators: 1: required PHP version, 2: required WordPress version, 3: current PHP version, 4: current WordPress version.
+#: includes/Core/Requirements.php:44
+#, php-format
+msgid "Bigloop Call Button & Contact Bar requires PHP %1$s+ and WordPress %2$s+. This site runs PHP %3$s and WordPress %4$s. The plugin is inactive until the site is updated."
+msgstr "Bigloop Call Button & Contact Bar को PHP %1$s+ और WordPress %2$s+ चाहिए। यह साइट PHP %3$s और WordPress %4$s पर चल रही है। साइट अपडेट होने तक प्लगइन निष्क्रिय रहेगा।"
+
+#: includes/Domain/ActionSanitizer.php:71
+msgid "Choose an action type."
+msgstr "ऐक्शन का प्रकार चुनें।"
+
+#: includes/Domain/ScheduleSanitizer.php:101
+msgid "Choose the first closed day."
+msgstr "बंद का पहला दिन चुनें।"
+
+#: includes/Domain/ScheduleSanitizer.php:109
+msgid "The last day must be on or after the first day."
+msgstr "आख़िरी दिन पहले दिन के बराबर या उसके बाद होना चाहिए।"
+
+#: includes/Domain/ScheduleSanitizer.php:123
+msgid "Choose a date."
+msgstr "तारीख़ चुनें।"
+
+#: includes/Domain/ScheduleSanitizer.php:127
+msgid "This date already has special hours."
+msgstr "इस तारीख़ के लिए पहले से विशेष समय तय है।"
+
+#: includes/Domain/ScheduleSanitizer.php:168
+msgid "Use times like 09:00 and 17:30."
+msgstr "09:00 और 17:30 जैसे समय इस्तेमाल करें।"
+
+#: includes/Domain/ScheduleSanitizer.php:172
+msgid "Opening and closing times must differ."
+msgstr "खुलने और बंद होने का समय अलग होना चाहिए।"
+
+#: includes/Domain/ScheduleSanitizer.php:65
+msgid "Give the schedule a name, e.g. \"Office hours\"."
+msgstr "शेड्यूल को नाम दें, जैसे \"ऑफ़िस का समय\"।"
+
+#: includes/Domain/ScheduleSanitizer.php:71
+msgid "Choose a timezone from the list."
+msgstr "सूची से टाइमज़ोन चुनें।"
+
+#: includes/Domain/ScheduleSanitizer.php:87 includes/Domain/ScheduleSanitizer.php:105
+msgid "Use a valid date."
+msgstr "मान्य तारीख़ इस्तेमाल करें।"
+
+#: includes/Domain/ScheduleSanitizer.php:93
+msgid "The end date must be on or after the start date."
+msgstr "समाप्ति की तारीख़ शुरुआत की तारीख़ के बराबर या उसके बाद होनी चाहिए।"
+
+#: includes/Domain/WidgetSanitizer.php:383
+msgid "Choose a widget type."
+msgstr "विजेट प्रकार चुनें।"
+
+#: includes/Domain/WidgetSanitizer.php:390
+msgid "Use 100 characters or fewer."
+msgstr "100 या उससे कम अक्षर इस्तेमाल करें।"
+
+#: includes/Domain/WidgetSanitizer.php:393
+msgid "Give the widget a name so you can find it later."
+msgstr "विजेट को नाम दें ताकि बाद में आसानी से मिल सके।"
+
+#: includes/Domain/WidgetSanitizer.php:398 includes/Domain/ActionSanitizer.php:112 includes/Domain/ActionSanitizer.php:118
+msgid "Must be true or false."
+msgstr "true या false होना चाहिए।"
+
+#: includes/Domain/WidgetSanitizer.php:414
+msgid "This action no longer exists. Remove it from the widget."
+msgstr "यह ऐक्शन अब मौजूद नहीं है। इसे विजेट से हटाएँ।"
+
+#: includes/Domain/WidgetSanitizer.php:423
+msgid "Use 60 characters or fewer."
+msgstr "60 या उससे कम अक्षर इस्तेमाल करें।"
+
+#: includes/Domain/WidgetSanitizer.php:428
+msgid "Choose when this action is shown."
+msgstr "चुनें कि यह ऐक्शन कब दिखे।"
+
+#: includes/Domain/WidgetSanitizer.php:441
+msgid "Choose a schedule."
+msgstr "शेड्यूल चुनें।"
+
+#: includes/Domain/WidgetSanitizer.php:444
+msgid "This schedule no longer exists. Choose another one."
+msgstr "यह शेड्यूल अब मौजूद नहीं है। दूसरा चुनें।"
+
+#: includes/Domain/WidgetSanitizer.php:449
+msgid "Choose which schedule this widget follows."
+msgstr "चुनें कि यह विजेट किस शेड्यूल का पालन करे।"
+
+#: includes/Domain/WidgetSanitizer.php:460
+msgid "A single button opens one action. Choose \"Expandable menu\" or \"Contact bar\" to show several."
+msgstr "एक बटन एक ऐक्शन खोलता है। कई दिखाने के लिए \"खुलने वाला मेनू\" या \"संपर्क बार\" चुनें।"
+
+#: includes/Domain/WidgetSanitizer.php:463 includes/REST/WidgetsController.php:397
+msgid "Add at least one action before enabling this widget."
+msgstr "यह विजेट सक्षम करने से पहले कम से कम एक ऐक्शन जोड़ें।"
+
+#: includes/Domain/WidgetSanitizer.php:601
+msgid "Enter a font family name only, e.g. Inter or Open Sans."
+msgstr "सिर्फ़ फ़ॉन्ट फ़ैमिली का नाम डालें, जैसे Inter या Open Sans।"
+
+#. translators: 1: minimum, 2: maximum
+#: includes/Domain/WidgetSanitizer.php:605
+#, php-format
+msgid "Enter a whole number between %1$d and %2$d."
+msgstr "%1$d और %2$d के बीच कोई पूर्ण संख्या डालें।"
+
+#: includes/Domain/WidgetSanitizer.php:607 includes/Domain/ActionSanitizer.php:102
+msgid "Use a hex colour such as #1a73e8."
+msgstr "#1a73e8 जैसा हेक्स रंग इस्तेमाल करें।"
+
+#: includes/Domain/WidgetSanitizer.php:609 includes/Domain/ActionSanitizer.php:94
+msgid "Choose an icon from the library."
+msgstr "लाइब्रेरी से आइकन चुनें।"
+
+#: includes/Domain/WidgetSanitizer.php:611
+msgid "Choose one of the available options."
+msgstr "उपलब्ध विकल्पों में से एक चुनें।"
+
+#. translators: %s: widget name
+#: includes/Frontend/FrontendController.php:349
+#, php-format
+msgid "Preview: %s"
+msgstr "प्रीव्यू: %s"
+
+#: includes/Integrations/Elementor/ContactWidget.php:106 assets/src/block/index.js:52
+msgid "Display"
+msgstr "प्रदर्शन"
+
+#: includes/Integrations/Elementor/ContactWidget.php:109
+msgid "Buttons in the page"
+msgstr "पेज में बटन"
+
+#: includes/Integrations/Elementor/ContactWidget.php:110
+msgid "Floating on this page"
+msgstr "इस पेज पर फ़्लोटिंग"
+
+#: includes/Integrations/Elementor/ContactWidget.php:118 assets/src/block/index.js:63
+msgid "Alignment"
+msgstr "संरेखण"
+
+#: includes/Integrations/Elementor/ContactWidget.php:122 assets/src/admin/screens/WidgetEditor.js:642 assets/src/block/index.js:66
+msgid "Left"
+msgstr "बाएँ"
+
+#: includes/Integrations/Elementor/ContactWidget.php:126 assets/src/block/index.js:67
+msgid "Center"
+msgstr "बीच में"
+
+#: includes/Integrations/Elementor/ContactWidget.php:130 assets/src/admin/screens/WidgetEditor.js:644 assets/src/block/index.js:68
+msgid "Right"
+msgstr "दाएँ"
+
+#. translators: %s: link to the widgets screen
+#: includes/Integrations/Elementor/ContactWidget.php:144
+#, php-format
+msgid "Design the widget and its actions in %s."
+msgstr "विजेट और उसके ऐक्शन %s में डिज़ाइन करें।"
+
+#: includes/Integrations/Elementor/ContactWidget.php:145
+msgid "Bigloop Contact → Contact Widgets"
+msgstr "Bigloop Contact → संपर्क विजेट"
+
+#: includes/Integrations/Elementor/ContactWidget.php:177
+msgid "Choose a contact widget in the panel."
+msgstr "पैनल में संपर्क विजेट चुनें।"
+
+#: includes/Integrations/Elementor/ContactWidget.php:179
+msgid "This widget floats on the page. Preview the page to see it."
+msgstr "यह विजेट पेज पर तैरता है। इसे देखने के लिए पेज का प्रीव्यू करें।"
+
+#: includes/Integrations/Elementor/ContactWidget.php:181
+msgid "This contact widget is disabled or has no active actions."
+msgstr "यह संपर्क विजेट अक्षम है या इसमें कोई सक्रिय ऐक्शन नहीं है।"
+
+#: includes/Integrations/Elementor/ContactWidget.php:37
+msgid "Contact Widget"
+msgstr "संपर्क विजेट"
+
+#: includes/Integrations/Elementor/ContactWidget.php:73
+msgid "— Choose a widget —"
+msgstr "— विजेट चुनें —"
+
+#. translators: %s: widget name
+#: includes/Integrations/Elementor/ContactWidget.php:79
+#, php-format
+msgid "%s (disabled)"
+msgstr "%s (अक्षम)"
+
+#: includes/Integrations/Elementor/ContactWidget.php:92 assets/src/block/index.js:39
+msgid "Contact widget"
+msgstr "संपर्क विजेट"
+
+#: includes/Integrations/Elementor/ContactWidget.php:97 assets/src/admin/screens/Widgets.js:226 assets/src/block/index.js:49
+msgid "Widget"
+msgstr "विजेट"
+
+#: includes/PostTypes/PostTypes.php:32
+msgid "Contact widgets"
+msgstr "संपर्क विजेट"
+
+#: includes/PostTypes/PostTypes.php:33 assets/src/admin/screens/Overview.js:95
+msgid "Contact actions"
+msgstr "संपर्क ऐक्शन"
+
+#: includes/PostTypes/PostTypes.php:35 assets/src/admin/components/PresetsModal.js:107
+msgid "Design presets"
+msgstr "डिज़ाइन प्रीसेट"
+
+#: includes/Presets/BuiltinPresets.php:100
+msgid "WhatsApp Green"
+msgstr "WhatsApp हरा"
+
+#: includes/Presets/BuiltinPresets.php:101
+msgid "WhatsApp-style green, darkened slightly so white text stays readable."
+msgstr "WhatsApp जैसा हरा, थोड़ा गहरा किया गया ताकि सफ़ेद टेक्स्ट पढ़ने में आसान रहे।"
+
+#: includes/Presets/BuiltinPresets.php:132
+msgid "Professional Business"
+msgstr "प्रोफ़ेशनल बिज़नेस"
+
+#: includes/Presets/BuiltinPresets.php:133
+msgid "Navy squircle, refined type and a subtle border."
+msgstr "नेवी स्क्वर्कल, सुरुचिपूर्ण टाइप और हल्का बॉर्डर।"
+
+#: includes/Presets/BuiltinPresets.php:168
+msgid "Medical Practice"
+msgstr "मेडिकल प्रैक्टिस"
+
+#: includes/Presets/BuiltinPresets.php:169
+msgid "Calm teal, soft rounded corners, reassuring and clear."
+msgstr "शांत टील रंग, मुलायम गोल कोने, भरोसेमंद और साफ़।"
+
+#: includes/Presets/BuiltinPresets.php:202
+msgid "Restaurant"
+msgstr "रेस्टोरेंट"
+
+#: includes/Presets/BuiltinPresets.php:203
+msgid "Warm terracotta pill with \"Reserve\" energy."
+msgstr "\"रिज़र्व करें\" वाले जोश के साथ गर्म टेराकोटा पिल।"
+
+#: includes/Presets/BuiltinPresets.php:237
+msgid "Real Estate"
+msgstr "रियल एस्टेट"
+
+#: includes/Presets/BuiltinPresets.php:238
+msgid "Charcoal and gold, premium and understated."
+msgstr "चारकोल और सुनहरा, प्रीमियम और सादगी भरा।"
+
+#: includes/Presets/BuiltinPresets.php:26
+msgid "Modern Minimal"
+msgstr "मॉडर्न मिनिमल"
+
+#: includes/Presets/BuiltinPresets.php:27
+msgid "Squircle shape, frosted white button, quiet shadows."
+msgstr "स्क्वर्कल आकार, पाले जैसा सफ़ेद बटन, हल्की छाया।"
+
+#: includes/Presets/BuiltinPresets.php:275
+msgid "Service Business"
+msgstr "सर्विस बिज़नेस"
+
+#: includes/Presets/BuiltinPresets.php:276
+msgid "Bold blue, big tap target, built for \"call now\"."
+msgstr "गहरा नीला, बड़ा टैप क्षेत्र, \"अभी कॉल करें\" के लिए बना।"
+
+#: includes/Presets/BuiltinPresets.php:309
+msgid "Dark Modern"
+msgstr "डार्क मॉडर्न"
+
+#: includes/Presets/BuiltinPresets.php:310
+msgid "Near-black squircle with a soft glow on hover."
+msgstr "लगभग काला स्क्वर्कल, होवर पर हल्की चमक के साथ।"
+
+#: includes/Presets/BuiltinPresets.php:347
+msgid "Colorful Contact Bar"
+msgstr "रंगीन संपर्क बार"
+
+#: includes/Presets/BuiltinPresets.php:348
+msgid "Each action in its own colour, edge to edge."
+msgstr "हर ऐक्शन अपने रंग में, किनारे से किनारे तक।"
+
+#: includes/Presets/BuiltinPresets.php:66
+msgid "Classic Call Button"
+msgstr "क्लासिक कॉल बटन"
+
+#: includes/Presets/BuiltinPresets.php:67
+msgid "The familiar green circle with a gentle pulse."
+msgstr "जाना-पहचाना हरा गोला, हल्की पल्स के साथ।"
+
+#: includes/Rendering/Renderer.php:182
+msgid "Contact us"
+msgstr "हमसे संपर्क करें"
+
+#: includes/Rendering/Renderer.php:183 includes/Rendering/Renderer.php:249
+msgid "Contact options"
+msgstr "संपर्क विकल्प"
+
+#: includes/REST/ActionsController.php:406
+msgid "Action not found."
+msgstr "ऐक्शन नहीं मिला।"
+
+#: includes/REST/AnalyticsController.php:138
+msgid "You are not allowed to view these statistics."
+msgstr "आपको ये आँकड़े देखने की अनुमति नहीं है।"
+
+#: includes/REST/AnalyticsController.php:175
+msgid "Choose a valid date range."
+msgstr "मान्य तारीख़ सीमा चुनें।"
+
+#: includes/REST/AnalyticsController.php:179
+msgid "Choose a range of two years or less."
+msgstr "दो साल या उससे कम की सीमा चुनें।"
+
+#: includes/REST/Controller.php:38
+msgid "You are not allowed to manage Bigloop Contact."
+msgstr "आपको Bigloop Contact प्रबंधित करने की अनुमति नहीं है।"
+
+#: includes/REST/PresetsController.php:238
+msgid "Give the preset a name (up to 60 characters)."
+msgstr "प्रीसेट को नाम दें (60 अक्षरों तक)।"
+
+#: includes/REST/PresetsController.php:242
+msgid "Use 160 characters or fewer."
+msgstr "160 या उससे कम अक्षर इस्तेमाल करें।"
+
+#: includes/REST/PresetsController.php:247
+msgid "A preset needs at least one style setting."
+msgstr "प्रीसेट में कम से कम एक स्टाइल सेटिंग होनी चाहिए।"
+
+#: includes/REST/PresetsController.php:293
+msgid "Preset not found."
+msgstr "प्रीसेट नहीं मिला।"
+
+#. translators: %s: schedule name
+#: includes/REST/SchedulesController.php:266 includes/REST/PresetsController.php:216 includes/REST/ActionsController.php:326 includes/Repositories/WidgetRepository.php:61
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (कॉपी)"
+
+#: includes/REST/SchedulesController.php:381
+msgid "Schedule not found."
+msgstr "शेड्यूल नहीं मिला।"
+
+#: includes/REST/SettingsController.php:79
+msgid "Some settings are invalid. Nothing was saved."
+msgstr "कुछ सेटिंग्स अमान्य हैं। कुछ भी सहेजा नहीं गया।"
+
+#: includes/REST/WidgetsController.php:412
+msgid "Provide the widget ids in order."
+msgstr "विजेट ID क्रम से दें।"
+
+#: includes/REST/WidgetsController.php:450 includes/Repositories/WidgetRepository.php:56
+msgid "Widget not found."
+msgstr "विजेट नहीं मिला।"
+
+#: includes/REST/WidgetsController.php:462 includes/REST/SchedulesController.php:393 includes/REST/PresetsController.php:252 includes/REST/ActionsController.php:418 assets/src/admin/components/ActionEditor.js:201
+msgid "Please fix the highlighted fields."
+msgstr "कृपया चिह्नित फ़ील्ड ठीक करें।"
+
+#: includes/Settings/Settings.php:80
+msgid "Use letters, numbers and underscores, starting with a letter."
+msgstr "अक्षर, अंक और अंडरस्कोर इस्तेमाल करें, और अक्षर से शुरू करें।"
+
+#: includes/Settings/Settings.php:98
+msgid "Use a server variable name containing GEO or COUNTRY, e.g. GEOIP_COUNTRY_CODE."
+msgstr "GEO या COUNTRY वाला सर्वर वेरिएबल नाम इस्तेमाल करें, जैसे GEOIP_COUNTRY_CODE।"

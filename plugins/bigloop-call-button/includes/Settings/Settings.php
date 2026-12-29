@@ -70,14 +70,14 @@ final class Settings {
 					),
 					'ga_events'      => array(
 						'type'    => 'bool',
-						'default' => true,
+						'default' => false,
 					),
 					'ga_event_name'  => array(
 						'type'          => 'string',
 						'default'       => 'bigloop_contact_click',
 						'max_length'    => 40,
 						'pattern'       => '/^[A-Za-z][A-Za-z0-9_]*$/',
-						'pattern_error' => __( 'Use letters, numbers and underscores, starting with a letter.', 'bigloop-call-button' ),
+						'pattern_error' => __( 'Use letters, numbers and underscores, starting with a letter.', 'bigloop-call-button-contact-bar' ),
 					),
 				),
 				'geo'       => array(
@@ -95,7 +95,7 @@ final class Settings {
 						'default'       => 'GEOIP_COUNTRY_CODE',
 						'max_length'    => 60,
 						'pattern'       => '/^[A-Z0-9_]*(GEO|COUNTRY)[A-Z0-9_]*$/i',
-						'pattern_error' => __( 'Use a server variable name containing GEO or COUNTRY, e.g. GEOIP_COUNTRY_CODE.', 'bigloop-call-button' ),
+						'pattern_error' => __( 'Use a server variable name containing GEO or COUNTRY, e.g. GEOIP_COUNTRY_CODE.', 'bigloop-call-button-contact-bar' ),
 					),
 				),
 			);

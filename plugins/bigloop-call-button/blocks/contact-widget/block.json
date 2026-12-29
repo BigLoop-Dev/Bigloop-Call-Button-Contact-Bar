@@ -8,7 +8,7 @@
 	"icon": "phone",
 	"description": "Show one of your Bigloop contact widgets as buttons in the content, or as a floating widget on this page.",
 	"keywords": [ "call", "phone", "whatsapp", "contact", "button" ],
-	"textdomain": "bigloop-call-button",
+	"textdomain": "bigloop-call-button-contact-bar",
 	"attributes": {
 		"widgetId": { "type": "integer", "default": 0 },
 		"display": { "type": "string", "enum": [ "inline", "floating" ], "default": "inline" },

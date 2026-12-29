@@ -38,7 +38,7 @@ function check( $label, $cond, $detail = '' ) {
 	}
 }
 
-$plugin = 'bigloop-call-button/bigloop-call-button.php';
+$plugin = plugin_basename( BLCB_FILE ); // The folder is bigloop-call-button-contact-bar on WordPress.org.
 global $wpdb;
 
 echo "Activation\n";
@@ -115,7 +115,9 @@ $body = $res->get_data();
 check( 'admin gets 200 on /overview', 200 === $res->get_status() );
 check( 'overview has zero widgets', 0 === $body['widgets']['total'] );
 check( 'overview reports db schema current', $body['system']['db_version'] === $body['system']['db_latest'] );
-check( 'overview pro inactive', false === $body['pro']['active'] );
+// Pro reports itself through bigloop_cb/pro_status when it is installed and loaded.
+$pro_loaded = class_exists( 'Bigloop\CallButtonPro\Plugin' ) && null !== \Bigloop\CallButtonPro\Plugin::api();
+check( 'overview reports the Pro add-on (' . ( $pro_loaded ? 'active' : 'not installed' ) . ')', $pro_loaded === $body['pro']['active'] );
 
 // Seed stats: 2 aggregated clicks yesterday + 3 raw today + 1 widget.
 $widget = wp_insert_post( array( 'post_type' => 'blcb_widget', 'post_title' => 'Main call button', 'post_status' => 'publish' ) );
@@ -174,8 +176,8 @@ echo "Uninstall\n";
 if ( ! defined( 'WP_UNINSTALL_PLUGIN' ) ) {
 	define( 'WP_UNINSTALL_PLUGIN', $plugin );
 }
-$uninstall = WP_PLUGIN_DIR . '/bigloop-call-button/uninstall.php';
-include $uninstall; // delete_data_on_uninstall is false: must keep everything.
+$uninstall = BLCB_DIR . 'uninstall.php';
+require $uninstall; // delete_data_on_uninstall is false: must keep everything.
 check( 'uninstall without opt-in keeps tables', $tables[0] === $wpdb->get_var( $wpdb->prepare( 'SHOW TABLES LIKE %s', $tables[0] ) ) );
 check( 'uninstall without opt-in keeps widgets', null !== get_post( $widget ) );
 

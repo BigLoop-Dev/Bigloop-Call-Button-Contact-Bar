@@ -29,7 +29,7 @@ export default function ResponsiveNumber( { label, device, group, keyName, onCha
 				label={
 					<span className="blcb-responsive__label">
 						{ label } <DeviceIcon size={ 13 } aria-label={ DEVICES[ device ].label() } />
-						{ overridden && <span className="blcb-responsive__dot" title={ __( 'Customised for this device', 'bigloop-call-button' ) } /> }
+						{ overridden && <span className="blcb-responsive__dot" title={ __( 'Customised for this device', 'bigloop-call-button-contact-bar' ) } /> }
 					</span>
 				}
 				value={ device === 'desktop' ? own : overridden ? own : '' }
@@ -40,13 +40,13 @@ export default function ResponsiveNumber( { label, device, group, keyName, onCha
 				error={ error }
 				help={
 					device !== 'desktop' && ! overridden
-						? sprintf( /* translators: 1: value, 2: unit */ __( 'Inherits %1$s%2$s from the larger screen. Type to override.', 'bigloop-call-button' ), inherited, suffix || '' )
+						? sprintf( /* translators: 1: value, 2: unit */ __( 'Inherits %1$s%2$s from the larger screen. Type to override.', 'bigloop-call-button-contact-bar' ), inherited, suffix || '' )
 						: help
 				}
 			/>
 			{ overridden && (
 				<button type="button" className="bl-color__reset" onClick={ () => onChange( key, null ) }>
-					{ __( 'Use larger-screen value', 'bigloop-call-button' ) }
+					{ __( 'Use larger-screen value', 'bigloop-call-button-contact-bar' ) }
 				</button>
 			) }
 		</div>

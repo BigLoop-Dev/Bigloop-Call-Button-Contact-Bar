@@ -357,12 +357,36 @@ $mobile-max: 767px;
 	.blcb-fab__icon--close { display: inline-flex; }
 }
 
+// While closing (the runtime keeps the menu open until the items have animated out), the button already shows its "open" icon.
+.blcb-menu.blcb-menu--closing[open] {
+	.blcb-fab__icon--open { display: inline-flex; }
+	.blcb-fab__icon--close { display: none; }
+}
+
+// Icon swap, both ways: a quick scale-and-fade, or a spin with the "rotate icon" effect.
+.blcb-menu[open] .blcb-fab__icon--close,
+.blcb-menu.blcb-menu--closing[open] .blcb-fab__icon--open {
+	animation: blcb-icon-in 200ms cubic-bezier(0.2, 0, 0, 1);
+}
+
 .blcb-rotate .blcb-menu[open] .blcb-fab__icon--close {
 	animation: blcb-spin-in 220ms cubic-bezier(0.2, 0, 0, 1);
 }
 
+.blcb-rotate .blcb-menu.blcb-menu--closing[open] .blcb-fab__icon--open {
+	animation: blcb-spin-back 220ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+@keyframes blcb-icon-in {
+	from { transform: scale(0.6); opacity: 0; }
+}
+
 @keyframes blcb-spin-in {
 	from { transform: rotate(-90deg); opacity: 0; }
+}
+
+@keyframes blcb-spin-back {
+	from { transform: rotate(90deg); opacity: 0; }
 }
 
 .blcb .blcb-menu__list {
@@ -380,13 +404,28 @@ $mobile-max: 767px;
 .blcb-menu[open] .blcb-menu__item {
 	animation: blcb-item-in 220ms cubic-bezier(0.2, 0, 0, 1) both;
 
+	// Opening: the item next to the button first.
 	@for $i from 1 through 12 {
 		&:nth-child(#{$i}) { animation-delay: #{($i - 1) * 30}ms; }
 	}
 }
 
+// Closing: the reverse. The farthest item leaves first and everything folds back into the button.
+.blcb-menu.blcb-menu--closing[open] .blcb-menu__item {
+	animation: blcb-item-out 160ms cubic-bezier(0.4, 0, 1, 1) both;
+	pointer-events: none;
+
+	@for $i from 1 through 12 {
+		&:nth-last-child(#{$i}) { animation-delay: #{($i - 1) * 20}ms; }
+	}
+}
+
 @keyframes blcb-item-in {
-	from { opacity: 0; transform: translateY(8px) scale(0.96); }
+	from { opacity: 0; transform: translateY(calc(12px * var(--blcb-dir, 1))) scale(0.9); }
+}
+
+@keyframes blcb-item-out {
+	to { opacity: 0; transform: translateY(calc(12px * var(--blcb-dir, 1))) scale(0.9); }
 }
 
 .blcb .blcb-item {

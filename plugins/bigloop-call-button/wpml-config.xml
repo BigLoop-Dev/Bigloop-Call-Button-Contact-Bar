@@ -1,0 +1,16 @@
+<wpml-config>
+	<!--
+		The plugin's own records are settings, not content: WPML must not create
+		per-language copies of them. Widget and action text is translated in
+		WPML → String Translation, group "Bigloop Call Button & Contact Bar".
+	-->
+	<custom-types>
+		<custom-type translate="0">blcb_widget</custom-type>
+		<custom-type translate="0">blcb_action</custom-type>
+		<custom-type translate="0">blcb_schedule</custom-type>
+		<custom-type translate="0">blcb_preset</custom-type>
+	</custom-types>
+	<gutenberg-blocks>
+		<gutenberg-block type="bigloop/contact-widget" translate="0" />
+	</gutenberg-blocks>
+</wpml-config>

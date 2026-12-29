@@ -213,7 +213,7 @@ final class PresetsController extends Controller {
 			);
 		}
 		/* translators: %s: preset name */
-		$payload['name'] = sprintf( __( '%s (copy)', 'bigloop-call-button' ), $payload['name'] );
+		$payload['name'] = sprintf( __( '%s (copy)', 'bigloop-call-button-contact-bar' ), $payload['name'] );
 		$data            = $this->validate( $payload );
 		if ( is_wp_error( $data ) ) {
 			return $data;
@@ -235,21 +235,21 @@ final class PresetsController extends Controller {
 		$errors = array();
 		$name   = Sanitize::text( $in['name'] ?? '', 60 );
 		if ( null === $name || '' === $name ) {
-			$errors['name'] = __( 'Give the preset a name (up to 60 characters).', 'bigloop-call-button' );
+			$errors['name'] = __( 'Give the preset a name (up to 60 characters).', 'bigloop-call-button-contact-bar' );
 		}
 		$description = Sanitize::text( $in['description'] ?? '', 160 );
 		if ( null === $description ) {
-			$errors['description'] = __( 'Use 160 characters or fewer.', 'bigloop-call-button' );
+			$errors['description'] = __( 'Use 160 characters or fewer.', 'bigloop-call-button-contact-bar' );
 		}
 		$result = $this->sanitizer->sanitize_partial( $in['config'] ?? array(), self::SECTIONS );
 		$errors = array_merge( $errors, $result['errors'] );
 		if ( ! $result['partial'] ) {
-			$errors['config'] = __( 'A preset needs at least one style setting.', 'bigloop-call-button' );
+			$errors['config'] = __( 'A preset needs at least one style setting.', 'bigloop-call-button-contact-bar' );
 		}
 		if ( $errors ) {
 			return new \WP_Error(
 				'blcb_invalid_preset',
-				__( 'Please fix the highlighted fields.', 'bigloop-call-button' ),
+				__( 'Please fix the highlighted fields.', 'bigloop-call-button-contact-bar' ),
 				array(
 					'status' => 400,
 					'errors' => $errors,
@@ -290,6 +290,6 @@ final class PresetsController extends Controller {
 	 * @return \WP_Error
 	 */
 	private function not_found(): \WP_Error {
-		return new \WP_Error( 'blcb_not_found', __( 'Preset not found.', 'bigloop-call-button' ), array( 'status' => 404 ) );
+		return new \WP_Error( 'blcb_not_found', __( 'Preset not found.', 'bigloop-call-button-contact-bar' ), array( 'status' => 404 ) );
 	}
 }

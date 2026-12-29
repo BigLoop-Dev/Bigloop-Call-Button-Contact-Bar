@@ -15,13 +15,13 @@ const ALLOWED = [ 'bottom-right', 'bottom-left', 'bottom-center', 'top-right', '
 export function anchorLabel( a ) {
 	return (
 		{
-			'top-left': __( 'Top left', 'bigloop-call-button' ),
-			'top-right': __( 'Top right', 'bigloop-call-button' ),
-			'middle-left': __( 'Middle left', 'bigloop-call-button' ),
-			'middle-right': __( 'Middle right', 'bigloop-call-button' ),
-			'bottom-left': __( 'Bottom left', 'bigloop-call-button' ),
-			'bottom-center': __( 'Bottom centre', 'bigloop-call-button' ),
-			'bottom-right': __( 'Bottom right', 'bigloop-call-button' ),
+			'top-left': __( 'Top left', 'bigloop-call-button-contact-bar' ),
+			'top-right': __( 'Top right', 'bigloop-call-button-contact-bar' ),
+			'middle-left': __( 'Middle left', 'bigloop-call-button-contact-bar' ),
+			'middle-right': __( 'Middle right', 'bigloop-call-button-contact-bar' ),
+			'bottom-left': __( 'Bottom left', 'bigloop-call-button-contact-bar' ),
+			'bottom-center': __( 'Bottom centre', 'bigloop-call-button-contact-bar' ),
+			'bottom-right': __( 'Bottom right', 'bigloop-call-button-contact-bar' ),
 		}[ a ] || a
 	);
 }

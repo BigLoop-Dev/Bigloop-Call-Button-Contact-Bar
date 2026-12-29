@@ -23,8 +23,8 @@ final class BuiltinPresets {
 	public static function all(): array {
 		return array(
 			'modern-minimal'        => array(
-				'name'        => __( 'Modern Minimal', 'bigloop-call-button' ),
-				'description' => __( 'Squircle shape, frosted white button, quiet shadows.', 'bigloop-call-button' ),
+				'name'        => __( 'Modern Minimal', 'bigloop-call-button-contact-bar' ),
+				'description' => __( 'Squircle shape, frosted white button, quiet shadows.', 'bigloop-call-button-contact-bar' ),
 				'config'      => array(
 					'appearance' => array(
 						'shape'        => 'squircle',
@@ -63,8 +63,8 @@ final class BuiltinPresets {
 				),
 			),
 			'classic-call'          => array(
-				'name'        => __( 'Classic Call Button', 'bigloop-call-button' ),
-				'description' => __( 'The familiar green circle with a gentle pulse.', 'bigloop-call-button' ),
+				'name'        => __( 'Classic Call Button', 'bigloop-call-button-contact-bar' ),
+				'description' => __( 'The familiar green circle with a gentle pulse.', 'bigloop-call-button-contact-bar' ),
 				'config'      => array(
 					'appearance' => array(
 						'shape'        => 'circle',
@@ -97,8 +97,8 @@ final class BuiltinPresets {
 				),
 			),
 			'whatsapp-green'        => array(
-				'name'        => __( 'WhatsApp Green', 'bigloop-call-button' ),
-				'description' => __( 'WhatsApp-style green, darkened slightly so white text stays readable.', 'bigloop-call-button' ),
+				'name'        => __( 'WhatsApp Green', 'bigloop-call-button-contact-bar' ),
+				'description' => __( 'WhatsApp-style green, darkened slightly so white text stays readable.', 'bigloop-call-button-contact-bar' ),
 				'config'      => array(
 					'appearance' => array(
 						'shape'        => 'circle',
@@ -129,8 +129,8 @@ final class BuiltinPresets {
 				),
 			),
 			'professional-business' => array(
-				'name'        => __( 'Professional Business', 'bigloop-call-button' ),
-				'description' => __( 'Navy squircle, refined type and a subtle border.', 'bigloop-call-button' ),
+				'name'        => __( 'Professional Business', 'bigloop-call-button-contact-bar' ),
+				'description' => __( 'Navy squircle, refined type and a subtle border.', 'bigloop-call-button-contact-bar' ),
 				'config'      => array(
 					'appearance' => array(
 						'shape'        => 'squircle',
@@ -165,8 +165,8 @@ final class BuiltinPresets {
 				),
 			),
 			'medical-practice'      => array(
-				'name'        => __( 'Medical Practice', 'bigloop-call-button' ),
-				'description' => __( 'Calm teal, soft rounded corners, reassuring and clear.', 'bigloop-call-button' ),
+				'name'        => __( 'Medical Practice', 'bigloop-call-button-contact-bar' ),
+				'description' => __( 'Calm teal, soft rounded corners, reassuring and clear.', 'bigloop-call-button-contact-bar' ),
 				'config'      => array(
 					'appearance' => array(
 						'shape'     => 'rounded',
@@ -199,8 +199,8 @@ final class BuiltinPresets {
 				),
 			),
 			'restaurant'            => array(
-				'name'        => __( 'Restaurant', 'bigloop-call-button' ),
-				'description' => __( 'Warm terracotta pill with "Reserve" energy.', 'bigloop-call-button' ),
+				'name'        => __( 'Restaurant', 'bigloop-call-button-contact-bar' ),
+				'description' => __( 'Warm terracotta pill with "Reserve" energy.', 'bigloop-call-button-contact-bar' ),
 				'config'      => array(
 					'appearance' => array(
 						'shape'          => 'pill',
@@ -234,8 +234,8 @@ final class BuiltinPresets {
 				),
 			),
 			'real-estate'           => array(
-				'name'        => __( 'Real Estate', 'bigloop-call-button' ),
-				'description' => __( 'Charcoal and gold, premium and understated.', 'bigloop-call-button' ),
+				'name'        => __( 'Real Estate', 'bigloop-call-button-contact-bar' ),
+				'description' => __( 'Charcoal and gold, premium and understated.', 'bigloop-call-button-contact-bar' ),
 				'config'      => array(
 					'appearance' => array(
 						'shape'        => 'square',
@@ -272,8 +272,8 @@ final class BuiltinPresets {
 				),
 			),
 			'service-business'      => array(
-				'name'        => __( 'Service Business', 'bigloop-call-button' ),
-				'description' => __( 'Bold blue, big tap target, built for "call now".', 'bigloop-call-button' ),
+				'name'        => __( 'Service Business', 'bigloop-call-button-contact-bar' ),
+				'description' => __( 'Bold blue, big tap target, built for "call now".', 'bigloop-call-button-contact-bar' ),
 				'config'      => array(
 					'appearance' => array(
 						'shape'     => 'pill',
@@ -306,8 +306,8 @@ final class BuiltinPresets {
 				),
 			),
 			'dark-modern'           => array(
-				'name'        => __( 'Dark Modern', 'bigloop-call-button' ),
-				'description' => __( 'Near-black squircle with a soft glow on hover.', 'bigloop-call-button' ),
+				'name'        => __( 'Dark Modern', 'bigloop-call-button-contact-bar' ),
+				'description' => __( 'Near-black squircle with a soft glow on hover.', 'bigloop-call-button-contact-bar' ),
 				'config'      => array(
 					'appearance' => array(
 						'shape'        => 'squircle',
@@ -344,8 +344,8 @@ final class BuiltinPresets {
 				),
 			),
 			'colorful-bar'          => array(
-				'name'        => __( 'Colorful Contact Bar', 'bigloop-call-button' ),
-				'description' => __( 'Each action in its own colour, edge to edge.', 'bigloop-call-button' ),
+				'name'        => __( 'Colorful Contact Bar', 'bigloop-call-button-contact-bar' ),
+				'description' => __( 'Each action in its own colour, edge to edge.', 'bigloop-call-button-contact-bar' ),
 				'config'      => array(
 					'appearance' => array(
 						'shape'  => 'circle',

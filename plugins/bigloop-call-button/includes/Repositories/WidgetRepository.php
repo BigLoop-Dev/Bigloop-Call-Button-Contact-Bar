@@ -53,12 +53,12 @@ final class WidgetRepository extends PostRepository {
 	public function duplicate( int $id ) {
 		$source = $this->find( $id );
 		if ( ! $source ) {
-			return new \WP_Error( 'blcb_not_found', __( 'Widget not found.', 'bigloop-call-button' ), array( 'status' => 404 ) );
+			return new \WP_Error( 'blcb_not_found', __( 'Widget not found.', 'bigloop-call-button-contact-bar' ), array( 'status' => 404 ) );
 		}
 		return $this->create(
 			array(
 				/* translators: %s: widget name */
-				'title'   => sprintf( __( '%s (copy)', 'bigloop-call-button' ), $source['title'] ),
+				'title'   => sprintf( __( '%s (copy)', 'bigloop-call-button-contact-bar' ), $source['title'] ),
 				'enabled' => false,
 				'config'  => $source['config'],
 			)

@@ -19,24 +19,24 @@ export function useConditionsMeta() {
 				throw e;
 			} );
 		}
-		metaPromise.then( setMeta ).catch( () => setMeta( { conditions: [], post_types: [], taxonomies: [] } ) );
+		metaPromise.then( setMeta ).catch( () => setMeta( { conditions: [], post_types: [], taxonomies: [], languages: [] } ) );
 	}, [] );
 	return meta;
 }
 
 const CHOICE_LABELS = () => ( {
-	front: __( 'Front page', 'bigloop-call-button' ),
-	blog: __( 'Blog / posts page', 'bigloop-call-button' ),
-	search: __( 'Search results', 'bigloop-call-button' ),
-	404: __( '404 not found', 'bigloop-call-button' ),
-	archive: __( 'Any archive', 'bigloop-call-button' ),
-	logged_in: __( 'logged in', 'bigloop-call-button' ),
-	logged_out: __( 'logged out', 'bigloop-call-button' ),
-	shop: __( 'Shop', 'bigloop-call-button' ),
-	product: __( 'Any product page', 'bigloop-call-button' ),
-	cart: __( 'Cart', 'bigloop-call-button' ),
-	checkout: __( 'Checkout', 'bigloop-call-button' ),
-	account: __( 'My account', 'bigloop-call-button' ),
+	front: __( 'Front page', 'bigloop-call-button-contact-bar' ),
+	blog: __( 'Blog / posts page', 'bigloop-call-button-contact-bar' ),
+	search: __( 'Search results', 'bigloop-call-button-contact-bar' ),
+	404: __( '404 not found', 'bigloop-call-button-contact-bar' ),
+	archive: __( 'Any archive', 'bigloop-call-button-contact-bar' ),
+	logged_in: __( 'logged in', 'bigloop-call-button-contact-bar' ),
+	logged_out: __( 'logged out', 'bigloop-call-button-contact-bar' ),
+	shop: __( 'Shop', 'bigloop-call-button-contact-bar' ),
+	product: __( 'Any product page', 'bigloop-call-button-contact-bar' ),
+	cart: __( 'Cart', 'bigloop-call-button-contact-bar' ),
+	checkout: __( 'Checkout', 'bigloop-call-button-contact-bar' ),
+	account: __( 'My account', 'bigloop-call-button-contact-bar' ),
 } );
 
 function emptyValue( kind ) {
@@ -64,17 +64,20 @@ function ValueInput( { cond, rule, meta, onChange } ) {
 			<MultiPicker
 				value={ rule.value || [] }
 				onChange={ onChange }
-				placeholder={ __( 'Search by title…', 'bigloop-call-button' ) }
+				placeholder={ __( 'Search by title…', 'bigloop-call-button-contact-bar' ) }
 				search={ ( q ) => get( '/lookup/posts', { type, search: q } ) }
 				resolve={ ( ids ) => get( '/lookup/posts', { type, include: ids.join( ',' ) } ) }
 			/>
 		);
 	}
 	if ( kind === 'strings:post_types' ) {
-		return <MultiPicker value={ rule.value || [] } onChange={ onChange } options={ meta.post_types } placeholder={ __( 'Choose post types…', 'bigloop-call-button' ) } />;
+		return <MultiPicker value={ rule.value || [] } onChange={ onChange } options={ meta.post_types } placeholder={ __( 'Choose post types…', 'bigloop-call-button-contact-bar' ) } />;
+	}
+	if ( kind === 'strings:languages' ) {
+		return <MultiPicker value={ rule.value || [] } onChange={ onChange } options={ meta.languages || [] } placeholder={ __( 'Choose languages…', 'bigloop-call-button-contact-bar' ) } />;
 	}
 	if ( kind === 'strings:countries' ) {
-		return <MultiPicker value={ rule.value || [] } onChange={ onChange } options={ countries() } placeholder={ __( 'Search countries…', 'bigloop-call-button' ) } />;
+		return <MultiPicker value={ rule.value || [] } onChange={ onChange } options={ countries() } placeholder={ __( 'Search countries…', 'bigloop-call-button-contact-bar' ) } />;
 	}
 	if ( kind === 'terms' ) {
 		const fixed = cond.id === 'woo_category' ? 'product_cat' : '';
@@ -82,8 +85,8 @@ function ValueInput( { cond, rule, meta, onChange } ) {
 		return (
 			<div className="blcb-rule__terms">
 				{ ! fixed && (
-					<select className="bl-select" value={ tax } aria-label={ __( 'Taxonomy', 'bigloop-call-button' ) } onChange={ ( e ) => onChange( { taxonomy: e.target.value, terms: [] } ) }>
-						<option value="">{ __( 'Choose…', 'bigloop-call-button' ) }</option>
+					<select className="bl-select" value={ tax } aria-label={ __( 'Taxonomy', 'bigloop-call-button-contact-bar' ) } onChange={ ( e ) => onChange( { taxonomy: e.target.value, terms: [] } ) }>
+						<option value="">{ __( 'Choose…', 'bigloop-call-button-contact-bar' ) }</option>
 						{ meta.taxonomies.map( ( t ) => (
 							<option key={ t.value } value={ t.value }>
 								{ t.label }
@@ -96,7 +99,7 @@ function ValueInput( { cond, rule, meta, onChange } ) {
 						key={ tax }
 						value={ ( rule.value && rule.value.terms ) || [] }
 						onChange={ ( terms ) => onChange( { taxonomy: tax, terms } ) }
-						placeholder={ __( 'Search terms…', 'bigloop-call-button' ) }
+						placeholder={ __( 'Search terms…', 'bigloop-call-button-contact-bar' ) }
 						search={ ( q ) => get( '/lookup/terms', { taxonomy: tax, search: q } ) }
 						resolve={ ( ids ) => get( '/lookup/terms', { taxonomy: tax, include: ids.join( ',' ) } ) }
 					/>
@@ -108,8 +111,8 @@ function ValueInput( { cond, rule, meta, onChange } ) {
 		const v = rule.value || { key: '', value: '' };
 		return (
 			<div className="blcb-row">
-				<TextField label={ __( 'Parameter', 'bigloop-call-button' ) } placeholder="utm_source" value={ v.key } onChange={ ( key ) => onChange( { ...v, key } ) } />
-				{ rule.op === 'equals' && <TextField label={ __( 'Value', 'bigloop-call-button' ) } placeholder="google" value={ v.value } onChange={ ( value ) => onChange( { ...v, value } ) } /> }
+				<TextField label={ __( 'Parameter', 'bigloop-call-button-contact-bar' ) } placeholder="utm_source" value={ v.key } onChange={ ( key ) => onChange( { ...v, key } ) } />
+				{ rule.op === 'equals' && <TextField label={ __( 'Value', 'bigloop-call-button-contact-bar' ) } placeholder="google" value={ v.value } onChange={ ( value ) => onChange( { ...v, value } ) } /> }
 			</div>
 		);
 	}
@@ -136,7 +139,7 @@ function ValueInput( { cond, rule, meta, onChange } ) {
 export default function RuleBuilder( { rules, onChange, errors = {} } ) {
 	const meta = useConditionsMeta();
 	if ( ! meta ) {
-		return <p className="bl-muted">{ __( 'Loading conditions…', 'bigloop-call-button' ) }</p>;
+		return <p className="bl-muted">{ __( 'Loading conditions…', 'bigloop-call-button-contact-bar' ) }</p>;
 	}
 	const items = rules.items || [];
 	const byId = Object.fromEntries( meta.conditions.map( ( c ) => [ c.id, c ] ) );
@@ -151,15 +154,15 @@ export default function RuleBuilder( { rules, onChange, errors = {} } ) {
 	return (
 		<div className="blcb-rules">
 			{ items.length === 0 ? (
-				<p className="blcb-rules__everywhere">{ __( 'Shown on every page of your site.', 'bigloop-call-button' ) }</p>
+				<p className="blcb-rules__everywhere">{ __( 'Shown on every page of your site.', 'bigloop-call-button-contact-bar' ) }</p>
 			) : (
 				<Segmented
-					label={ __( 'Show this widget when', 'bigloop-call-button' ) }
+					label={ __( 'Show this widget when', 'bigloop-call-button-contact-bar' ) }
 					value={ rules.match || 'all' }
 					onChange={ ( match ) => onChange( { ...rules, match } ) }
 					options={ [
-						{ value: 'all', label: __( 'all conditions match', 'bigloop-call-button' ) },
-						{ value: 'any', label: __( 'any condition matches', 'bigloop-call-button' ) },
+						{ value: 'all', label: __( 'all conditions match', 'bigloop-call-button-contact-bar' ) },
+						{ value: 'any', label: __( 'any condition matches', 'bigloop-call-button-contact-bar' ) },
 					] }
 				/>
 			) }
@@ -169,12 +172,12 @@ export default function RuleBuilder( { rules, onChange, errors = {} } ) {
 					const error = errors[ `rules.items.${ i }` ];
 					return (
 						<li key={ i } className={ cx( 'blcb-rule', error && 'has-error' ) }>
-							{ i > 0 && <span className="blcb-rule__join">{ rules.match === 'any' ? __( 'or', 'bigloop-call-button' ) : __( 'and', 'bigloop-call-button' ) }</span> }
+							{ i > 0 && <span className="blcb-rule__join">{ rules.match === 'any' ? __( 'or', 'bigloop-call-button-contact-bar' ) : __( 'and', 'bigloop-call-button-contact-bar' ) }</span> }
 							<div className="blcb-rule__row">
 								<select
 									className="bl-select"
 									value={ rule.type }
-									aria-label={ sprintf( /* translators: %d: rule number */ __( 'Condition %d', 'bigloop-call-button' ), i + 1 ) }
+									aria-label={ sprintf( /* translators: %d: rule number */ __( 'Condition %d', 'bigloop-call-button-contact-bar' ), i + 1 ) }
 									onChange={ ( e ) => {
 										const c = byId[ e.target.value ];
 										setItem( i, { type: c.id, op: Object.keys( c.operators )[ 0 ], value: emptyValue( c.value ) } );
@@ -187,14 +190,14 @@ export default function RuleBuilder( { rules, onChange, errors = {} } ) {
 												.map( ( c ) => (
 													<option key={ c.id } value={ c.id } disabled={ ! c.available && c.id !== rule.type }>
 														{ c.label }
-														{ c.available ? '' : ` (${ __( 'unavailable', 'bigloop-call-button' ) })` }
+														{ c.available ? '' : ` (${ __( 'unavailable', 'bigloop-call-button-contact-bar' ) })` }
 													</option>
 												) ) }
 										</optgroup>
 									) ) }
 								</select>
 								{ cond && (
-									<select className="bl-select blcb-rule__op" value={ rule.op } aria-label={ __( 'Operator', 'bigloop-call-button' ) } onChange={ ( e ) => setItem( i, { op: e.target.value } ) }>
+									<select className="bl-select blcb-rule__op" value={ rule.op } aria-label={ __( 'Operator', 'bigloop-call-button-contact-bar' ) } onChange={ ( e ) => setItem( i, { op: e.target.value } ) }>
 										{ Object.entries( cond.operators ).map( ( [ op, label ] ) => (
 											<option key={ op } value={ op }>
 												{ label }
@@ -202,13 +205,13 @@ export default function RuleBuilder( { rules, onChange, errors = {} } ) {
 										) ) }
 									</select>
 								) }
-								<Button size="sm" variant="ghost" icon={ <X /> } onClick={ () => onChange( { ...rules, items: items.filter( ( r, j ) => j !== i ) } ) } aria-label={ sprintf( /* translators: %d: rule number */ __( 'Remove condition %d', 'bigloop-call-button' ), i + 1 ) } />
+								<Button size="sm" variant="ghost" icon={ <X /> } onClick={ () => onChange( { ...rules, items: items.filter( ( r, j ) => j !== i ) } ) } aria-label={ sprintf( /* translators: %d: rule number */ __( 'Remove condition %d', 'bigloop-call-button-contact-bar' ), i + 1 ) } />
 							</div>
 							{ cond && (
 								<div className="blcb-rule__value">
 									<ValueInput cond={ cond } rule={ rule } meta={ meta } onChange={ ( value ) => setItem( i, { value } ) } />
 									{ cond.note && <p className="bl-field__help">{ cond.note }</p> }
-									{ ! cond.available && <Notice tone="warning">{ cond.note || __( 'This condition is not available on this site.', 'bigloop-call-button' ) }</Notice> }
+									{ ! cond.available && <Notice tone="warning">{ cond.note || __( 'This condition is not available on this site.', 'bigloop-call-button-contact-bar' ) }</Notice> }
 								</div>
 							) }
 							{ error && <p className="bl-field__error">{ error }</p> }
@@ -217,7 +220,7 @@ export default function RuleBuilder( { rules, onChange, errors = {} } ) {
 				} ) }
 			</ol>
 			<Button icon={ <Plus /> } onClick={ add }>
-				{ items.length ? __( 'Add condition', 'bigloop-call-button' ) : __( 'Only show on certain pages…', 'bigloop-call-button' ) }
+				{ items.length ? __( 'Add condition', 'bigloop-call-button-contact-bar' ) : __( 'Only show on certain pages…', 'bigloop-call-button-contact-bar' ) }
 			</Button>
 		</div>
 	);

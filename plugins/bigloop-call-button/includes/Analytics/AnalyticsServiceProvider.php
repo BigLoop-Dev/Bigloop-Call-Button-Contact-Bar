@@ -98,7 +98,7 @@ final class AnalyticsServiceProvider implements ServiceProvider {
 
 		$config = array(
 			'track' => $track ? rest_url( 'bigloop-call-button/v1/track' ) : '',
-			'ga'    => $settings->get( 'analytics.ga_events', true ) && ! $preview ? ( '' !== $ga_name ? $ga_name : 'bigloop_contact_click' ) : '',
+			'ga'    => $settings->get( 'analytics.ga_events', false ) && ! $preview ? ( '' !== $ga_name ? $ga_name : 'bigloop_contact_click' ) : '',
 			'obj'   => is_singular() ? (int) get_queried_object_id() : 0,
 		);
 

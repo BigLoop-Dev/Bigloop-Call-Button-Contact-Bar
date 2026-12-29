@@ -10,6 +10,7 @@ namespace Bigloop\CallButton\Core;
 use Bigloop\CallButton\Admin\AdminServiceProvider;
 use Bigloop\CallButton\Analytics\AnalyticsServiceProvider;
 use Bigloop\CallButton\API\Api;
+use Bigloop\CallButton\I18n\I18nServiceProvider;
 use Bigloop\CallButton\REST\RestServiceProvider;
 use Bigloop\CallButton\Widgets\WidgetsServiceProvider;
 
@@ -90,6 +91,7 @@ final class Plugin {
 
 		$providers = array(
 			new CoreServiceProvider(),
+			new I18nServiceProvider(),
 			new RestServiceProvider(),
 			new WidgetsServiceProvider(),
 			new AnalyticsServiceProvider(),

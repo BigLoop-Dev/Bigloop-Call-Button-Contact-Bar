@@ -859,6 +859,34 @@
 		}
 
 		&:focus-within { box-shadow: var(--bl-focus); }
+
+		&.is-disabled {
+			cursor: not-allowed;
+			background: var(--bl-surface-muted);
+			color: var(--bl-text-muted);
+
+			&:hover { border-color: var(--bl-border-strong); }
+		}
+
+		&.is-locked {
+			cursor: pointer;
+
+			&:hover { border-color: var(--bl-accent-400, #818cf8); }
+		}
+	}
+
+	.bl-segmented__badge {
+		display: inline-block;
+		margin-left: 6px;
+		padding: 1px 6px;
+		border-radius: 999px;
+		background: var(--bl-accent-600);
+		color: #fff;
+		font-size: 10px;
+		font-weight: 700;
+		letter-spacing: 0.04em;
+		text-transform: uppercase;
+		vertical-align: 1px;
 	}
 
 	.bl-segmented__icon {

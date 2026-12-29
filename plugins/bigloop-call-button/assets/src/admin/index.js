@@ -5,6 +5,7 @@ import { createRoot } from '@wordpress/element';
 import '@bigloop/ui/styles.scss';
 import './admin.scss';
 import './screens.scss';
+import './pro.scss';
 import App from './App';
 
 function mount() {

@@ -29,10 +29,10 @@ final class PostTypes {
 	 */
 	public function register(): void {
 		$types = array(
-			self::WIDGET   => __( 'Contact widgets', 'bigloop-call-button' ),
-			self::ACTION   => __( 'Contact actions', 'bigloop-call-button' ),
-			self::SCHEDULE => __( 'Schedules', 'bigloop-call-button' ),
-			self::PRESET   => __( 'Design presets', 'bigloop-call-button' ),
+			self::WIDGET   => __( 'Contact widgets', 'bigloop-call-button-contact-bar' ),
+			self::ACTION   => __( 'Contact actions', 'bigloop-call-button-contact-bar' ),
+			self::SCHEDULE => __( 'Schedules', 'bigloop-call-button-contact-bar' ),
+			self::PRESET   => __( 'Design presets', 'bigloop-call-button-contact-bar' ),
 		);
 
 		$caps = array(

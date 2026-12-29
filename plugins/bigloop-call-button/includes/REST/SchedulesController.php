@@ -263,7 +263,7 @@ final class SchedulesController extends Controller {
 		$id       = $this->schedules->create(
 			array(
 				/* translators: %s: schedule name */
-				'title'   => sprintf( __( '%s (copy)', 'bigloop-call-button' ), $doc['title'] ),
+				'title'   => sprintf( __( '%s (copy)', 'bigloop-call-button-contact-bar' ), $doc['title'] ),
 				'enabled' => true,
 				'config'  => $doc['config'],
 			)
@@ -378,7 +378,7 @@ final class SchedulesController extends Controller {
 	 * @return \WP_Error
 	 */
 	private function not_found(): \WP_Error {
-		return new \WP_Error( 'blcb_not_found', __( 'Schedule not found.', 'bigloop-call-button' ), array( 'status' => 404 ) );
+		return new \WP_Error( 'blcb_not_found', __( 'Schedule not found.', 'bigloop-call-button-contact-bar' ), array( 'status' => 404 ) );
 	}
 
 	/**
@@ -390,7 +390,7 @@ final class SchedulesController extends Controller {
 	private function invalid( array $errors ): \WP_Error {
 		return new \WP_Error(
 			'blcb_invalid_schedule',
-			__( 'Please fix the highlighted fields.', 'bigloop-call-button' ),
+			__( 'Please fix the highlighted fields.', 'bigloop-call-button-contact-bar' ),
 			array(
 				'status' => 400,
 				'errors' => $errors,

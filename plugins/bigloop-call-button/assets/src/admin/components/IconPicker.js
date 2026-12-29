@@ -21,17 +21,17 @@ export default function IconPicker( { lib, value, defaultId, onChange, onClose }
 			.map( ( [ id, icon ] ) => ( { id, label: icon.label } ) );
 	}, [ lib, query, category ] );
 
-	const categories = lib ? [ { id: 'all', label: __( 'All', 'bigloop-call-button' ) }, ...lib.categories.filter( ( c ) => c.id !== 'ui' ) ] : [];
+	const categories = lib ? [ { id: 'all', label: __( 'All', 'bigloop-call-button-contact-bar' ) }, ...lib.categories.filter( ( c ) => c.id !== 'ui' ) ] : [];
 
 	return (
-		<Modal title={ __( 'Choose an icon', 'bigloop-call-button' ) } onClose={ onClose } size="lg" closeLabel={ __( 'Close', 'bigloop-call-button' ) }>
+		<Modal title={ __( 'Choose an icon', 'bigloop-call-button-contact-bar' ) } onClose={ onClose } size="lg" closeLabel={ __( 'Close', 'bigloop-call-button-contact-bar' ) }>
 			<div className="blcb-iconpicker">
 				<div className="blcb-iconpicker__toolbar">
 					<input
 						type="search"
 						className="bl-input"
-						placeholder={ __( 'Search icons…', 'bigloop-call-button' ) }
-						aria-label={ __( 'Search icons', 'bigloop-call-button' ) }
+						placeholder={ __( 'Search icons…', 'bigloop-call-button-contact-bar' ) }
+						aria-label={ __( 'Search icons', 'bigloop-call-button-contact-bar' ) }
 						value={ query }
 						onChange={ ( e ) => setQuery( e.target.value ) }
 						data-autofocus
@@ -44,18 +44,18 @@ export default function IconPicker( { lib, value, defaultId, onChange, onClose }
 								onClose();
 							} }
 						>
-							{ __( 'Use default icon', 'bigloop-call-button' ) }
+							{ __( 'Use default icon', 'bigloop-call-button-contact-bar' ) }
 						</Button>
 					) }
 				</div>
-				<div className="blcb-iconpicker__cats" role="group" aria-label={ __( 'Categories', 'bigloop-call-button' ) }>
+				<div className="blcb-iconpicker__cats" role="group" aria-label={ __( 'Categories', 'bigloop-call-button-contact-bar' ) }>
 					{ categories.map( ( c ) => (
 						<button key={ c.id } type="button" className={ cx( 'blcb-chip', category === c.id && 'is-active' ) } aria-pressed={ category === c.id } onClick={ () => setCategory( c.id ) }>
 							{ c.label }
 						</button>
 					) ) }
 				</div>
-				<div className="blcb-iconpicker__grid" role="listbox" aria-label={ __( 'Icons', 'bigloop-call-button' ) }>
+				<div className="blcb-iconpicker__grid" role="listbox" aria-label={ __( 'Icons', 'bigloop-call-button-contact-bar' ) }>
 					{ list.map( ( icon ) => {
 						const selected = value === icon.id || ( value === '' && defaultId === icon.id );
 						return (
@@ -76,7 +76,7 @@ export default function IconPicker( { lib, value, defaultId, onChange, onClose }
 							</button>
 						);
 					} ) }
-					{ lib && list.length === 0 && <p className="bl-muted">{ __( 'No icons match your search.', 'bigloop-call-button' ) }</p> }
+					{ lib && list.length === 0 && <p className="bl-muted">{ __( 'No icons match your search.', 'bigloop-call-button-contact-bar' ) }</p> }
 				</div>
 			</div>
 		</Modal>

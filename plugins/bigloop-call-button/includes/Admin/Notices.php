@@ -126,7 +126,7 @@ final class Notices extends Controller {
 		if ( $age_days >= 14 && $open( 'review' ) && $this->stats->total_clicks() >= 10 ) {
 			return array(
 				'id'   => 'review',
-				'url'  => 'https://wordpress.org/support/plugin/bigloop-call-button/reviews/#new-post',
+				'url'  => 'https://wordpress.org/support/plugin/bigloop-call-button-contact-bar/reviews/#new-post',
 				'meta' => array( 'clicks' => $this->stats->total_clicks() ),
 			);
 		}

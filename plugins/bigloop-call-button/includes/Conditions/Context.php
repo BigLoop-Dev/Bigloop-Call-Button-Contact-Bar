@@ -33,6 +33,7 @@ final class Context {
 	 *     @type array    $terms       Taxonomy => term IDs of the singular object, or of the archive term.
 	 *     @type string   $path        Request path, e.g. "/services/plumbing/".
 	 *     @type bool     $logged_in   Visitor logged in.
+	 *     @type string   $language    Current language code (multilingual plugin) or locale.
 	 *     @type string[] $special     Flags: front, blog, search, 404, archive.
 	 *     @type string[] $woo         Flags: shop, cart, checkout, account, product.
 	 * }
@@ -45,6 +46,7 @@ final class Context {
 			'terms'     => array(),
 			'path'      => '/',
 			'logged_in' => false,
+			'language'  => '',
 			'special'   => array(),
 			'woo'       => array(),
 		);
@@ -121,7 +123,7 @@ final class Context {
 			}
 		}
 
-		$uri  = isset( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : '/'; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- only the path is used and compared as text.
+		$uri  = isset( $_SERVER['REQUEST_URI'] ) ? esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) ) : '/';
 		$path = (string) wp_parse_url( (string) $uri, PHP_URL_PATH );
 
 		return new self(
@@ -132,6 +134,7 @@ final class Context {
 				'terms'     => $terms,
 				'path'      => '' !== $path ? $path : '/',
 				'logged_in' => is_user_logged_in(),
+				'language'  => \Bigloop\CallButton\I18n\ContentTranslator::detect_language(),
 				'special'   => $special,
 				'woo'       => $woo,
 			)

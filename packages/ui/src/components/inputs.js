@@ -125,10 +125,12 @@ export function TextareaField( { id, label, help, error, value, onChange, rows =
 }
 
 /**
- * Segmented single choice (radio group). Options may include an `icon` or `preview` element.
+ * Segmented single choice (radio group). Options may include an `icon` or `preview` element, a `badge`
+ * (short text such as "Pro", or an element), `disabled` (shown but not selectable) and `onLockedClick`
+ * (called when a disabled option is clicked, e.g. to explain how to unlock it).
  *
  * @param {Object}                                              props
- * @param {Array<{value:string,label:string,icon?:any,preview?:any}>} props.options
+ * @param {Array<{value:string,label:string,icon?:any,preview?:any,badge?:string,disabled?:boolean}>} props.options
  */
 export function Segmented( { label, hideLabel = false, help, error, value, onChange, options, variant = 'pills', name } ) {
 	const [ group ] = useState( () => name || uniqueId( 'bl-seg' ) );
@@ -137,11 +139,21 @@ export function Segmented( { label, hideLabel = false, help, error, value, onCha
 			{ label && <legend className={ cx( 'bl-field__label', hideLabel && 'bl-visually-hidden' ) }>{ label }</legend> }
 			<div className="bl-segmented__options">
 				{ options.map( ( o ) => (
-					<label key={ o.value } className={ cx( 'bl-segmented__option', value === o.value && 'is-selected' ) }>
-						<input type="radio" name={ group } value={ o.value } checked={ value === o.value } onChange={ () => onChange( o.value ) } />
+					<label // eslint-disable-line jsx-a11y/click-events-have-key-events, jsx-a11y/no-noninteractive-element-interactions -- the locked hint is also reachable from its badge button.
+						key={ o.value }
+						className={ cx( 'bl-segmented__option', value === o.value && 'is-selected', o.disabled && 'is-disabled', o.disabled && o.onLockedClick && 'is-locked' ) }
+						onClick={ o.disabled && o.onLockedClick ? ( e ) => {
+							e.preventDefault();
+							o.onLockedClick();
+						} : undefined }
+					>
+						<input type="radio" name={ group } value={ o.value } checked={ value === o.value } disabled={ !! o.disabled } onChange={ () => ! o.disabled && onChange( o.value ) } />
 						{ o.preview && <span className="bl-segmented__preview" aria-hidden="true">{ o.preview }</span> }
 						{ o.icon && <span className="bl-segmented__icon" aria-hidden="true">{ o.icon }</span> }
-						<span className="bl-segmented__label">{ o.label }</span>
+						<span className="bl-segmented__label">
+							{ o.label }
+							{ o.badge && ( typeof o.badge === 'string' ? <span className="bl-segmented__badge">{ o.badge }</span> : o.badge ) }
+						</span>
 						{ o.description && <span className="bl-segmented__desc">{ o.description }</span> }
 					</label>
 				) ) }

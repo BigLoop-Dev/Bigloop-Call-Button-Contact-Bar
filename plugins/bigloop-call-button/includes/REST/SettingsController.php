@@ -76,7 +76,7 @@ final class SettingsController extends Controller {
 		if ( ! empty( $result['errors'] ) ) {
 			return new \WP_Error(
 				'blcb_invalid_settings',
-				__( 'Some settings are invalid. Nothing was saved.', 'bigloop-call-button' ),
+				__( 'Some settings are invalid. Nothing was saved.', 'bigloop-call-button-contact-bar' ),
 				array(
 					'status' => 400,
 					'errors' => $result['errors'],

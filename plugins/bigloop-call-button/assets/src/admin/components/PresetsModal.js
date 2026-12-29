@@ -73,7 +73,7 @@ export default function PresetsModal( { config, onApply, onClose } ) {
 				setPresets( ( list ) => [ ...( list || [] ), p ] );
 				setName( '' );
 				setNameError( '' );
-				toast.success( __( 'Preset saved.', 'bigloop-call-button' ) );
+				toast.success( __( 'Preset saved.', 'bigloop-call-button-contact-bar' ) );
 			} )
 			.catch( ( e ) => {
 				const { message, fieldErrors } = parseError( e );
@@ -89,7 +89,7 @@ export default function PresetsModal( { config, onApply, onClose } ) {
 		post( `/presets/${ p.key }/duplicate` )
 			.then( ( copy ) => {
 				setPresets( ( list ) => [ ...list, copy ] );
-				toast.success( __( 'Preset duplicated.', 'bigloop-call-button' ) );
+				toast.success( __( 'Preset duplicated.', 'bigloop-call-button-contact-bar' ) );
 			} )
 			.catch( ( e ) => toast.error( parseError( e ).message ) );
 
@@ -97,21 +97,21 @@ export default function PresetsModal( { config, onApply, onClose } ) {
 		del( `/presets/${ p.id }` )
 			.then( () => {
 				setPresets( ( list ) => list.filter( ( x ) => x.key !== p.key ) );
-				toast.success( __( 'Preset deleted.', 'bigloop-call-button' ) );
+				toast.success( __( 'Preset deleted.', 'bigloop-call-button-contact-bar' ) );
 			} )
 			.catch( ( e ) => toast.error( parseError( e ).message ) );
 
-	const groups = presets ? [ [ __( 'Built-in presets', 'bigloop-call-button' ), presets.filter( ( p ) => p.builtin ) ], [ __( 'Your presets', 'bigloop-call-button' ), presets.filter( ( p ) => ! p.builtin ) ] ] : [];
+	const groups = presets ? [ [ __( 'Built-in presets', 'bigloop-call-button-contact-bar' ), presets.filter( ( p ) => p.builtin ) ], [ __( 'Your presets', 'bigloop-call-button-contact-bar' ), presets.filter( ( p ) => ! p.builtin ) ] ] : [];
 
 	return (
-		<Modal title={ __( 'Design presets', 'bigloop-call-button' ) } description={ __( 'Apply a ready-made style, then fine-tune anything. Presets change colours, shape, type and effects, never your actions or positions.', 'bigloop-call-button' ) } onClose={ onClose } size="lg" closeLabel={ __( 'Close', 'bigloop-call-button' ) }>
+		<Modal title={ __( 'Design presets', 'bigloop-call-button-contact-bar' ) } description={ __( 'Apply a ready-made style, then fine-tune anything. Presets change colours, shape, type and effects, never your actions or positions.', 'bigloop-call-button-contact-bar' ) } onClose={ onClose } size="lg" closeLabel={ __( 'Close', 'bigloop-call-button-contact-bar' ) }>
 			{ error && <Notice tone="danger">{ error }</Notice> }
 			{ ! presets && ! error && <Skeleton height="160px" /> }
 			{ groups.map( ( [ title, list ] ) => (
 				<div key={ title } className="blcb-presetgroup">
 					<h3 className="blcb-typegroup__title">{ title }</h3>
 					{ list.length === 0 ? (
-						<p className="bl-muted">{ __( 'Save the current widget style below to reuse it on other widgets.', 'bigloop-call-button' ) }</p>
+						<p className="bl-muted">{ __( 'Save the current widget style below to reuse it on other widgets.', 'bigloop-call-button-contact-bar' ) }</p>
 					) : (
 						<div className="blcb-presetgrid">
 							{ list.map( ( p ) => (
@@ -128,16 +128,16 @@ export default function PresetsModal( { config, onApply, onClose } ) {
 											icon={ <Check /> }
 											onClick={ () => {
 												onApply( p.config );
-												toast.success( sprintf( /* translators: %s: preset name */ __( '"%s" applied. Remember to save the widget.', 'bigloop-call-button' ), p.name ) );
+												toast.success( sprintf( /* translators: %s: preset name */ __( '"%s" applied. Remember to save the widget.', 'bigloop-call-button-contact-bar' ), p.name ) );
 												onClose();
 											} }
 										>
-											{ __( 'Apply', 'bigloop-call-button' ) }
+											{ __( 'Apply', 'bigloop-call-button-contact-bar' ) }
 										</Button>
-										<Button size="sm" variant="ghost" icon={ <Copy /> } onClick={ () => duplicate( p ) } aria-label={ sprintf( /* translators: %s: preset name */ __( 'Duplicate %s', 'bigloop-call-button' ), p.name ) } />
-										{ ! p.builtin && <Button size="sm" variant="ghost" icon={ <Trash2 /> } onClick={ () => remove( p ) } aria-label={ sprintf( /* translators: %s: preset name */ __( 'Delete %s', 'bigloop-call-button' ), p.name ) } /> }
+										<Button size="sm" variant="ghost" icon={ <Copy /> } onClick={ () => duplicate( p ) } aria-label={ sprintf( /* translators: %s: preset name */ __( 'Duplicate %s', 'bigloop-call-button-contact-bar' ), p.name ) } />
+										{ ! p.builtin && <Button size="sm" variant="ghost" icon={ <Trash2 /> } onClick={ () => remove( p ) } aria-label={ sprintf( /* translators: %s: preset name */ __( 'Delete %s', 'bigloop-call-button-contact-bar' ), p.name ) } /> }
 									</div>
-									{ p.builtin && <Badge tone="neutral" className="blcb-preset__badge">{ __( 'Built-in', 'bigloop-call-button' ) }</Badge> }
+									{ p.builtin && <Badge tone="neutral" className="blcb-preset__badge">{ __( 'Built-in', 'bigloop-call-button-contact-bar' ) }</Badge> }
 								</div>
 							) ) }
 						</div>
@@ -145,9 +145,9 @@ export default function PresetsModal( { config, onApply, onClose } ) {
 				</div>
 			) ) }
 			<div className="blcb-savepreset">
-				<TextField label={ __( 'Save this widget\'s current style as a preset', 'bigloop-call-button' ) } placeholder={ __( 'Preset name', 'bigloop-call-button' ) } value={ name } onChange={ setName } error={ nameError } maxLength={ 60 } />
+				<TextField label={ __( 'Save this widget\'s current style as a preset', 'bigloop-call-button-contact-bar' ) } placeholder={ __( 'Preset name', 'bigloop-call-button-contact-bar' ) } value={ name } onChange={ setName } error={ nameError } maxLength={ 60 } />
 				<Button onClick={ saveCurrent } busy={ saving } disabled={ ! name.trim() }>
-					{ __( 'Save preset', 'bigloop-call-button' ) }
+					{ __( 'Save preset', 'bigloop-call-button-contact-bar' ) }
 				</Button>
 			</div>
 		</Modal>

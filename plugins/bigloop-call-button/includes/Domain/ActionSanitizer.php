@@ -68,14 +68,14 @@ final class ActionSanitizer {
 		$type_id = is_string( $in['type'] ?? null ) ? $in['type'] : '';
 		$type    = $this->types->get( $type_id );
 		if ( ! $type ) {
-			$errors['type'] = __( 'Choose an action type.', 'bigloop-call-button' );
+			$errors['type'] = __( 'Choose an action type.', 'bigloop-call-button-contact-bar' );
 		}
 
 		$text = function ( string $key, int $max ) use ( $in, &$errors ): string {
 			$value = Sanitize::text( $in[ $key ] ?? '', $max );
 			if ( null === $value ) {
 				/* translators: %d: max characters */
-				$errors[ $key ] = sprintf( __( 'Use %d characters or fewer.', 'bigloop-call-button' ), $max );
+				$errors[ $key ] = sprintf( __( 'Use %d characters or fewer.', 'bigloop-call-button-contact-bar' ), $max );
 				return '';
 			}
 			return $value;
@@ -91,7 +91,7 @@ final class ActionSanitizer {
 
 		$icon = Sanitize::icon_id( $in['icon'] ?? '' );
 		if ( null === $icon || ( '' !== $icon && ! ( $this->icon_exists )( $icon ) ) ) {
-			$errors['icon'] = __( 'Choose an icon from the library.', 'bigloop-call-button' );
+			$errors['icon'] = __( 'Choose an icon from the library.', 'bigloop-call-button-contact-bar' );
 			$icon           = '';
 		}
 
@@ -99,7 +99,7 @@ final class ActionSanitizer {
 		foreach ( array( 'bg', 'fg' ) as $key ) {
 			$c = Sanitize::color( $in['colors'][ $key ] ?? '' );
 			if ( null === $c ) {
-				$errors[ 'colors.' . $key ] = __( 'Use a hex colour such as #1a73e8.', 'bigloop-call-button' );
+				$errors[ 'colors.' . $key ] = __( 'Use a hex colour such as #1a73e8.', 'bigloop-call-button-contact-bar' );
 				$c                          = '';
 			}
 			$colors[ $key ] = $c;
@@ -109,13 +109,13 @@ final class ActionSanitizer {
 		if ( array_key_exists( 'new_tab', $in ) && null !== $in['new_tab'] ) {
 			$new_tab = Sanitize::bool( $in['new_tab'] );
 			if ( null === $new_tab ) {
-				$errors['new_tab'] = __( 'Must be true or false.', 'bigloop-call-button' );
+				$errors['new_tab'] = __( 'Must be true or false.', 'bigloop-call-button-contact-bar' );
 			}
 		}
 
 		$enabled = Sanitize::bool( $in['enabled'] ?? true );
 		if ( null === $enabled ) {
-			$errors['enabled'] = __( 'Must be true or false.', 'bigloop-call-button' );
+			$errors['enabled'] = __( 'Must be true or false.', 'bigloop-call-button-contact-bar' );
 			$enabled           = true;
 		}
 

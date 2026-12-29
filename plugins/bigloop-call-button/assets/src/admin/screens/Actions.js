@@ -65,7 +65,7 @@ export default function Actions() {
 		post( `/actions/${ a.id }/status`, { enabled: ! a.enabled } )
 			.then( ( saved ) => {
 				setItems( ( list ) => list.map( ( x ) => ( x.id === saved.id ? saved : x ) ) );
-				toast.success( saved.enabled ? __( 'Action enabled.', 'bigloop-call-button' ) : __( 'Action disabled. It is hidden from all widgets.', 'bigloop-call-button' ) );
+				toast.success( saved.enabled ? __( 'Action enabled.', 'bigloop-call-button-contact-bar' ) : __( 'Action disabled. It is hidden from all widgets.', 'bigloop-call-button-contact-bar' ) );
 			} )
 			.catch( ( e ) => toast.error( parseError( e ).message ) );
 	};
@@ -74,7 +74,7 @@ export default function Actions() {
 		post( `/actions/${ a.id }/duplicate` )
 			.then( ( copy ) => {
 				setItems( ( list ) => [ ...list, copy ] );
-				toast.success( __( 'Action duplicated.', 'bigloop-call-button' ) );
+				toast.success( __( 'Action duplicated.', 'bigloop-call-button-contact-bar' ) );
 			} )
 			.catch( ( e ) => toast.error( parseError( e ).message ) );
 	};
@@ -84,7 +84,7 @@ export default function Actions() {
 		del( `/actions/${ deleting.id }` )
 			.then( () => {
 				setItems( ( list ) => list.filter( ( x ) => x.id !== deleting.id ) );
-				toast.success( __( 'Action deleted.', 'bigloop-call-button' ) );
+				toast.success( __( 'Action deleted.', 'bigloop-call-button-contact-bar' ) );
 				setDeleting( null );
 			} )
 			.catch( ( e ) => toast.error( parseError( e ).message ) )
@@ -99,17 +99,17 @@ export default function Actions() {
 	return (
 		<div className="blcb-actions-screen">
 			<PageHeader
-				title={ __( 'Actions', 'bigloop-call-button' ) }
-				description={ __( 'Your reusable contact actions. Add them to any widget; edit an action once and every widget using it updates.', 'bigloop-call-button' ) }
+				title={ __( 'Actions', 'bigloop-call-button-contact-bar' ) }
+				description={ __( 'Your reusable contact actions. Add them to any widget; edit an action once and every widget using it updates.', 'bigloop-call-button-contact-bar' ) }
 				actions={
 					<Button variant="primary" icon={ <Plus /> } onClick={ () => setEditing( 'new' ) } disabled={ ! types }>
-						{ __( 'New action', 'bigloop-call-button' ) }
+						{ __( 'New action', 'bigloop-call-button-contact-bar' ) }
 					</Button>
 				}
 			/>
 
 			{ error && (
-				<Notice tone="danger" title={ __( 'Actions could not be loaded.', 'bigloop-call-button' ) } actions={ <Button size="sm" icon={ <RefreshCw /> } onClick={ load }>{ __( 'Try again', 'bigloop-call-button' ) }</Button> }>
+				<Notice tone="danger" title={ __( 'Actions could not be loaded.', 'bigloop-call-button-contact-bar' ) } actions={ <Button size="sm" icon={ <RefreshCw /> } onClick={ load }>{ __( 'Try again', 'bigloop-call-button-contact-bar' ) }</Button> }>
 					{ error }
 				</Notice>
 			) }
@@ -119,13 +119,13 @@ export default function Actions() {
 					<div className="blcb-toolbar">
 						<label className="blcb-search">
 							<Search size={ 16 } aria-hidden="true" />
-							<span className="bl-visually-hidden">{ __( 'Search actions', 'bigloop-call-button' ) }</span>
-							<input type="search" className="bl-input" placeholder={ __( 'Search actions…', 'bigloop-call-button' ) } value={ search } onChange={ ( e ) => setSearch( e.target.value ) } />
+							<span className="bl-visually-hidden">{ __( 'Search actions', 'bigloop-call-button-contact-bar' ) }</span>
+							<input type="search" className="bl-input" placeholder={ __( 'Search actions…', 'bigloop-call-button-contact-bar' ) } value={ search } onChange={ ( e ) => setSearch( e.target.value ) } />
 						</label>
 						<label className="blcb-filter">
-							<span className="bl-visually-hidden">{ __( 'Filter by type', 'bigloop-call-button' ) }</span>
+							<span className="bl-visually-hidden">{ __( 'Filter by type', 'bigloop-call-button-contact-bar' ) }</span>
 							<select className="bl-select" value={ typeFilter } onChange={ ( e ) => setTypeFilter( e.target.value ) }>
-								<option value="">{ __( 'All types', 'bigloop-call-button' ) }</option>
+								<option value="">{ __( 'All types', 'bigloop-call-button-contact-bar' ) }</option>
 								{ ( types || [] ).map( ( t ) => (
 									<option key={ t.id } value={ t.id }>
 										{ t.label }
@@ -134,7 +134,7 @@ export default function Actions() {
 							</select>
 						</label>
 						<span className="blcb-toolbar__count bl-muted">
-							{ sprintf( /* translators: %d: number of actions */ _n( '%d action', '%d actions', filtered.length, 'bigloop-call-button' ), filtered.length ) }
+							{ sprintf( /* translators: %d: number of actions */ _n( '%d action', '%d actions', filtered.length, 'bigloop-call-button-contact-bar' ), filtered.length ) }
 						</span>
 					</div>
 				) }
@@ -150,19 +150,19 @@ export default function Actions() {
 				{ items && items.length === 0 && (
 					<EmptyState
 						icon={ <Zap /> }
-						title={ __( 'No contact actions yet', 'bigloop-call-button' ) }
+						title={ __( 'No contact actions yet', 'bigloop-call-button-contact-bar' ) }
 						action={
 							<Button variant="primary" icon={ <Plus /> } onClick={ () => setEditing( 'new' ) } disabled={ ! types }>
-								{ __( 'Create your first action', 'bigloop-call-button' ) }
+								{ __( 'Create your first action', 'bigloop-call-button-contact-bar' ) }
 							</Button>
 						}
 					>
-						{ __( 'An action is one way to reach you: a phone number, a WhatsApp chat, an email address, your location or a booking link.', 'bigloop-call-button' ) }
+						{ __( 'An action is one way to reach you: a phone number, a WhatsApp chat, an email address, your location or a booking link.', 'bigloop-call-button-contact-bar' ) }
 					</EmptyState>
 				) }
 
 				{ items && items.length > 0 && (
-					<ul className="blcb-list" aria-label={ __( 'Actions', 'bigloop-call-button' ) }>
+					<ul className="blcb-list" aria-label={ __( 'Actions', 'bigloop-call-button-contact-bar' ) }>
 						{ filtered.map( ( a ) => (
 							<li key={ a.id } className={ cx( 'blcb-list__row', ! a.enabled && 'is-disabled' ) }>
 								<ActionBadge action={ a } types={ types } lib={ lib } />
@@ -172,33 +172,33 @@ export default function Actions() {
 									</button>
 									<span className="blcb-list__meta">
 										<Badge tone="neutral">{ typeLabel( a.type ) }</Badge>
-										{ a.href ? <code className="blcb-list__href" title={ a.href }>{ a.href }</code> : <Badge tone="warning">{ __( 'Needs attention', 'bigloop-call-button' ) }</Badge> }
+										{ a.href ? <code className="blcb-list__href" title={ a.href }>{ a.href }</code> : <Badge tone="warning">{ __( 'Needs attention', 'bigloop-call-button-contact-bar' ) }</Badge> }
 									</span>
 								</div>
 								<div className="blcb-list__usage bl-muted">
 									{ a.used_by.length
-										? sprintf( /* translators: %d: number of widgets */ _n( 'Used in %d widget', 'Used in %d widgets', a.used_by.length, 'bigloop-call-button' ), a.used_by.length )
-										: __( 'Not used yet', 'bigloop-call-button' ) }
+										? sprintf( /* translators: %d: number of widgets */ _n( 'Used in %d widget', 'Used in %d widgets', a.used_by.length, 'bigloop-call-button-contact-bar' ), a.used_by.length )
+										: __( 'Not used yet', 'bigloop-call-button-contact-bar' ) }
 								</div>
 								<span className="blcb-list__switch">
-									<button type="button" role="switch" aria-checked={ a.enabled } className={ cx( 'bl-switch', a.enabled && 'is-on' ) } onClick={ () => toggle( a ) } aria-label={ sprintf( /* translators: %s: action name */ __( 'Enable %s', 'bigloop-call-button' ), a.title ) }>
+									<button type="button" role="switch" aria-checked={ a.enabled } className={ cx( 'bl-switch', a.enabled && 'is-on' ) } onClick={ () => toggle( a ) } aria-label={ sprintf( /* translators: %s: action name */ __( 'Enable %s', 'bigloop-call-button-contact-bar' ), a.title ) }>
 										<span className="bl-switch__thumb" aria-hidden="true" />
 									</button>
 								</span>
 								<div className="blcb-list__actions">
-									<Tooltip text={ __( 'Edit', 'bigloop-call-button' ) }>
-										<Button size="sm" variant="ghost" icon={ <Pencil /> } onClick={ () => setEditing( a ) } aria-label={ sprintf( /* translators: %s: action name */ __( 'Edit %s', 'bigloop-call-button' ), a.title ) } />
+									<Tooltip text={ __( 'Edit', 'bigloop-call-button-contact-bar' ) }>
+										<Button size="sm" variant="ghost" icon={ <Pencil /> } onClick={ () => setEditing( a ) } aria-label={ sprintf( /* translators: %s: action name */ __( 'Edit %s', 'bigloop-call-button-contact-bar' ), a.title ) } />
 									</Tooltip>
-									<Tooltip text={ __( 'Duplicate', 'bigloop-call-button' ) }>
-										<Button size="sm" variant="ghost" icon={ <Copy /> } onClick={ () => duplicate( a ) } aria-label={ sprintf( /* translators: %s: action name */ __( 'Duplicate %s', 'bigloop-call-button' ), a.title ) } />
+									<Tooltip text={ __( 'Duplicate', 'bigloop-call-button-contact-bar' ) }>
+										<Button size="sm" variant="ghost" icon={ <Copy /> } onClick={ () => duplicate( a ) } aria-label={ sprintf( /* translators: %s: action name */ __( 'Duplicate %s', 'bigloop-call-button-contact-bar' ), a.title ) } />
 									</Tooltip>
-									<Tooltip text={ __( 'Delete', 'bigloop-call-button' ) }>
-										<Button size="sm" variant="ghost" icon={ <Trash2 /> } onClick={ () => setDeleting( a ) } aria-label={ sprintf( /* translators: %s: action name */ __( 'Delete %s', 'bigloop-call-button' ), a.title ) } />
+									<Tooltip text={ __( 'Delete', 'bigloop-call-button-contact-bar' ) }>
+										<Button size="sm" variant="ghost" icon={ <Trash2 /> } onClick={ () => setDeleting( a ) } aria-label={ sprintf( /* translators: %s: action name */ __( 'Delete %s', 'bigloop-call-button-contact-bar' ), a.title ) } />
 									</Tooltip>
 								</div>
 							</li>
 						) ) }
-						{ filtered.length === 0 && <li className="blcb-list__none bl-muted">{ __( 'No actions match your filters.', 'bigloop-call-button' ) }</li> }
+						{ filtered.length === 0 && <li className="blcb-list__none bl-muted">{ __( 'No actions match your filters.', 'bigloop-call-button-contact-bar' ) }</li> }
 					</ul>
 				) }
 			</Card>
@@ -207,19 +207,19 @@ export default function Actions() {
 
 			{ deleting && (
 				<ConfirmDialog
-					title={ sprintf( /* translators: %s: action name */ __( 'Delete "%s"?', 'bigloop-call-button' ), deleting.title ) }
+					title={ sprintf( /* translators: %s: action name */ __( 'Delete "%s"?', 'bigloop-call-button-contact-bar' ), deleting.title ) }
 					message={
 						deleting.used_by.length
 							? sprintf(
 									/* translators: 1: number of widgets, 2: widget names */
-									_n( 'It will be removed from %1$d widget: %2$s. This cannot be undone.', 'It will be removed from %1$d widgets: %2$s. This cannot be undone.', deleting.used_by.length, 'bigloop-call-button' ),
+									_n( 'It will be removed from %1$d widget: %2$s. This cannot be undone.', 'It will be removed from %1$d widgets: %2$s. This cannot be undone.', deleting.used_by.length, 'bigloop-call-button-contact-bar' ),
 									deleting.used_by.length,
 									deleting.used_by.map( ( w ) => w.title ).join( ', ' )
 							  )
-							: __( 'This cannot be undone.', 'bigloop-call-button' )
+							: __( 'This cannot be undone.', 'bigloop-call-button-contact-bar' )
 					}
-					confirmLabel={ __( 'Delete action', 'bigloop-call-button' ) }
-					cancelLabel={ __( 'Cancel', 'bigloop-call-button' ) }
+					confirmLabel={ __( 'Delete action', 'bigloop-call-button-contact-bar' ) }
+					cancelLabel={ __( 'Cancel', 'bigloop-call-button-contact-bar' ) }
 					destructive
 					busy={ busy }
 					onCancel={ () => setDeleting( null ) }

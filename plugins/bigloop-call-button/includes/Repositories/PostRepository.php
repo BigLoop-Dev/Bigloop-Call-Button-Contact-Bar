@@ -98,7 +98,6 @@ abstract class PostRepository {
 			'paged'                  => max( 1, (int) $args['page'] ),
 			'no_found_rows'          => false,
 			'update_post_term_cache' => false,
-			'suppress_filters'       => true,
 		);
 		if ( '' !== $args['search'] ) {
 			$query['s'] = (string) $args['search'];

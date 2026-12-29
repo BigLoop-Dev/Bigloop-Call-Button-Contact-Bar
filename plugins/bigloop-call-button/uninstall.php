@@ -25,11 +25,10 @@ function blcb_uninstall_site() {
 	foreach ( $post_types as $post_type ) {
 		$ids = get_posts(
 			array(
-				'post_type'        => $post_type,
-				'post_status'      => 'any',
-				'numberposts'      => -1,
-				'fields'           => 'ids',
-				'suppress_filters' => true,
+				'post_type'   => $post_type,
+				'post_status' => 'any',
+				'numberposts' => -1,
+				'fields'      => 'ids',
 			)
 		);
 		foreach ( $ids as $id ) {

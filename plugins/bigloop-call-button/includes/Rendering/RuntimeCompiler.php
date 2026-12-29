@@ -218,16 +218,18 @@ final class RuntimeCompiler {
 		$defaults = $type->colors();
 
 		return array(
-			'id'      => $id,
-			'type'    => $type->id(),
-			'label'   => $label,
-			'aria'    => (string) ( $c['aria_label'] ?? '' ),
-			'tooltip' => (string) ( $c['tooltip'] ?? '' ),
-			'href'    => $href,
-			'new_tab' => $new_tab,
-			'icon'    => $this->icons->svg( $icon ) ?: $this->icons->svg( $type->icon() ),
-			'bg'      => (string) ( $c['colors']['bg'] ?? '' ) ?: (string) $defaults['bg'],
-			'fg'      => (string) ( $c['colors']['fg'] ?? '' ) ?: (string) $defaults['fg'],
+			'id'         => $id,
+			'type'       => $type->id(),
+			'label'      => $label,
+			// widget (override), action (typed by the owner) or type (the type's default, translated at render).
+			'label_from' => '' !== $label_override ? 'widget' : ( '' !== (string) ( $c['label'] ?? '' ) ? 'action' : 'type' ),
+			'aria'       => (string) ( $c['aria_label'] ?? '' ),
+			'tooltip'    => (string) ( $c['tooltip'] ?? '' ),
+			'href'       => $href,
+			'new_tab'    => $new_tab,
+			'icon'       => $this->icons->svg( $icon ) ?: $this->icons->svg( $type->icon() ),
+			'bg'         => (string) ( $c['colors']['bg'] ?? '' ) ?: (string) $defaults['bg'],
+			'fg'         => (string) ( $c['colors']['fg'] ?? '' ) ?: (string) $defaults['fg'],
 		);
 	}
 

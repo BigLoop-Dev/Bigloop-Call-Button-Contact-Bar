@@ -9,6 +9,7 @@ namespace Bigloop\CallButton\REST;
 
 use Bigloop\CallButton\Conditions\ConditionRegistry;
 use Bigloop\CallButton\Geo\GeoService;
+use Bigloop\CallButton\I18n\ContentTranslator;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -36,14 +37,23 @@ final class LookupController extends Controller {
 	private $geo;
 
 	/**
+	 * Content translator (languages for the Language rule).
+	 *
+	 * @var ContentTranslator|null
+	 */
+	private $translator;
+
+	/**
 	 * Constructor.
 	 *
-	 * @param ConditionRegistry $conditions Conditions.
-	 * @param GeoService        $geo        Geo.
+	 * @param ConditionRegistry      $conditions Conditions.
+	 * @param GeoService             $geo        Geo.
+	 * @param ContentTranslator|null $translator Content translator.
 	 */
-	public function __construct( ConditionRegistry $conditions, GeoService $geo ) {
+	public function __construct( ConditionRegistry $conditions, GeoService $geo, ?ContentTranslator $translator = null ) {
 		$this->conditions = $conditions;
 		$this->geo        = $geo;
+		$this->translator = $translator;
 	}
 
 	/**
@@ -119,6 +129,7 @@ final class LookupController extends Controller {
 				'conditions'  => array_values( array_map( static fn( $c ) => $c->to_array(), $this->conditions->all() ) ),
 				'post_types'  => $post_types,
 				'taxonomies'  => $taxonomies,
+				'languages'   => $this->translator ? $this->translator->languages() : array(),
 				'geo_enabled' => $this->geo->enabled(),
 				'woocommerce' => class_exists( 'WooCommerce' ),
 			)
@@ -132,33 +143,53 @@ final class LookupController extends Controller {
 	 * @return \WP_REST_Response
 	 */
 	public function posts( \WP_REST_Request $request ): \WP_REST_Response {
-		$type    = sanitize_key( (string) $request->get_param( 'type' ) ) ?: 'page';
+		$type = sanitize_key( (string) $request->get_param( 'type' ) );
+		$type = '' !== $type ? $type : 'page';
+		$pto  = get_post_type_object( $type );
+		// Only the public post types the rule editor offers, and only those the user can edit.
+		if ( ! $pto || ! $pto->public || 'attachment' === $type || ! current_user_can( $pto->cap->edit_posts ) ) {
+			return rest_ensure_response( array() );
+		}
+
+		// Drafts, scheduled and private posts are listed only to users who can see other people's.
+		$statuses = array( 'publish' );
+		if ( current_user_can( $pto->cap->edit_others_posts ) ) {
+			$statuses[] = 'future';
+			$statuses[] = 'draft';
+		}
+		if ( current_user_can( $pto->cap->read_private_posts ) ) {
+			$statuses[] = 'private';
+		}
+
 		$include = array_filter( array_map( 'absint', explode( ',', (string) $request->get_param( 'include' ) ) ) );
 		$args    = array(
-			'post_type'        => post_type_exists( $type ) ? $type : 'page',
-			'post_status'      => array( 'publish', 'private', 'future', 'draft' ),
-			'posts_per_page'   => 20,
-			'orderby'          => 'title',
-			'order'            => 'ASC',
-			'suppress_filters' => true,
-			'no_found_rows'    => true,
+			'post_type'      => $type,
+			'post_status'    => $statuses,
+			'posts_per_page' => 20,
+			'orderby'        => 'title',
+			'order'          => 'ASC',
+			'no_found_rows'  => true,
 		);
 		if ( $include ) {
-			$args['post__in']       = $include;
-			$args['posts_per_page'] = count( $include );
+			$args['post__in']       = array_slice( $include, 0, 100 );
+			$args['posts_per_page'] = count( $args['post__in'] );
 			$args['orderby']        = 'post__in';
 		} elseif ( '' !== (string) $request->get_param( 'search' ) ) {
 			$args['s'] = sanitize_text_field( (string) $request->get_param( 'search' ) );
 		}
-		$items = array_map(
-			static function ( $post ) {
-				return array(
-					'value' => (int) $post->ID,
-					'label' => html_entity_decode( get_the_title( $post ), ENT_QUOTES, 'UTF-8' ) ?: sprintf( '#%d', $post->ID ),
-				);
-			},
-			get_posts( $args )
-		);
+
+		$items = array();
+		foreach ( get_posts( $args ) as $post ) {
+			// Final per-post check, so a title is never returned to someone who may not read the post.
+			if ( ! current_user_can( 'read_post', $post->ID ) ) {
+				continue;
+			}
+			$label   = html_entity_decode( get_the_title( $post ), ENT_QUOTES, 'UTF-8' );
+			$items[] = array(
+				'value' => (int) $post->ID,
+				'label' => '' !== $label ? $label : sprintf( '#%d', $post->ID ),
+			);
+		}
 		return rest_ensure_response( $items );
 	}
 
@@ -170,7 +201,9 @@ final class LookupController extends Controller {
 	 */
 	public function terms( \WP_REST_Request $request ): \WP_REST_Response {
 		$taxonomy = sanitize_key( (string) $request->get_param( 'taxonomy' ) );
-		if ( ! taxonomy_exists( $taxonomy ) ) {
+		$tax      = get_taxonomy( $taxonomy );
+		// Only the public taxonomies the rule editor offers, and only to users who may assign their terms.
+		if ( ! $tax || ! $tax->public || 'post_format' === $taxonomy || ! current_user_can( $tax->cap->assign_terms ) ) {
 			return rest_ensure_response( array() );
 		}
 		$include = array_filter( array_map( 'absint', explode( ',', (string) $request->get_param( 'include' ) ) ) );
@@ -180,7 +213,7 @@ final class LookupController extends Controller {
 			'number'     => 30,
 		);
 		if ( $include ) {
-			$args['include'] = $include;
+			$args['include'] = array_slice( $include, 0, 100 );
 		} elseif ( '' !== (string) $request->get_param( 'search' ) ) {
 			$args['search'] = sanitize_text_field( (string) $request->get_param( 'search' ) );
 		}

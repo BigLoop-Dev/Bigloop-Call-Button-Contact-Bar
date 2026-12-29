@@ -11,6 +11,7 @@ use Bigloop\CallButton\Actions\ActionTypeRegistry;
 use Bigloop\CallButton\Conditions\ConditionRegistry;
 use Bigloop\CallButton\Domain\ScheduleSanitizer;
 use Bigloop\CallButton\Geo\GeoService;
+use Bigloop\CallButton\I18n\ContentTranslator;
 use Bigloop\CallButton\Repositories\ScheduleRepository;
 use Bigloop\CallButton\REST\LookupController;
 use Bigloop\CallButton\REST\SchedulesController;
@@ -118,7 +119,7 @@ final class WidgetsServiceProvider implements ServiceProvider {
 		$container->set( ScheduleRepository::class, static fn() => new ScheduleRepository() );
 		$container->set( ScheduleService::class, static fn( Container $c ) => new ScheduleService( $c->get( ScheduleRepository::class ) ) );
 		$container->set( SchedulesController::class, static fn( Container $c ) => new SchedulesController( $c->get( ScheduleRepository::class ), $c->get( WidgetRepository::class ), new ScheduleSanitizer() ) );
-		$container->set( LookupController::class, static fn( Container $c ) => new LookupController( $c->get( ConditionRegistry::class ), $c->get( GeoService::class ) ) );
+		$container->set( LookupController::class, static fn( Container $c ) => new LookupController( $c->get( ConditionRegistry::class ), $c->get( GeoService::class ), $c->get( ContentTranslator::class ) ) );
 		$container->set(
 			RuntimeCompiler::class,
 			static fn( Container $c ) => new RuntimeCompiler(

@@ -135,7 +135,7 @@ final class AnalyticsController extends Controller {
 		 */
 		$cap = (string) apply_filters( 'bigloop_cb/analytics_cap', '' );
 		if ( '' !== $cap ) {
-			return current_user_can( $cap ) ? true : new \WP_Error( 'blcb_forbidden', __( 'You are not allowed to view these statistics.', 'bigloop-call-button' ), array( 'status' => rest_authorization_required_code() ) );
+			return current_user_can( $cap ) ? true : new \WP_Error( 'blcb_forbidden', __( 'You are not allowed to view these statistics.', 'bigloop-call-button-contact-bar' ), array( 'status' => rest_authorization_required_code() ) );
 		}
 		return $this->can_manage();
 	}
@@ -172,11 +172,11 @@ final class AnalyticsController extends Controller {
 		$to    = (string) ( $request['to'] ?: $today );
 		$from  = (string) ( $request['from'] ?: StatsReader::shift( $to, 29 ) );
 		if ( ! $this->valid_date( $from ) || ! $this->valid_date( $to ) || $from > $to ) {
-			return new \WP_Error( 'blcb_invalid_range', __( 'Choose a valid date range.', 'bigloop-call-button' ), array( 'status' => 400 ) );
+			return new \WP_Error( 'blcb_invalid_range', __( 'Choose a valid date range.', 'bigloop-call-button-contact-bar' ), array( 'status' => 400 ) );
 		}
 		$days = $this->days_between( $from, $to ) + 1;
 		if ( $days > self::MAX_RANGE ) {
-			return new \WP_Error( 'blcb_invalid_range', __( 'Choose a range of two years or less.', 'bigloop-call-button' ), array( 'status' => 400 ) );
+			return new \WP_Error( 'blcb_invalid_range', __( 'Choose a range of two years or less.', 'bigloop-call-button-contact-bar' ), array( 'status' => 400 ) );
 		}
 
 		// Catch up when WP-Cron has not run (low-traffic sites or DISABLE_WP_CRON), so reads stay fast.

@@ -62,12 +62,15 @@ When **Settings → Analytics → Send click events to Google Analytics** is on 
 |---|---|---|
 | `bigloop_cb/can_manage` | `bool $granted, WP_User $user` | Who may manage widgets and settings. |
 | `bigloop_cb/analytics_cap` | `string $cap` (default `''`) | Capability to view analytics. Empty means the management permission. |
+| `bigloop_cb/menu_styles` | `array{layouts: string[], animations: string[]}` | Menu layouts and animations that can be used. Free provides `stack` and `fold`; known names are `stack`, `sunflower`, `fullscreen` and `fold`, `pop`, `slide`. A saved style that is not available renders as the free one. The widget gets `blcb-layout--{layout}` and `blcb-menuanim--{animation}` classes; only `stack` gets Free's placement CSS. |
+| `bigloop_cb/preview_assets` | `array{css: string[], js: string[]}` | Extra stylesheets and scripts loaded into the builder's live preview. |
+| `bigloop_cb/pro_url` | `string $url` | Where the "Get Pro" buttons go (default https://bigloop.dev/callnowpro-fpl). |
 | `bigloop_cb/widget_visible` | `bool $visible, array $widget` | Hide a widget on the current request (server side). |
 | `bigloop_cb/render_request` | `bool $render` | Disable floating widgets on a request. |
 | `bigloop_cb/frontend_html` | `string $html, array $widgets` | Final footer markup. |
 | `bigloop_cb/frontend_config` | `array { track, ga, obj }` | Front-end runtime config (beacon URL, GA event name, page ID). |
 | `bigloop_cb/custom_url_protocols` | `string[]` | Schemes allowed in "Custom link" actions. |
-| `bigloop_cb/geo_country` | `?string $code, array $server` | Supply the visitor's country from another source. |
+| `bigloop_cb/geo_country` | `?string $code, string $source` | Supply the visitor's country from another source. |
 | `bigloop_cb/track_event` | `array\|false $event` | Change or skip (return `false`) a click before it is stored. |
 | `bigloop_cb/track_rate_limit` | `int` (default 30) | Max clicks recorded per visitor every 10 minutes. |
 | `bigloop_cb/settings_schema` | `array` | Add settings sections. |
@@ -77,6 +80,16 @@ When **Settings → Analytics → Send click events to Google Analytics** is on 
 | `bigloop_cb/donate_url` | `string` (default `https://bigloop.dev/buy-us-coffee/`) | Link in the "buy us a coffee" notice. Return `''` to turn the notice off. |
 | `bigloop_cb/service_providers` | `ServiceProvider[]` | Register additional service providers (used by Pro). |
 | `bigloop_cb/pro_status` | `array` | Edition status shown on the dashboard. |
+| `bigloop_cb/widget_for_render` | `array $widget` | A compiled widget just before its markup is built. Used for translations. |
+| `bigloop_cb/translate_text` | `string $text, string $original, string $name, string $kind` | Widget and action text for the current language, for multilingual plugins other than WPML and Polylang. `$name` is stable, e.g. `Action #12: label`; `$kind` is `line` or `link`. A translated link must still use an allowed protocol, otherwise the original is used. |
+| `bigloop_cb/current_language` | `string $lang` | The language the Language display rule compares against (WPML or Polylang code, otherwise the locale). |
+| `bigloop_cb/languages` | `array<{value, label}>` | Languages offered by the Language display rule. |
+
+### Translations
+
+Bundled translations live in `languages/` (de_DE, es_ES, hi_IN, hy, ja, ru_RU), loaded only when WordPress has no language pack for the locale, so translate.wordpress.org always wins. To rebuild them from the monorepo: `node tools/i18n/build.mjs free` (sources in `languages/src/<locale>.json`, a map of msgid, or `context\u0004msgid`, to the translation). The build refuses translations whose placeholders or HTML tags differ from the English.
+
+Multilingual plugins: with WPML or Polylang active, each widget's button and menu label, each action's label, tooltip, screen-reader label and link are registered in the "Bigloop Call Button & Contact Bar" group and translated when the widget renders.
 
 ## REST API (`/wp-json/bigloop-call-button/v1/`)
 

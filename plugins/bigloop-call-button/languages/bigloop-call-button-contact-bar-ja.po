@@ -1,0 +1,3910 @@
+# Copyright (C) 2026 Bigloop
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Bigloop Call Button & Contact Bar\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bigloop-call-button-contact-bar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: bigloop-call-button-contact-bar\n"
+"Language: ja\n"
+"Language-Team: Japanese\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: assets/src/admin/App.js:115 assets/src/admin/components/ProLock.js:37
+msgid "Available in Pro: see what it adds"
+msgstr "Pro で利用可能：追加機能を見る"
+
+#: assets/src/admin/App.js:121
+msgid "(Pro)"
+msgstr "（Pro）"
+
+#: assets/src/admin/App.js:130 assets/src/admin/components/ProLock.js:22 assets/src/admin/screens/Pro.js:542
+msgid "Pro"
+msgstr "Pro"
+
+#: assets/src/admin/App.js:28 assets/src/admin/screens/Pro.js:196
+msgid "Leads"
+msgstr "リード"
+
+#: assets/src/admin/App.js:29
+msgid "Campaigns"
+msgstr "キャンペーン"
+
+#: assets/src/admin/App.js:91
+msgid "Dismiss notification"
+msgstr "通知を閉じる"
+
+#: assets/src/admin/App.js:99
+msgid "Bigloop Contact sections"
+msgstr "Bigloop Contact のセクション"
+
+#: assets/src/admin/components/ActionEditor.js:108
+msgid "Action created."
+msgstr "アクションを作成しました。"
+
+#: assets/src/admin/components/ActionEditor.js:108
+msgid "Action saved."
+msgstr "アクションを保存しました。"
+
+#: assets/src/admin/components/ActionEditor.js:123
+msgid "New contact action"
+msgstr "新しい連絡アクション"
+
+#: assets/src/admin/components/ActionEditor.js:123
+msgid "What should happen when a visitor taps this action?"
+msgstr "訪問者がこのアクションをタップしたときの動作は？"
+
+#: assets/src/admin/components/ActionEditor.js:123 assets/src/admin/components/ActionEditor.js:182 assets/src/admin/components/IconPicker.js:27 assets/src/admin/components/PresetsModal.js:107 assets/src/admin/screens/Schedules.js:97
+msgid "Close"
+msgstr "閉じる"
+
+#: assets/src/admin/components/ActionEditor.js:158
+msgid "Callback request"
+msgstr "折り返し電話のリクエスト"
+
+#: assets/src/admin/components/ActionEditor.js:16
+msgid "Call, text & email"
+msgstr "電話・SMS・メール"
+
+#: assets/src/admin/components/ActionEditor.js:160
+msgid "Visitors leave their number in a short form and you call them back."
+msgstr "訪問者が短いフォームに電話番号を残し、あなたが折り返し電話します。"
+
+#: assets/src/admin/components/ActionEditor.js:17
+msgid "Messaging apps"
+msgstr "メッセージアプリ"
+
+#. translators: %s: action type
+#: assets/src/admin/components/ActionEditor.js:179
+#, php-format
+msgid "New %s action"
+msgstr "新しい %s アクション"
+
+#: assets/src/admin/components/ActionEditor.js:179
+msgid "Edit action"
+msgstr "アクションを編集"
+
+#: assets/src/admin/components/ActionEditor.js:18
+msgid "Location"
+msgstr "場所"
+
+#: assets/src/admin/components/ActionEditor.js:187
+msgid "Change type"
+msgstr "種類を変更"
+
+#: assets/src/admin/components/ActionEditor.js:19
+msgid "Links & booking"
+msgstr "リンクと予約"
+
+#: assets/src/admin/components/ActionEditor.js:191 assets/src/admin/screens/Actions.js:222 assets/src/admin/screens/Analytics.js:334 assets/src/admin/screens/Schedules.js:101 assets/src/admin/screens/Schedules.js:298 assets/src/admin/screens/Settings.js:236
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: assets/src/admin/components/ActionEditor.js:194
+msgid "Create action"
+msgstr "アクションを作成"
+
+#: assets/src/admin/components/ActionEditor.js:194
+msgid "Save action"
+msgstr "アクションを保存"
+
+#: assets/src/admin/components/ActionEditor.js:207
+msgid "Destination"
+msgstr "リンク先"
+
+#: assets/src/admin/components/ActionEditor.js:228
+msgid "Link visitors will open"
+msgstr "訪問者が開くリンク"
+
+#: assets/src/admin/components/ActionEditor.js:234
+msgid "Test"
+msgstr "テスト"
+
+#: assets/src/admin/components/ActionEditor.js:235 assets/src/admin/screens/Help.js:19 assets/src/admin/screens/Help.js:34 assets/src/admin/screens/Overview.js:231 assets/src/admin/screens/Overview.js:237 assets/src/admin/screens/Pro.js:51
+msgid "(opens in a new tab)"
+msgstr "（新しいタブで開きます）"
+
+#: assets/src/admin/components/ActionEditor.js:240
+msgid "Fill in the required fields to see the link."
+msgstr "リンクを表示するには必須項目を入力してください。"
+
+#: assets/src/admin/components/ActionEditor.js:244
+msgid "Text"
+msgstr "テキスト"
+
+#: assets/src/admin/components/ActionEditor.js:245
+msgid "Button label"
+msgstr "ボタンのラベル"
+
+#: assets/src/admin/components/ActionEditor.js:245
+msgid "Shown next to the icon in menus and contact bars."
+msgstr "メニューと連絡バーでアイコンの横に表示されます。"
+
+#: assets/src/admin/components/ActionEditor.js:246
+msgid "Tooltip (optional)"
+msgstr "ツールチップ（任意）"
+
+#: assets/src/admin/components/ActionEditor.js:246
+msgid "Appears on hover on desktop, e.g. \"Mon–Fri, 9am–5pm\"."
+msgstr "デスクトップでホバーすると表示されます（例：\"月〜金 9:00〜17:00\"）。"
+
+#: assets/src/admin/components/ActionEditor.js:247
+msgid "Screen reader label (optional)"
+msgstr "スクリーンリーダー用ラベル（任意）"
+
+#: assets/src/admin/components/ActionEditor.js:247
+msgid "Read aloud instead of the label, e.g. \"Call our office on 555 123 4567\"."
+msgstr "ラベルの代わりに読み上げられます（例：\"オフィス 555 123 4567 に電話する\"）。"
+
+#: assets/src/admin/components/ActionEditor.js:248
+msgid "Internal name"
+msgstr "内部名"
+
+#: assets/src/admin/components/ActionEditor.js:248
+msgid "Only shown in the dashboard, to tell similar actions apart."
+msgstr "ダッシュボードにのみ表示され、似たアクションを見分けるために使います。"
+
+#: assets/src/admin/components/ActionEditor.js:252
+msgid "Look"
+msgstr "見た目"
+
+#: assets/src/admin/components/ActionEditor.js:260 assets/src/admin/screens/WidgetEditor.js:658
+msgid "Icon"
+msgstr "アイコン"
+
+#: assets/src/admin/components/ActionEditor.js:262
+msgid "Default icon"
+msgstr "デフォルトのアイコン"
+
+#: assets/src/admin/components/ActionEditor.js:266
+msgid "Background colour"
+msgstr "背景色"
+
+#: assets/src/admin/components/ActionEditor.js:266 assets/src/admin/components/ActionEditor.js:267 assets/src/admin/screens/WidgetEditor.js:270
+msgid "Reset"
+msgstr "リセット"
+
+#: assets/src/admin/components/ActionEditor.js:267 assets/src/admin/screens/WidgetEditor.js:536
+msgid "Icon & text colour"
+msgstr "アイコンと文字の色"
+
+#: assets/src/admin/components/ActionEditor.js:269
+msgid "Open in a new tab"
+msgstr "新しいタブで開く"
+
+#: assets/src/admin/components/ActionEditor.js:270
+msgid "Phone, SMS and email links always open in the visitor's app."
+msgstr "電話・SMS・メールのリンクは常に訪問者のアプリで開きます。"
+
+#: assets/src/admin/components/ActionEditor.js:274
+msgid "Default (yes)"
+msgstr "デフォルト（はい）"
+
+#: assets/src/admin/components/ActionEditor.js:274
+msgid "Default (no)"
+msgstr "デフォルト（いいえ）"
+
+#: assets/src/admin/components/ActionEditor.js:275
+msgid "Yes"
+msgstr "はい"
+
+#: assets/src/admin/components/ActionEditor.js:276
+msgid "No"
+msgstr "いいえ"
+
+#: assets/src/admin/components/ActionEditor.js:279 assets/src/admin/screens/Overview.js:151 assets/src/admin/screens/WidgetEditor.js:306 assets/src/admin/screens/Widgets.js:176
+msgid "Enabled"
+msgstr "有効"
+
+#: assets/src/admin/components/ActionEditor.js:279
+msgid "Disabled actions are hidden from every widget."
+msgstr "無効にしたアクションはすべてのウィジェットで非表示になります。"
+
+#: assets/src/admin/components/AnchorPicker.js:18
+msgid "Top left"
+msgstr "左上"
+
+#: assets/src/admin/components/AnchorPicker.js:19
+msgid "Top right"
+msgstr "右上"
+
+#: assets/src/admin/components/AnchorPicker.js:20
+msgid "Middle left"
+msgstr "左中央"
+
+#: assets/src/admin/components/AnchorPicker.js:21
+msgid "Middle right"
+msgstr "右中央"
+
+#: assets/src/admin/components/AnchorPicker.js:22
+msgid "Bottom left"
+msgstr "左下"
+
+#: assets/src/admin/components/AnchorPicker.js:23
+msgid "Bottom centre"
+msgstr "中央下"
+
+#: assets/src/admin/components/AnchorPicker.js:24
+msgid "Bottom right"
+msgstr "右下"
+
+#: assets/src/admin/components/IconPicker.js:24
+msgid "All"
+msgstr "すべて"
+
+#: assets/src/admin/components/IconPicker.js:27
+msgid "Choose an icon"
+msgstr "アイコンを選択"
+
+#: assets/src/admin/components/IconPicker.js:33
+msgid "Search icons…"
+msgstr "アイコンを検索…"
+
+#: assets/src/admin/components/IconPicker.js:34
+msgid "Search icons"
+msgstr "アイコンを検索"
+
+#: assets/src/admin/components/IconPicker.js:47
+msgid "Use default icon"
+msgstr "デフォルトのアイコンを使用"
+
+#: assets/src/admin/components/IconPicker.js:51
+msgid "Categories"
+msgstr "カテゴリー"
+
+#: assets/src/admin/components/IconPicker.js:58 assets/src/admin/screens/WidgetEditor.js:249
+msgid "Icons"
+msgstr "アイコン"
+
+#: assets/src/admin/components/IconPicker.js:79
+msgid "No icons match your search."
+msgstr "検索に一致するアイコンはありません。"
+
+#: assets/src/admin/components/MultiPicker.js:103
+msgid "Type to search…"
+msgstr "入力して検索…"
+
+#: assets/src/admin/components/MultiPicker.js:103
+msgid "No matches"
+msgstr "一致なし"
+
+#: assets/src/admin/components/MultiPicker.js:65
+msgid "Selected"
+msgstr "選択済み"
+
+#. translators: %s: item
+#: assets/src/admin/components/MultiPicker.js:69
+#, php-format
+msgid "Remove %s"
+msgstr "%s を削除"
+
+#: assets/src/admin/components/MultiPicker.js:82
+msgid "Search…"
+msgstr "検索…"
+
+#: assets/src/admin/components/PluginNotice.js:23
+msgid "Review request"
+msgstr "レビューのお願い"
+
+#: assets/src/admin/components/PluginNotice.js:23
+msgid "Support the plugin"
+msgstr "プラグインを応援"
+
+#. translators: %s: number of clicks
+#: assets/src/admin/components/PluginNotice.js:30
+#, php-format
+msgid "Your contact buttons have been used %s times."
+msgstr "あなたの連絡ボタンは %s 回使われました。"
+
+#: assets/src/admin/components/PluginNotice.js:31
+msgid "Enjoying Bigloop Contact?"
+msgstr "Bigloop Contact を気に入っていただけましたか？"
+
+#: assets/src/admin/components/PluginNotice.js:35
+msgid "If the plugin helps your business, a short review on WordPress.org helps others find it. It only takes a minute."
+msgstr "このプラグインがお役に立っているなら、WordPress.org での短いレビューが他の方の目に留まる助けになります。1 分で済みます。"
+
+#: assets/src/admin/components/PluginNotice.js:36
+msgid "The free version is built and maintained by a small team. If it saves you time, you can buy us a coffee."
+msgstr "無料版は小さなチームが開発・保守しています。時間の節約になったら、コーヒーをごちそうしていただけると嬉しいです。"
+
+#: assets/src/admin/components/PluginNotice.js:41 assets/src/admin/screens/Help.js:33
+msgid "Leave a review"
+msgstr "レビューを書く"
+
+#: assets/src/admin/components/PluginNotice.js:41
+msgid "Buy us a coffee"
+msgstr "コーヒーをごちそうする"
+
+#: assets/src/admin/components/PluginNotice.js:44
+msgid "Maybe later"
+msgstr "また後で"
+
+#: assets/src/admin/components/PluginNotice.js:46 assets/src/admin/components/PluginNotice.js:46
+msgid "Don't show this again"
+msgstr "今後表示しない"
+
+#: assets/src/admin/components/PresetsModal.js:100
+msgid "Preset deleted."
+msgstr "プリセットを削除しました。"
+
+#: assets/src/admin/components/PresetsModal.js:104
+msgid "Built-in presets"
+msgstr "組み込みプリセット"
+
+#: assets/src/admin/components/PresetsModal.js:104
+msgid "Your presets"
+msgstr "あなたのプリセット"
+
+#: assets/src/admin/components/PresetsModal.js:107
+msgid "Apply a ready-made style, then fine-tune anything. Presets change colours, shape, type and effects, never your actions or positions."
+msgstr "既成のスタイルを適用してから、細かく調整できます。プリセットが変えるのは色・形・文字・エフェクトだけで、アクションや位置は変わりません。"
+
+#: assets/src/admin/components/PresetsModal.js:114
+msgid "Save the current widget style below to reuse it on other widgets."
+msgstr "現在のウィジェットのスタイルを下で保存すると、ほかのウィジェットでも使えます。"
+
+#. translators: %s: preset name
+#: assets/src/admin/components/PresetsModal.js:131
+#, php-format
+msgid "\"%s\" applied. Remember to save the widget."
+msgstr "\"%s\" を適用しました。ウィジェットの保存をお忘れなく。"
+
+#: assets/src/admin/components/PresetsModal.js:135
+msgid "Apply"
+msgstr "適用"
+
+#. translators: %s: preset name
+#: assets/src/admin/components/PresetsModal.js:137 assets/src/admin/screens/Actions.js:193 assets/src/admin/screens/Schedules.js:281 assets/src/admin/screens/Widgets.js:294
+#, php-format
+msgid "Duplicate %s"
+msgstr "%s を複製"
+
+#. translators: %s: preset name
+#: assets/src/admin/components/PresetsModal.js:138 assets/src/admin/screens/Actions.js:196 assets/src/admin/screens/Schedules.js:284 assets/src/admin/screens/Widgets.js:297
+#, php-format
+msgid "Delete %s"
+msgstr "%s を削除"
+
+#: assets/src/admin/components/PresetsModal.js:140
+msgid "Built-in"
+msgstr "組み込み"
+
+#: assets/src/admin/components/PresetsModal.js:148
+msgid "Save this widget's current style as a preset"
+msgstr "このウィジェットの現在のスタイルをプリセットとして保存"
+
+#: assets/src/admin/components/PresetsModal.js:148
+msgid "Preset name"
+msgstr "プリセット名"
+
+#: assets/src/admin/components/PresetsModal.js:150
+msgid "Save preset"
+msgstr "プリセットを保存"
+
+#: assets/src/admin/components/PresetsModal.js:76
+msgid "Preset saved."
+msgstr "プリセットを保存しました。"
+
+#: assets/src/admin/components/PresetsModal.js:92
+msgid "Preset duplicated."
+msgstr "プリセットを複製しました。"
+
+#: assets/src/admin/components/PreviewPanel.js:14 assets/src/admin/lib/labels.js:27 assets/src/admin/screens/Analytics.js:266 assets/src/admin/screens/WidgetEditor.js:751 assets/src/admin/screens/WidgetEditor.js:844 assets/src/admin/screens/Widgets.js:44
+msgid "Desktop"
+msgstr "デスクトップ"
+
+#: assets/src/admin/components/PreviewPanel.js:15 assets/src/admin/lib/labels.js:28 assets/src/admin/screens/Analytics.js:265 assets/src/admin/screens/WidgetEditor.js:752 assets/src/admin/screens/WidgetEditor.js:845 assets/src/admin/screens/Widgets.js:45
+msgid "Tablet"
+msgstr "タブレット"
+
+#: assets/src/admin/components/PreviewPanel.js:151
+msgid "Preview device"
+msgstr "プレビューするデバイス"
+
+#: assets/src/admin/components/PreviewPanel.js:16 assets/src/admin/lib/labels.js:29 assets/src/admin/screens/Analytics.js:264 assets/src/admin/screens/WidgetEditor.js:753 assets/src/admin/screens/WidgetEditor.js:846 assets/src/admin/screens/Widgets.js:46
+msgid "Mobile"
+msgstr "モバイル"
+
+#: assets/src/admin/components/PreviewPanel.js:161 assets/src/admin/components/PreviewPanel.js:163
+msgid "Show the menu open"
+msgstr "メニューを開いた状態で表示"
+
+#: assets/src/admin/components/PreviewPanel.js:166
+msgid "Dark background"
+msgstr "暗い背景"
+
+#: assets/src/admin/components/PreviewPanel.js:166
+msgid "Light background"
+msgstr "明るい背景"
+
+#: assets/src/admin/components/PreviewPanel.js:168
+msgid "Toggle background"
+msgstr "背景を切り替え"
+
+#: assets/src/admin/components/PreviewPanel.js:170 assets/src/admin/components/PreviewPanel.js:172
+msgid "Replay entrance animation"
+msgstr "表示アニメーションを再生"
+
+#: assets/src/admin/components/PreviewPanel.js:175
+msgid "Preview"
+msgstr "プレビュー"
+
+#. translators: %s: device
+#: assets/src/admin/components/PreviewPanel.js:180
+#, php-format
+msgid "Widget preview (%s)"
+msgstr "ウィジェットのプレビュー（%s）"
+
+#: assets/src/admin/components/PreviewPanel.js:187
+msgid "Add at least one enabled action to see the widget."
+msgstr "ウィジェットを表示するには、有効なアクションを 1 つ以上追加してください。"
+
+#: assets/src/admin/components/PreviewPanel.js:191
+msgid "Updating preview"
+msgstr "プレビューを更新中"
+
+#. translators: 1: device, 2: width
+#: assets/src/admin/components/PreviewPanel.js:196
+#, php-format
+msgid "%1$s · %2$dpx wide · Links are disabled in the preview."
+msgstr "%1$s · 幅 %2$dpx · プレビューではリンクは無効です。"
+
+#. translators: %s: link
+#: assets/src/admin/components/PreviewPanel.js:92
+#, php-format
+msgid "Preview only: this would open %s"
+msgstr "プレビューのみ：%s が開きます"
+
+#: assets/src/admin/components/ProLock.js:79 assets/src/admin/screens/Overview.js:214 assets/src/admin/screens/WidgetEditor.js:987
+msgid "See what Pro adds"
+msgstr "Pro の追加機能を見る"
+
+#: assets/src/admin/components/Responsive.js:32
+msgid "Customised for this device"
+msgstr "このデバイス用にカスタマイズ済み"
+
+#. translators: 1: value, 2: unit
+#: assets/src/admin/components/Responsive.js:43
+#, php-format
+msgid "Inherits %1$s%2$s from the larger screen. Type to override."
+msgstr "大きい画面の %1$s%2$s を引き継ぎます。入力すると上書きできます。"
+
+#: assets/src/admin/components/Responsive.js:49
+msgid "Use larger-screen value"
+msgstr "大きい画面の値を使う"
+
+#: assets/src/admin/components/RuleBuilder.js:102
+msgid "Search terms…"
+msgstr "タームを検索…"
+
+#: assets/src/admin/components/RuleBuilder.js:114
+msgid "Parameter"
+msgstr "パラメーター"
+
+#: assets/src/admin/components/RuleBuilder.js:115
+msgid "Value"
+msgstr "値"
+
+#: assets/src/admin/components/RuleBuilder.js:142
+msgid "Loading conditions…"
+msgstr "条件を読み込み中…"
+
+#: assets/src/admin/components/RuleBuilder.js:157
+msgid "Shown on every page of your site."
+msgstr "サイトのすべてのページに表示されます。"
+
+#: assets/src/admin/components/RuleBuilder.js:160
+msgid "Show this widget when"
+msgstr "このウィジェットを表示する条件："
+
+#: assets/src/admin/components/RuleBuilder.js:164
+msgid "all conditions match"
+msgstr "すべての条件に一致"
+
+#: assets/src/admin/components/RuleBuilder.js:165
+msgid "any condition matches"
+msgstr "いずれかの条件に一致"
+
+#: assets/src/admin/components/RuleBuilder.js:175
+msgid "or"
+msgstr "または"
+
+#: assets/src/admin/components/RuleBuilder.js:175
+msgid "and"
+msgstr "かつ"
+
+#. translators: %d: rule number
+#: assets/src/admin/components/RuleBuilder.js:180
+#, php-format
+msgid "Condition %d"
+msgstr "条件 %d"
+
+#: assets/src/admin/components/RuleBuilder.js:193
+msgid "unavailable"
+msgstr "利用不可"
+
+#: assets/src/admin/components/RuleBuilder.js:200
+msgid "Operator"
+msgstr "演算子"
+
+#. translators: %d: rule number
+#: assets/src/admin/components/RuleBuilder.js:208
+#, php-format
+msgid "Remove condition %d"
+msgstr "条件 %d を削除"
+
+#: assets/src/admin/components/RuleBuilder.js:214
+msgid "This condition is not available on this site."
+msgstr "この条件はこのサイトでは使用できません。"
+
+#: assets/src/admin/components/RuleBuilder.js:223
+msgid "Add condition"
+msgstr "条件を追加"
+
+#: assets/src/admin/components/RuleBuilder.js:223
+msgid "Only show on certain pages…"
+msgstr "特定のページにのみ表示…"
+
+#: assets/src/admin/components/RuleBuilder.js:28
+msgid "Front page"
+msgstr "フロントページ"
+
+#: assets/src/admin/components/RuleBuilder.js:29
+msgid "Blog / posts page"
+msgstr "ブログ / 投稿ページ"
+
+#: assets/src/admin/components/RuleBuilder.js:30
+msgid "Search results"
+msgstr "検索結果"
+
+#: assets/src/admin/components/RuleBuilder.js:31
+msgid "404 not found"
+msgstr "404 ページ未検出"
+
+#: assets/src/admin/components/RuleBuilder.js:32
+msgid "Any archive"
+msgstr "すべてのアーカイブ"
+
+#: assets/src/admin/components/RuleBuilder.js:33
+msgid "logged in"
+msgstr "ログイン中"
+
+#: assets/src/admin/components/RuleBuilder.js:34
+msgid "logged out"
+msgstr "ログアウト中"
+
+#: assets/src/admin/components/RuleBuilder.js:35
+msgid "Shop"
+msgstr "ショップ"
+
+#: assets/src/admin/components/RuleBuilder.js:36
+msgid "Any product page"
+msgstr "すべての商品ページ"
+
+#: assets/src/admin/components/RuleBuilder.js:37
+msgid "Cart"
+msgstr "カート"
+
+#: assets/src/admin/components/RuleBuilder.js:38
+msgid "Checkout"
+msgstr "購入手続き"
+
+#: assets/src/admin/components/RuleBuilder.js:39
+msgid "My account"
+msgstr "マイアカウント"
+
+#: assets/src/admin/components/RuleBuilder.js:67
+msgid "Search by title…"
+msgstr "タイトルで検索…"
+
+#: assets/src/admin/components/RuleBuilder.js:74
+msgid "Choose post types…"
+msgstr "投稿タイプを選択…"
+
+#: assets/src/admin/components/RuleBuilder.js:77
+msgid "Choose languages…"
+msgstr "言語を選択…"
+
+#: assets/src/admin/components/RuleBuilder.js:80
+msgid "Search countries…"
+msgstr "国を検索…"
+
+#: assets/src/admin/components/RuleBuilder.js:88
+msgid "Taxonomy"
+msgstr "タクソノミー"
+
+#: assets/src/admin/components/RuleBuilder.js:89
+msgid "Choose…"
+msgstr "選択…"
+
+#: assets/src/admin/lib/labels.js:19
+msgid "Custom action"
+msgstr "カスタムアクション"
+
+#: assets/src/admin/lib/labels.js:30
+msgid "Unknown device"
+msgstr "不明なデバイス"
+
+#: assets/src/admin/screens/Actions.js:103
+msgid "Your reusable contact actions. Add them to any widget; edit an action once and every widget using it updates."
+msgstr "再利用できる連絡アクションです。どのウィジェットにも追加でき、アクションを一度編集すると、それを使うすべてのウィジェットが更新されます。"
+
+#: assets/src/admin/screens/Actions.js:106
+msgid "New action"
+msgstr "新しいアクション"
+
+#: assets/src/admin/screens/Actions.js:112
+msgid "Actions could not be loaded."
+msgstr "アクションを読み込めませんでした。"
+
+#: assets/src/admin/screens/Actions.js:112 assets/src/admin/screens/Analytics.js:232 assets/src/admin/screens/Overview.js:65 assets/src/admin/screens/Schedules.js:243 assets/src/admin/screens/Settings.js:77 assets/src/admin/screens/WidgetEditor.js:211
+msgid "Try again"
+msgstr "再試行"
+
+#: assets/src/admin/screens/Actions.js:122
+msgid "Search actions"
+msgstr "アクションを検索"
+
+#: assets/src/admin/screens/Actions.js:123
+msgid "Search actions…"
+msgstr "アクションを検索…"
+
+#: assets/src/admin/screens/Actions.js:126 assets/src/admin/screens/Widgets.js:164
+msgid "Filter by type"
+msgstr "種類で絞り込み"
+
+#: assets/src/admin/screens/Actions.js:128 assets/src/admin/screens/Widgets.js:166
+msgid "All types"
+msgstr "すべての種類"
+
+#. translators: %d: number of actions
+#: assets/src/admin/screens/Actions.js:137
+#, php-format
+msgid "%d action"
+msgid_plural "%d actions"
+msgstr[0] "%d 件のアクション"
+
+#: assets/src/admin/screens/Actions.js:153
+msgid "No contact actions yet"
+msgstr "連絡アクションはまだありません"
+
+#: assets/src/admin/screens/Actions.js:156
+msgid "Create your first action"
+msgstr "最初のアクションを作成"
+
+#: assets/src/admin/screens/Actions.js:160
+msgid "An action is one way to reach you: a phone number, a WhatsApp chat, an email address, your location or a booking link."
+msgstr "アクションとは、あなたへの連絡手段のことです。電話番号、WhatsApp チャット、メールアドレス、所在地、予約リンクなどです。"
+
+#: assets/src/admin/screens/Actions.js:175
+msgid "Needs attention"
+msgstr "要確認"
+
+#. translators: %d: number of widgets
+#: assets/src/admin/screens/Actions.js:180
+#, php-format
+msgid "Used in %d widget"
+msgid_plural "Used in %d widgets"
+msgstr[0] "%d 個のウィジェットで使用中"
+
+#: assets/src/admin/screens/Actions.js:181 assets/src/admin/screens/Schedules.js:274
+msgid "Not used yet"
+msgstr "まだ使われていません"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/Actions.js:184 assets/src/admin/screens/Widgets.js:270
+#, php-format
+msgid "Enable %s"
+msgstr "%s を有効化"
+
+#: assets/src/admin/screens/Actions.js:189 assets/src/admin/screens/Schedules.js:277 assets/src/admin/screens/Widgets.js:287
+msgid "Edit"
+msgstr "編集"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/Actions.js:190 assets/src/admin/screens/Schedules.js:278 assets/src/admin/screens/Widgets.js:288
+#, php-format
+msgid "Edit %s"
+msgstr "%s を編集"
+
+#: assets/src/admin/screens/Actions.js:192 assets/src/admin/screens/Schedules.js:280 assets/src/admin/screens/Widgets.js:293
+msgid "Duplicate"
+msgstr "複製"
+
+#: assets/src/admin/screens/Actions.js:195 assets/src/admin/screens/Schedules.js:283 assets/src/admin/screens/Widgets.js:296
+msgid "Delete"
+msgstr "削除"
+
+#: assets/src/admin/screens/Actions.js:201
+msgid "No actions match your filters."
+msgstr "絞り込み条件に一致するアクションはありません。"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/Actions.js:210 assets/src/admin/screens/Schedules.js:295 assets/src/admin/screens/Widgets.js:334
+#, php-format
+msgid "Delete \"%s\"?"
+msgstr "\"%s\" を削除しますか？"
+
+#. translators: 1: number of widgets, 2: widget names
+#: assets/src/admin/screens/Actions.js:215
+#, php-format
+msgid "It will be removed from %1$d widget: %2$s. This cannot be undone."
+msgid_plural "It will be removed from %1$d widgets: %2$s. This cannot be undone."
+msgstr[0] "%1$d 個のウィジェット（%2$s）から削除されます。この操作は元に戻せません。"
+
+#: assets/src/admin/screens/Actions.js:219 assets/src/admin/screens/Schedules.js:296
+msgid "This cannot be undone."
+msgstr "この操作は元に戻せません。"
+
+#: assets/src/admin/screens/Actions.js:221
+msgid "Delete action"
+msgstr "アクションを削除"
+
+#: assets/src/admin/screens/Actions.js:68
+msgid "Action enabled."
+msgstr "アクションを有効にしました。"
+
+#: assets/src/admin/screens/Actions.js:68
+msgid "Action disabled. It is hidden from all widgets."
+msgstr "アクションを無効にしました。すべてのウィジェットで非表示になります。"
+
+#: assets/src/admin/screens/Actions.js:77
+msgid "Action duplicated."
+msgstr "アクションを複製しました。"
+
+#: assets/src/admin/screens/Actions.js:87
+msgid "Action deleted."
+msgstr "アクションを削除しました。"
+
+#. translators: 1: date or week, 2: number of clicks
+#: assets/src/admin/screens/Analytics.js:115
+#, php-format
+msgid "%1$s: %2$s click"
+msgid_plural "%1$s: %2$s clicks"
+msgstr[0] "%1$s：%2$s クリック"
+
+#: assets/src/admin/screens/Analytics.js:118
+msgid "Show as a table"
+msgstr "表で表示"
+
+#: assets/src/admin/screens/Analytics.js:122
+msgid "Day"
+msgstr "日"
+
+#: assets/src/admin/screens/Analytics.js:122
+msgid "Week"
+msgstr "週"
+
+#: assets/src/admin/screens/Analytics.js:123 assets/src/admin/screens/Analytics.js:238 assets/src/admin/screens/Widgets.js:229
+msgid "Clicks"
+msgstr "クリック数"
+
+#: assets/src/admin/screens/Analytics.js:196
+msgid "No clicks in the previous period"
+msgstr "前の期間のクリックはありません"
+
+#. translators: 1: percentage change with sign, 2: number of days
+#: assets/src/admin/screens/Analytics.js:200
+#, php-format
+msgid "%1$s vs the previous %2$d days"
+msgstr "前の %2$d 日間と比べて %1$s"
+
+#: assets/src/admin/screens/Analytics.js:211
+msgid "How visitors use your contact buttons. Statistics are stored on your own site, without cookies or personal data."
+msgstr "訪問者が連絡ボタンをどのように使っているかを表示します。統計は Cookie や個人データなしで、あなたのサイトに保存されます。"
+
+#: assets/src/admin/screens/Analytics.js:215
+msgid "Period"
+msgstr "期間"
+
+#: assets/src/admin/screens/Analytics.js:219
+msgid "12 months"
+msgstr "12 か月"
+
+#. translators: %d: number of days
+#: assets/src/admin/screens/Analytics.js:219
+#, php-format
+msgid "%d days"
+msgstr "%d 日間"
+
+#: assets/src/admin/screens/Analytics.js:221
+msgid "Refresh"
+msgstr "更新"
+
+#: assets/src/admin/screens/Analytics.js:227
+msgid "Click tracking is turned off"
+msgstr "クリックの記録はオフになっています"
+
+#: assets/src/admin/screens/Analytics.js:227
+msgid "Open settings"
+msgstr "設定を開く"
+
+#: assets/src/admin/screens/Analytics.js:228
+msgid "New clicks are not being recorded. Earlier statistics are still shown below."
+msgstr "新しいクリックは記録されていません。これまでの統計は下に表示されます。"
+
+#: assets/src/admin/screens/Analytics.js:239
+msgid "Daily average"
+msgstr "1 日平均"
+
+#. translators: %d: number of days
+#: assets/src/admin/screens/Analytics.js:239
+#, php-format
+msgid "Over %d days"
+msgstr "%d 日間"
+
+#: assets/src/admin/screens/Analytics.js:240
+msgid "Most used action"
+msgstr "最もよく使われたアクション"
+
+#. translators: %s: number
+#: assets/src/admin/screens/Analytics.js:240
+#, php-format
+msgid "%s clicks"
+msgstr "%s クリック"
+
+#: assets/src/admin/screens/Analytics.js:240 assets/src/admin/screens/Overview.js:114
+msgid "No clicks yet"
+msgstr "まだクリックはありません"
+
+#: assets/src/admin/screens/Analytics.js:241
+msgid "From mobile"
+msgstr "モバイルから"
+
+#: assets/src/admin/screens/Analytics.js:241
+msgid "Share of clicks on phones"
+msgstr "スマートフォンからのクリックの割合"
+
+#: assets/src/admin/screens/Analytics.js:244
+msgid "Clicks over time"
+msgstr "クリック数の推移"
+
+#. translators: %s: timezone
+#: assets/src/admin/screens/Analytics.js:244
+#, php-format
+msgid "Days follow your site timezone (%s)."
+msgstr "日付はサイトのタイムゾーン（%s）に従います。"
+
+#: assets/src/admin/screens/Analytics.js:247
+msgid "No clicks in this period"
+msgstr "この期間のクリックはありません"
+
+#: assets/src/admin/screens/Analytics.js:248
+msgid "Clicks appear here as soon as visitors use your contact buttons. Your own clicks are not counted while you are logged in as an administrator."
+msgstr "訪問者が連絡ボタンを使うとすぐにここに表示されます。管理者としてログインしている間の自分のクリックはカウントされません。"
+
+#: assets/src/admin/screens/Analytics.js:256
+msgid "By action type"
+msgstr "アクションの種類別"
+
+#: assets/src/admin/screens/Analytics.js:259
+msgid "By device"
+msgstr "デバイス別"
+
+#: assets/src/admin/screens/Analytics.js:270
+msgid "By widget"
+msgstr "ウィジェット別"
+
+#. translators: %d: id
+#: assets/src/admin/screens/Analytics.js:271
+#, php-format
+msgid "Deleted widget #%d"
+msgstr "削除されたウィジェット #%d"
+
+#: assets/src/admin/screens/Analytics.js:273
+msgid "Top actions"
+msgstr "上位のアクション"
+
+#. translators: %d: id
+#: assets/src/admin/screens/Analytics.js:274
+#, php-format
+msgid "Deleted action #%d"
+msgstr "削除されたアクション #%d"
+
+#: assets/src/admin/screens/Analytics.js:277
+msgid "Top pages"
+msgstr "上位のページ"
+
+#. translators: %s: date
+#: assets/src/admin/screens/Analytics.js:278
+#, php-format
+msgid "Page details are kept for the retention period, so this list covers clicks since %s."
+msgstr "ページの詳細は保持期間中のみ保存されるため、この一覧は %s 以降のクリックを対象としています。"
+
+#. translators: %d: id
+#: assets/src/admin/screens/Analytics.js:286
+#, php-format
+msgid "Page #%d"
+msgstr "ページ #%d"
+
+#. translators: %d: id
+#: assets/src/admin/screens/Analytics.js:289
+#, php-format
+msgid "Deleted page #%d"
+msgstr "削除されたページ #%d"
+
+#: assets/src/admin/screens/Analytics.js:296
+msgid "Clicks on archive pages and the home page of a blog are not linked to a page."
+msgstr "アーカイブページやブログのホームページでのクリックは、ページに関連付けられません。"
+
+#: assets/src/admin/screens/Analytics.js:305
+msgid "Where your calls come from"
+msgstr "電話はどこから来ているか"
+
+#: assets/src/admin/screens/Analytics.js:306
+msgid "See which campaigns, search engines, social networks and websites bring the visitors who call, message and request callbacks."
+msgstr "電話・メッセージ・折り返しリクエストをする訪問者が、どのキャンペーン、検索エンジン、SNS、ウェブサイトから来ているかがわかります。"
+
+#: assets/src/admin/screens/Analytics.js:322
+msgid "Each click stores the widget, the action, the device type (desktop, tablet or mobile), the page and the time. No IP addresses, cookies, browser details or personal data are stored, so no consent banner is needed for these statistics."
+msgstr "各クリックでは、ウィジェット、アクション、デバイスの種類（デスクトップ・タブレット・モバイル）、ページ、時刻を保存します。IP アドレス、Cookie、ブラウザ情報、個人データは保存しないため、この統計に同意バナーは必要ありません。"
+
+#: assets/src/admin/screens/Analytics.js:324
+msgid "Delete all statistics"
+msgstr "すべての統計を削除"
+
+#: assets/src/admin/screens/Analytics.js:331
+msgid "Delete all statistics?"
+msgstr "すべての統計を削除しますか？"
+
+#: assets/src/admin/screens/Analytics.js:332
+msgid "All recorded clicks will be permanently deleted. Widgets and settings are not affected."
+msgstr "記録されたすべてのクリックが完全に削除されます。ウィジェットと設定には影響しません。"
+
+#: assets/src/admin/screens/Analytics.js:333
+msgid "Delete statistics"
+msgstr "統計を削除"
+
+#: assets/src/admin/screens/Analytics.js:341
+msgid "Statistics deleted."
+msgstr "統計を削除しました。"
+
+#. translators: 1: first day, 2: last day
+#: assets/src/admin/screens/Analytics.js:53
+#, php-format
+msgid "%1$s – %2$s"
+msgstr "%1$s～%2$s"
+
+#: assets/src/admin/screens/Analytics.js:86
+msgid "Clicks over time. The table below lists the same numbers."
+msgstr "クリック数の推移。下の表にも同じ数値があります。"
+
+#: assets/src/admin/screens/Help.js:11
+msgid "Answers, support and developer resources."
+msgstr "よくある質問、サポート、開発者向けリソース。"
+
+#: assets/src/admin/screens/Help.js:14
+msgid "Get support"
+msgstr "サポートを受ける"
+
+#: assets/src/admin/screens/Help.js:15
+msgid "Questions or problems? Ask in the support forum. Please include your WordPress and PHP versions from the Overview → System card."
+msgstr "質問や問題がありますか？サポートフォーラムでお尋ねください。概要 → システムのカードにある WordPress と PHP のバージョンを添えてください。"
+
+#: assets/src/admin/screens/Help.js:18
+msgid "Open the support forum"
+msgstr "サポートフォーラムを開く"
+
+#: assets/src/admin/screens/Help.js:23
+msgid "Your privacy"
+msgstr "プライバシー"
+
+#: assets/src/admin/screens/Help.js:24
+msgid "This plugin makes no requests to external servers, sends nothing to Bigloop, and sets no cookies. Statistics are stored in your own database."
+msgstr "このプラグインは外部サーバーへのリクエストを行わず、Bigloop に何も送信せず、Cookie も設定しません。統計はあなたのデータベースに保存されます。"
+
+#: assets/src/admin/screens/Help.js:26
+msgid "No account required"
+msgstr "アカウント不要"
+
+#: assets/src/admin/screens/Help.js:29
+msgid "Enjoying the plugin?"
+msgstr "プラグインを気に入っていただけましたか？"
+
+#: assets/src/admin/screens/Help.js:30
+msgid "An honest review on WordPress.org helps other site owners find the plugin and helps us improve it."
+msgstr "WordPress.org での率直なレビューは、ほかのサイト運営者がプラグインを見つける助けになり、私たちの改善にも役立ちます。"
+
+#: assets/src/admin/screens/Help.js:40
+msgid "For developers"
+msgstr "開発者向け"
+
+#: assets/src/admin/screens/Help.js:40
+msgid "Extend the plugin through its versioned public API. Avoid calling internal classes directly."
+msgstr "バージョン管理された公開 API でプラグインを拡張してください。内部クラスを直接呼び出さないでください。"
+
+#: assets/src/admin/screens/Help.js:53
+msgid "Public API version:"
+msgstr "公開 API のバージョン："
+
+#: assets/src/admin/screens/Help.js:53
+msgid "REST namespace:"
+msgstr "REST 名前空間："
+
+#: assets/src/admin/screens/Help.js:56
+msgid "Your own scripts can listen for the \"bigloop:contact-click\" event on document. All hooks, filters and REST routes are listed in docs/developers.md inside the plugin folder."
+msgstr "独自のスクリプトから document 上の \"bigloop:contact-click\" イベントを監視できます。すべてのフック、フィルター、REST ルートはプラグインフォルダー内の docs/developers.md に記載されています。"
+
+#: assets/src/admin/screens/Overview.js:102
+msgid "Total clicks"
+msgstr "総クリック数"
+
+#. translators: %s: number of clicks
+#: assets/src/admin/screens/Overview.js:104
+#, php-format
+msgid "%s in the last 30 days"
+msgstr "過去 30 日間で %s"
+
+#: assets/src/admin/screens/Overview.js:112
+msgid "Most popular action"
+msgstr "最も人気のアクション"
+
+#. translators: %s: number of clicks
+#: assets/src/admin/screens/Overview.js:114
+#, php-format
+msgid "%s clicks · last 30 days"
+msgstr "%s クリック · 過去 30 日間"
+
+#: assets/src/admin/screens/Overview.js:122
+msgid "Widget status"
+msgstr "ウィジェットの状態"
+
+#: assets/src/admin/screens/Overview.js:123
+msgid "Floating buttons, menus and contact bars on your site."
+msgstr "サイト上のフローティングボタン、メニュー、連絡バー。"
+
+#: assets/src/admin/screens/Overview.js:127
+msgid "View all"
+msgstr "すべて表示"
+
+#: assets/src/admin/screens/Overview.js:137 assets/src/admin/screens/Widgets.js:210
+msgid "No contact widgets yet"
+msgstr "連絡ウィジェットはまだありません"
+
+#: assets/src/admin/screens/Overview.js:140 assets/src/admin/screens/Widgets.js:213
+msgid "Create your first widget"
+msgstr "最初のウィジェットを作成"
+
+#: assets/src/admin/screens/Overview.js:144
+msgid "Create a call button, a WhatsApp button or a full contact bar. Each widget can have as many actions as you like."
+msgstr "通話ボタン、WhatsApp ボタン、または本格的な連絡バーを作成できます。各ウィジェットにはアクションをいくつでも追加できます。"
+
+#: assets/src/admin/screens/Overview.js:157 assets/src/admin/screens/WidgetEditor.js:295 assets/src/admin/screens/Widgets.js:177
+msgid "Disabled"
+msgstr "無効"
+
+#: assets/src/admin/screens/Overview.js:165
+msgid "Recent activity"
+msgstr "最近のアクティビティ"
+
+#: assets/src/admin/screens/Overview.js:165
+msgid "The latest visitor clicks on your contact actions."
+msgstr "連絡アクションへの最新のクリック。"
+
+#: assets/src/admin/screens/Overview.js:174
+msgid "No clicks recorded yet"
+msgstr "まだクリックは記録されていません"
+
+#: assets/src/admin/screens/Overview.js:175
+msgid "Clicks appear here once a widget is live. Analytics are stored on your own site only."
+msgstr "ウィジェットを公開すると、ここにクリックが表示されます。アナリティクスはあなたのサイトにのみ保存されます。"
+
+#: assets/src/admin/screens/Overview.js:197
+msgid "Your edition"
+msgstr "ご利用中のエディション"
+
+#: assets/src/admin/screens/Overview.js:201
+msgid "Free · Active"
+msgstr "無料版 · 有効"
+
+#: assets/src/admin/screens/Overview.js:204
+msgid "Pro add-on"
+msgstr "Pro アドオン"
+
+#: assets/src/admin/screens/Overview.js:205
+msgid "Active"
+msgstr "有効"
+
+#: assets/src/admin/screens/Overview.js:205
+msgid "Not installed"
+msgstr "未インストール"
+
+#: assets/src/admin/screens/Overview.js:207
+msgid "Every Free feature works without an account or licence key."
+msgstr "無料版のすべての機能は、アカウントやライセンスキーなしで使えます。"
+
+#: assets/src/admin/screens/Overview.js:211
+msgid "Pro adds callback forms with a lead inbox, campaign tracking, and the Sunflower and Full screen menus."
+msgstr "Pro では、リード受信箱付きの折り返しフォーム、キャンペーントラッキング、サンフラワーとフルスクリーンのメニューが追加されます。"
+
+#: assets/src/admin/screens/Overview.js:221
+msgid "Resources"
+msgstr "リソース"
+
+#: assets/src/admin/screens/Overview.js:225
+msgid "Help & getting started"
+msgstr "ヘルプとはじめに"
+
+#: assets/src/admin/screens/Overview.js:230
+msgid "Support forum"
+msgstr "サポートフォーラム"
+
+#: assets/src/admin/screens/Overview.js:244
+msgid "System"
+msgstr "システム"
+
+#: assets/src/admin/screens/Overview.js:246
+msgid "Plugin"
+msgstr "プラグイン"
+
+#: assets/src/admin/screens/Overview.js:248
+msgid "Database schema"
+msgstr "データベーススキーマ"
+
+#: assets/src/admin/screens/Overview.js:251
+msgid "Up to date"
+msgstr "最新"
+
+#: assets/src/admin/screens/Overview.js:251
+msgid "Update pending"
+msgstr "更新待ち"
+
+#. translators: %s: user display name
+#: assets/src/admin/screens/Overview.js:39
+#, php-format
+msgid "Welcome, %s"
+msgstr "ようこそ、%s さん"
+
+#: assets/src/admin/screens/Overview.js:40
+msgid "Welcome"
+msgstr "ようこそ"
+
+#: assets/src/admin/screens/Overview.js:43
+msgid "Help visitors reach you in one tap. Build floating buttons, expandable contact menus and sticky contact bars, with no account, no limits, and your data staying on your site."
+msgstr "ワンタップで訪問者があなたに連絡できるようにしましょう。フローティングボタン、展開式の連絡メニュー、固定の連絡バーを、アカウント不要・制限なしで作成でき、データはあなたのサイトに残ります。"
+
+#: assets/src/admin/screens/Overview.js:48 assets/src/admin/screens/WidgetEditor.js:294 assets/src/admin/screens/WidgetEditor.js:312 assets/src/admin/screens/Widgets.js:144
+msgid "Create widget"
+msgstr "ウィジェットを作成"
+
+#: assets/src/admin/screens/Overview.js:51
+msgid "Manage widgets"
+msgstr "ウィジェットを管理"
+
+#: assets/src/admin/screens/Overview.js:62
+msgid "The dashboard could not load."
+msgstr "ダッシュボードを読み込めませんでした。"
+
+#: assets/src/admin/screens/Overview.js:74
+msgid "Database update needs attention"
+msgstr "データベースの更新に対応が必要です"
+
+#. translators: 1: schema version, 2: database error
+#: assets/src/admin/screens/Overview.js:77
+#, php-format
+msgid "Updating the database to schema version %1$d failed: %2$s. Deactivate and reactivate the plugin to retry, or contact your host if the problem continues."
+msgstr "データベースをスキーマバージョン %1$d に更新できませんでした：%2$s。プラグインを無効化してから再度有効化して再試行するか、問題が続く場合はホスティング会社にお問い合わせください。"
+
+#: assets/src/admin/screens/Overview.js:89
+msgid "Active widgets"
+msgstr "有効なウィジェット"
+
+#. translators: %d: number of widgets
+#: assets/src/admin/screens/Overview.js:91
+#, php-format
+msgid "%d widget in total"
+msgid_plural "%d widgets in total"
+msgstr[0] "合計 %d 個のウィジェット"
+
+#: assets/src/admin/screens/Overview.js:95
+msgid "Phone, WhatsApp, email and more"
+msgstr "電話、WhatsApp、メールなど"
+
+#: assets/src/admin/screens/Planned.js:25
+msgid "This section is being built"
+msgstr "このセクションは準備中です"
+
+#: assets/src/admin/screens/Planned.js:28
+msgid "Back to Overview"
+msgstr "概要に戻る"
+
+#: assets/src/admin/screens/Planned.js:34
+msgid "In development"
+msgstr "開発中"
+
+#: assets/src/admin/screens/Pro.js:118
+msgid "Call us"
+msgstr "お電話ください"
+
+#: assets/src/admin/screens/Pro.js:121
+msgid "Book online"
+msgstr "オンライン予約"
+
+#: assets/src/admin/screens/Pro.js:142
+msgid "Request a callback"
+msgstr "折り返し電話を依頼"
+
+#: assets/src/admin/screens/Pro.js:145 assets/src/admin/screens/Schedules.js:112
+msgid "Name"
+msgstr "お名前"
+
+#: assets/src/admin/screens/Pro.js:156
+msgid "Phone"
+msgstr "電話番号"
+
+#: assets/src/admin/screens/Pro.js:167
+msgid "Call me back"
+msgstr "折り返し電話してください"
+
+#: assets/src/admin/screens/Pro.js:171
+msgid "Thanks! We will call you back soon."
+msgstr "ありがとうございます。まもなく折り返しお電話します。"
+
+#: assets/src/admin/screens/Pro.js:185
+msgid "New"
+msgstr "新規"
+
+#: assets/src/admin/screens/Pro.js:190
+msgid "Contacted"
+msgstr "連絡済み"
+
+#: assets/src/admin/screens/Pro.js:192
+msgid "Won"
+msgstr "成約"
+
+#: assets/src/admin/screens/Pro.js:224
+msgid "Calls and leads by source"
+msgstr "流入元別の電話とリード"
+
+#: assets/src/admin/screens/Pro.js:244 assets/src/admin/screens/WidgetEditor.js:61
+msgid "Fold"
+msgstr "フォールド"
+
+#: assets/src/admin/screens/Pro.js:245 assets/src/admin/screens/WidgetEditor.js:62
+msgid "Pop"
+msgstr "ポップ"
+
+#: assets/src/admin/screens/Pro.js:246 assets/src/admin/screens/WidgetEditor.js:63
+msgid "Slide"
+msgstr "スライド"
+
+#: assets/src/admin/screens/Pro.js:273
+msgid "Callback requests"
+msgstr "折り返し電話のリクエスト"
+
+#: assets/src/admin/screens/Pro.js:274
+msgid "Add a \"Call me back\" button. Visitors leave their name and number in a short, accessible form, and you get an email right away. Built-in spam protection with no CAPTCHA, and it works with page caching."
+msgstr "\"折り返し電話してください\" ボタンを追加します。訪問者は短くアクセシブルなフォームに名前と電話番号を入力し、あなたにはすぐにメールが届きます。CAPTCHA 不要のスパム対策を内蔵し、ページキャッシュとも併用できます。"
+
+#: assets/src/admin/screens/Pro.js:279
+msgid "Name, phone, email and message fields"
+msgstr "名前・電話番号・メール・メッセージの各項目"
+
+#: assets/src/admin/screens/Pro.js:283
+msgid "Instant email notification"
+msgstr "即時メール通知"
+
+#: assets/src/admin/screens/Pro.js:284
+msgid "Spam protection without CAPTCHAs"
+msgstr "CAPTCHA 不要のスパム対策"
+
+#: assets/src/admin/screens/Pro.js:291
+msgid "Lead inbox"
+msgstr "リード受信箱"
+
+#: assets/src/admin/screens/Pro.js:292
+msgid "Every request lands in a simple inbox inside WordPress. Mark leads as contacted, qualified, won or lost, add notes, assign them to your team and export to CSV."
+msgstr "すべてのリクエストは WordPress 内のシンプルな受信箱に届きます。リードを連絡済み・見込みあり・成約・失注に分類し、メモを追加し、チームに割り当て、CSV にエクスポートできます。"
+
+#: assets/src/admin/screens/Pro.js:297
+msgid "Statuses, notes and history"
+msgstr "ステータス、メモ、履歴"
+
+#: assets/src/admin/screens/Pro.js:298
+msgid "Assign leads to team members"
+msgstr "リードをチームメンバーに割り当て"
+
+#: assets/src/admin/screens/Pro.js:299
+msgid "CSV export and privacy tools"
+msgstr "CSV エクスポートとプライバシーツール"
+
+#: assets/src/admin/screens/Pro.js:306
+msgid "Campaign tracking"
+msgstr "キャンペーントラッキング"
+
+#: assets/src/admin/screens/Pro.js:307
+msgid "See which ads, newsletters, search engines, social networks and AI assistants bring the visitors who call, message and request callbacks. No cookies needed."
+msgstr "電話・メッセージ・折り返しリクエストをする訪問者を連れてくるのが、どの広告、ニュースレター、検索エンジン、SNS、AI アシスタントなのかがわかります。Cookie は不要です。"
+
+#: assets/src/admin/screens/Pro.js:312
+msgid "UTM campaigns, sources and landing pages"
+msgstr "UTM キャンペーン、流入元、ランディングページ"
+
+#: assets/src/admin/screens/Pro.js:316
+msgid "Clicks and leads side by side"
+msgstr "クリックとリードを並べて表示"
+
+#: assets/src/admin/screens/Pro.js:317
+msgid "Cookie-free"
+msgstr "Cookie 不要"
+
+#: assets/src/admin/screens/Pro.js:324
+msgid "Sunflower menu"
+msgstr "サンフラワーメニュー"
+
+#: assets/src/admin/screens/Pro.js:325
+msgid "Your contact options bloom around the button in two arcs that always open toward the middle of the screen, from any corner or edge, on desktop and mobile."
+msgstr "連絡方法がボタンの周りに 2 列の弧を描いて開きます。どの角や端からでも常に画面の中央に向かって広がり、デスクトップでもモバイルでも使えます。"
+
+#: assets/src/admin/screens/Pro.js:330
+msgid "Fits any corner or edge automatically"
+msgstr "どの角や端にも自動で対応"
+
+#: assets/src/admin/screens/Pro.js:334
+msgid "Labels appear on hover"
+msgstr "ホバーでラベルを表示"
+
+#: assets/src/admin/screens/Pro.js:335
+msgid "Blooms open, folds back in"
+msgstr "花のように開き、閉じる"
+
+#: assets/src/admin/screens/Pro.js:342
+msgid "Full screen menu"
+msgstr "フルスクリーンメニュー"
+
+#: assets/src/admin/screens/Pro.js:343
+msgid "One tap blurs the page behind a frosted liquid-glass layer and shows big, easy-to-tap buttons in the middle of the screen, with a playful entrance."
+msgstr "ワンタップでページがすりガラス風のリキッドグラスでぼかされ、画面中央に大きく押しやすいボタンが楽しいアニメーションで現れます。"
+
+#: assets/src/admin/screens/Pro.js:348
+msgid "Large buttons with labels"
+msgstr "ラベル付きの大きなボタン"
+
+#: assets/src/admin/screens/Pro.js:349
+msgid "Scrolls when you have many options"
+msgstr "項目が多いときはスクロール"
+
+#: assets/src/admin/screens/Pro.js:350
+msgid "Keyboard and screen-reader friendly"
+msgstr "キーボードとスクリーンリーダーに対応"
+
+#: assets/src/admin/screens/Pro.js:357
+msgid "More menu animations"
+msgstr "メニューアニメーションを追加"
+
+#: assets/src/admin/screens/Pro.js:358
+msgid "Give the stacked menu more personality with the springy Pop and the sideways Slide, for opening and closing."
+msgstr "スタックメニューに、弾むようなポップと横から入るスライドで、開閉時の個性を加えます。"
+
+#: assets/src/admin/screens/Pro.js:363
+msgid "Pop and Slide"
+msgstr "ポップとスライド"
+
+#: assets/src/admin/screens/Pro.js:364
+msgid "Respects reduced motion"
+msgstr "「視差効果を減らす」設定に対応"
+
+#: assets/src/admin/screens/Pro.js:392
+msgid "Floating buttons, expandable menus and contact bars"
+msgstr "フローティングボタン、展開メニュー、連絡バー"
+
+#: assets/src/admin/screens/Pro.js:400
+msgid "Unlimited widgets and actions, full styling, squircle shapes"
+msgstr "無制限のウィジェットとアクション、細かなスタイル設定、スクワークル形"
+
+#: assets/src/admin/screens/Pro.js:408
+msgid "Scheduling, holidays and display rules"
+msgstr "スケジュール、休日、表示ルール"
+
+#: assets/src/admin/screens/Pro.js:415
+msgid "Click analytics"
+msgstr "クリック分析"
+
+#: assets/src/admin/screens/Pro.js:417
+msgid "Stack menu with the Fold animation"
+msgstr "フォールドアニメーション付きのスタックメニュー"
+
+#: assets/src/admin/screens/Pro.js:422
+msgid "Callback requests and lead inbox"
+msgstr "折り返しリクエストとリード受信箱"
+
+#: assets/src/admin/screens/Pro.js:427
+msgid "Campaign and source tracking"
+msgstr "キャンペーンと流入元のトラッキング"
+
+#: assets/src/admin/screens/Pro.js:432
+msgid "Sunflower and Full screen menus"
+msgstr "サンフラワーとフルスクリーンのメニュー"
+
+#: assets/src/admin/screens/Pro.js:437
+msgid "Pop and Slide animations"
+msgstr "ポップとスライドのアニメーション"
+
+#: assets/src/admin/screens/Pro.js:442
+msgid "Automatic Pro updates and priority support"
+msgstr "Pro の自動アップデートと優先サポート"
+
+#: assets/src/admin/screens/Pro.js:457
+msgid "Bigloop Call Button Pro"
+msgstr "Bigloop Call Button Pro"
+
+#: assets/src/admin/screens/Pro.js:463
+msgid "Turn more visitors into calls and leads"
+msgstr "より多くの訪問者を電話とリードに"
+
+#: assets/src/admin/screens/Pro.js:469
+msgid "Pro adds callback forms with a lead inbox, shows which campaigns bring you customers, and gives your contact menu two eye-catching new layouts. The free plugin keeps working exactly as it does today."
+msgstr "Pro では、リード受信箱付きの折り返しフォームが加わり、どのキャンペーンが顧客を連れてくるかがわかり、連絡メニューに目を引く 2 つの新しいレイアウトが加わります。無料版はこれまでどおりそのまま動作します。"
+
+#: assets/src/admin/screens/Pro.js:48
+msgid "Get Bigloop Call Button Pro"
+msgstr "Bigloop Call Button Pro を入手"
+
+#: assets/src/admin/screens/Pro.js:480
+msgid "Compare Free and Pro"
+msgstr "無料版と Pro を比較"
+
+#: assets/src/admin/screens/Pro.js:530
+msgid "Free and Pro"
+msgstr "無料版と Pro"
+
+#: assets/src/admin/screens/Pro.js:535
+msgid "Feature"
+msgstr "機能"
+
+#: assets/src/admin/screens/Pro.js:538
+msgid "Free"
+msgstr "無料版"
+
+#: assets/src/admin/screens/Pro.js:554 assets/src/admin/screens/Pro.js:574
+msgid "Included"
+msgstr "含まれる"
+
+#: assets/src/admin/screens/Pro.js:561
+msgid "Not included"
+msgstr "含まれない"
+
+#: assets/src/admin/screens/Pro.js:589
+msgid "Coming next to Pro: A/B testing, CRM, Slack and webhook integrations, multiple locations and dynamic numbers, white-label and scheduled email reports."
+msgstr "今後 Pro に追加予定：A/B テスト、CRM、Slack と Webhook の連携、複数拠点と動的な電話番号、ホワイトラベル、定期メールレポート。"
+
+#: assets/src/admin/screens/Pro.js:599
+msgid "Ready for more calls and leads?"
+msgstr "もっと多くの電話とリードを獲得しませんか？"
+
+#: assets/src/admin/screens/Pro.js:605
+msgid "Install Pro next to the free plugin. Your widgets, actions and settings stay exactly as they are."
+msgstr "Pro は無料版と一緒にインストールします。ウィジェット、アクション、設定はそのまま残ります。"
+
+#: assets/src/admin/screens/Schedules.js:104
+msgid "Save schedule"
+msgstr "スケジュールを保存"
+
+#: assets/src/admin/screens/Schedules.js:104
+msgid "Create schedule"
+msgstr "スケジュールを作成"
+
+#: assets/src/admin/screens/Schedules.js:11
+msgid "Monday"
+msgstr "月曜日"
+
+#: assets/src/admin/screens/Schedules.js:115
+msgid "Timezone"
+msgstr "タイムゾーン"
+
+#. translators: %s: timezone
+#: assets/src/admin/screens/Schedules.js:118
+#, php-format
+msgid "Site timezone (%s)"
+msgstr "サイトのタイムゾーン（%s）"
+
+#: assets/src/admin/screens/Schedules.js:12
+msgid "Tuesday"
+msgstr "火曜日"
+
+#: assets/src/admin/screens/Schedules.js:129
+msgid "Weekly hours"
+msgstr "週間の営業時間"
+
+#: assets/src/admin/screens/Schedules.js:13
+msgid "Wednesday"
+msgstr "水曜日"
+
+#: assets/src/admin/screens/Schedules.js:139
+msgid "Copy Monday's hours to Tuesday–Friday"
+msgstr "月曜日の時間を火曜〜金曜にコピー"
+
+#: assets/src/admin/screens/Schedules.js:14
+msgid "Thursday"
+msgstr "木曜日"
+
+#: assets/src/admin/screens/Schedules.js:141
+msgid "A closing time earlier than the opening time runs past midnight (e.g. 20:00–02:00)."
+msgstr "終了時刻が開始時刻より早い場合は、深夜 0 時をまたぎます（例：20:00〜02:00）。"
+
+#: assets/src/admin/screens/Schedules.js:143
+msgid "Holidays & closures"
+msgstr "休日と休業"
+
+#: assets/src/admin/screens/Schedules.js:146
+msgid "First closed day"
+msgstr "休業初日"
+
+#: assets/src/admin/screens/Schedules.js:148
+msgid "Last closed day"
+msgstr "休業最終日"
+
+#: assets/src/admin/screens/Schedules.js:149
+msgid "Label (optional)"
+msgstr "ラベル（任意）"
+
+#: assets/src/admin/screens/Schedules.js:149
+msgid "Label"
+msgstr "ラベル"
+
+#: assets/src/admin/screens/Schedules.js:15
+msgid "Friday"
+msgstr "金曜日"
+
+#: assets/src/admin/screens/Schedules.js:150
+msgid "Remove closure"
+msgstr "休業を削除"
+
+#: assets/src/admin/screens/Schedules.js:155
+msgid "Add closure"
+msgstr "休業を追加"
+
+#: assets/src/admin/screens/Schedules.js:158
+msgid "Special opening hours"
+msgstr "特別営業時間"
+
+#: assets/src/admin/screens/Schedules.js:16
+msgid "Saturday"
+msgstr "土曜日"
+
+#: assets/src/admin/screens/Schedules.js:161
+msgid "Date"
+msgstr "日付"
+
+#: assets/src/admin/screens/Schedules.js:163
+msgid "Remove special hours"
+msgstr "特別営業時間を削除"
+
+#: assets/src/admin/screens/Schedules.js:168
+msgid "Add special hours for a date"
+msgstr "特定の日付に特別営業時間を追加"
+
+#: assets/src/admin/screens/Schedules.js:17
+msgid "Sunday"
+msgstr "日曜日"
+
+#: assets/src/admin/screens/Schedules.js:171
+msgid "Active period (optional)"
+msgstr "有効期間（任意）"
+
+#: assets/src/admin/screens/Schedules.js:173
+msgid "Starts"
+msgstr "開始"
+
+#: assets/src/admin/screens/Schedules.js:175
+msgid "Ends"
+msgstr "終了"
+
+#: assets/src/admin/screens/Schedules.js:177
+msgid "Outside this period the schedule counts as closed. Leave empty to run indefinitely."
+msgstr "この期間外はスケジュールが休業扱いになります。無期限にする場合は空欄のままにします。"
+
+#: assets/src/admin/screens/Schedules.js:185 assets/src/admin/screens/Schedules.js:271
+msgid "Open now"
+msgstr "営業中"
+
+#: assets/src/admin/screens/Schedules.js:185 assets/src/admin/screens/Schedules.js:271
+msgid "Closed now"
+msgstr "営業時間外"
+
+#. translators: %s: date/time
+#: assets/src/admin/screens/Schedules.js:192
+#, php-format
+msgid "Closes %s"
+msgstr "%s に終了"
+
+#. translators: %s: date/time
+#: assets/src/admin/screens/Schedules.js:192
+#, php-format
+msgid "Opens %s"
+msgstr "%s に開始"
+
+#: assets/src/admin/screens/Schedules.js:195
+msgid "Next 7 days"
+msgstr "今後 7 日間"
+
+#: assets/src/admin/screens/Schedules.js:236
+msgid "Business hours, holidays and special opening times. Use a schedule to hide a widget after hours, or to swap actions, e.g. show WhatsApp instead of the phone when you're closed."
+msgstr "営業時間、休日、特別営業時間を設定します。営業時間外にウィジェットを隠したり、アクションを切り替えたり（例：休業中は電話の代わりに WhatsApp を表示）できます。"
+
+#: assets/src/admin/screens/Schedules.js:251 assets/src/admin/screens/WidgetEditor.js:778
+msgid "No schedules yet"
+msgstr "スケジュールはまだありません"
+
+#: assets/src/admin/screens/Schedules.js:251
+msgid "Create your business hours"
+msgstr "営業時間を作成"
+
+#: assets/src/admin/screens/Schedules.js:252
+msgid "Times follow your site's timezone by default, and pages stay correct even when they are cached."
+msgstr "時刻は既定でサイトのタイムゾーンに従い、ページがキャッシュされていても正しく表示されます。"
+
+#: assets/src/admin/screens/Schedules.js:26
+msgid "Closed"
+msgstr "休業"
+
+#: assets/src/admin/screens/Schedules.js:267
+msgid "Mon"
+msgstr "月"
+
+#. translators: %d: number of widgets
+#: assets/src/admin/screens/Schedules.js:274
+#, php-format
+msgid "Used by %d widget"
+msgid_plural "Used by %d widgets"
+msgstr[0] "%d 個のウィジェットで使用中"
+
+#: assets/src/admin/screens/Schedules.js:281
+msgid "Schedule duplicated."
+msgstr "スケジュールを複製しました。"
+
+#. translators: %s: widget names
+#: assets/src/admin/screens/Schedules.js:296
+#, php-format
+msgid "These widgets will stop following a schedule and show at all times: %s."
+msgstr "次のウィジェットはスケジュールに従わず、常に表示されるようになります：%s。"
+
+#: assets/src/admin/screens/Schedules.js:297
+msgid "Delete schedule"
+msgstr "スケジュールを削除"
+
+#: assets/src/admin/screens/Schedules.js:306
+msgid "Schedule deleted."
+msgstr "スケジュールを削除しました。"
+
+#: assets/src/admin/screens/Schedules.js:34
+msgid "Opens"
+msgstr "開始"
+
+#: assets/src/admin/screens/Schedules.js:36
+msgid "Closes"
+msgstr "終了"
+
+#: assets/src/admin/screens/Schedules.js:37
+msgid "Remove these hours"
+msgstr "この時間帯を削除"
+
+#: assets/src/admin/screens/Schedules.js:43
+msgid "Add hours"
+msgstr "時間帯を追加"
+
+#: assets/src/admin/screens/Schedules.js:43
+msgid "Open this day"
+msgstr "この日は営業"
+
+#: assets/src/admin/screens/Schedules.js:51
+msgid "Business hours"
+msgstr "営業時間"
+
+#: assets/src/admin/screens/Schedules.js:81
+msgid "Schedule saved."
+msgstr "スケジュールを保存しました。"
+
+#: assets/src/admin/screens/Schedules.js:81
+msgid "Schedule created."
+msgstr "スケジュールを作成しました。"
+
+#: assets/src/admin/screens/Schedules.js:94
+msgid "Edit schedule"
+msgstr "スケジュールを編集"
+
+#: assets/src/admin/screens/Schedules.js:94 assets/src/admin/screens/Schedules.js:239 assets/src/admin/screens/WidgetEditor.js:791
+msgid "New schedule"
+msgstr "新しいスケジュール"
+
+#: assets/src/admin/screens/Settings.js:105
+msgid "Settings sections"
+msgstr "設定のセクション"
+
+#: assets/src/admin/screens/Settings.js:110
+msgid "Remove all data when the plugin is deleted"
+msgstr "プラグイン削除時にすべてのデータを削除"
+
+#: assets/src/admin/screens/Settings.js:111
+msgid "When enabled, deleting the plugin from the Plugins screen permanently removes all widgets, actions, schedules, presets, statistics and settings. Deactivating never removes data."
+msgstr "有効にすると、プラグイン画面からプラグインを削除したときに、すべてのウィジェット、アクション、スケジュール、プリセット、統計、設定が完全に削除されます。無効化するだけではデータは削除されません。"
+
+#: assets/src/admin/screens/Settings.js:120
+msgid "Record clicks"
+msgstr "クリックを記録"
+
+#: assets/src/admin/screens/Settings.js:121
+msgid "Counts clicks on your contact actions and stores them on this site. No cookies, IP addresses or personal data are stored."
+msgstr "連絡アクションへのクリックを数えて、このサイトに保存します。Cookie、IP アドレス、個人データは保存しません。"
+
+#: assets/src/admin/screens/Settings.js:129
+msgid "Don't count my own clicks"
+msgstr "自分のクリックはカウントしない"
+
+#: assets/src/admin/screens/Settings.js:130
+msgid "Clicks by logged-in users who can manage Bigloop Contact are ignored."
+msgstr "Bigloop Contact を管理できるログイン中のユーザーのクリックは無視されます。"
+
+#: assets/src/admin/screens/Settings.js:135
+msgid "Keep detailed click records for"
+msgstr "クリックの詳細記録の保存期間"
+
+#: assets/src/admin/screens/Settings.js:136
+msgid "Daily totals are kept indefinitely. Detailed records (used for the top pages list) are deleted after this many days."
+msgstr "日ごとの合計は無期限に保存されます。詳細記録（上位ページの一覧に使用）は、この日数が過ぎると削除されます。"
+
+#: assets/src/admin/screens/Settings.js:137
+msgid "days"
+msgstr "日"
+
+#: assets/src/admin/screens/Settings.js:147
+msgid "Send click events to Google Analytics"
+msgstr "クリックイベントを Google アナリティクスに送信"
+
+#: assets/src/admin/screens/Settings.js:148
+msgid "Off by default. When you turn this on and your site already uses Google Analytics 4 or Google Tag Manager, each click is also sent to your own Google Analytics property as an event. This plugin never loads Google scripts itself."
+msgstr "既定ではオフです。オンにすると、サイトですでに Google アナリティクス 4 または Google タグ マネージャーを使っている場合、各クリックがイベントとしてあなたの Google アナリティクス プロパティにも送信されます。このプラグイン自体が Google のスクリプトを読み込むことはありません。"
+
+#: assets/src/admin/screens/Settings.js:154
+msgid "Event name"
+msgstr "イベント名"
+
+#: assets/src/admin/screens/Settings.js:155
+msgid "Parameters sent with the event: widget_id, action_id, action_type and link_text."
+msgstr "イベントと一緒に送信されるパラメーター：widget_id、action_id、action_type、link_text。"
+
+#: assets/src/admin/screens/Settings.js:167
+msgid "Enable country targeting"
+msgstr "国別ターゲティングを有効化"
+
+#: assets/src/admin/screens/Settings.js:168
+msgid "Lets display rules show or hide widgets by the visitor's country. The country is read from a header your host or CDN already adds (such as Cloudflare's). No external service is contacted and nothing is stored about visitors."
+msgstr "表示ルールで、訪問者の国に応じてウィジェットを表示・非表示にできます。国の情報は、ホスティングや CDN がすでに付加しているヘッダー（Cloudflare など）から読み取ります。外部サービスへの接続はなく、訪問者に関する情報も保存しません。"
+
+#: assets/src/admin/screens/Settings.js:176
+msgid "Country source"
+msgstr "国の取得元"
+
+#: assets/src/admin/screens/Settings.js:181
+msgid "Automatic (Cloudflare, then server header)"
+msgstr "自動（Cloudflare、次にサーバーヘッダー）"
+
+#: assets/src/admin/screens/Settings.js:182
+msgid "Cloudflare (CF-IPCountry)"
+msgstr "Cloudflare（CF-IPCountry）"
+
+#: assets/src/admin/screens/Settings.js:183
+msgid "Server variable set by my host"
+msgstr "ホスティング会社が設定したサーバー変数"
+
+#: assets/src/admin/screens/Settings.js:188
+msgid "Server variable name"
+msgstr "サーバー変数名"
+
+#: assets/src/admin/screens/Settings.js:189
+msgid "For example GEOIP_COUNTRY_CODE or HTTP_X_COUNTRY_CODE. The name must contain GEO or COUNTRY."
+msgstr "例：GEOIP_COUNTRY_CODE、HTTP_X_COUNTRY_CODE。名前には GEO または COUNTRY を含める必要があります。"
+
+#: assets/src/admin/screens/Settings.js:195
+msgid "Visitors whose country can't be determined never match \"is one of\" rules and are never excluded by \"is not one of\" rules."
+msgstr "国を判定できない訪問者は、「次のいずれか」のルールには一致せず、「次のいずれでもない」のルールで除外されることもありません。"
+
+#: assets/src/admin/screens/Settings.js:202
+msgid "Allow Editors to manage contact widgets"
+msgstr "編集者に連絡ウィジェットの管理を許可"
+
+#: assets/src/admin/screens/Settings.js:203
+msgid "Administrators always have access. When enabled, users with the Editor role can also manage widgets, settings and analytics."
+msgstr "管理者は常にアクセスできます。有効にすると、編集者権限グループのユーザーもウィジェット、設定、アナリティクスを管理できます。"
+
+#: assets/src/admin/screens/Settings.js:216
+msgid "Save settings"
+msgstr "設定を保存"
+
+#: assets/src/admin/screens/Settings.js:218
+msgid "You have unsaved changes."
+msgstr "保存されていない変更があります。"
+
+#: assets/src/admin/screens/Settings.js:218
+msgid "All changes saved."
+msgstr "すべての変更を保存しました。"
+
+#: assets/src/admin/screens/Settings.js:222
+msgid "Discard"
+msgstr "破棄"
+
+#: assets/src/admin/screens/Settings.js:225 assets/src/admin/screens/WidgetEditor.js:312
+msgid "Save changes"
+msgstr "変更を保存"
+
+#: assets/src/admin/screens/Settings.js:233
+msgid "Delete data on uninstall?"
+msgstr "アンインストール時にデータを削除しますか？"
+
+#: assets/src/admin/screens/Settings.js:234
+msgid "If you later delete the plugin, all widgets, statistics and settings will be permanently removed. This cannot be undone. You can turn this off again at any time before deleting."
+msgstr "後でプラグインを削除すると、すべてのウィジェット、統計、設定が完全に削除されます。この操作は元に戻せません。削除する前ならいつでもオフに戻せます。"
+
+#: assets/src/admin/screens/Settings.js:235
+msgid "Yes, enable"
+msgstr "はい、有効にします"
+
+#: assets/src/admin/screens/Settings.js:63
+msgid "Settings saved."
+msgstr "設定を保存しました。"
+
+#: assets/src/admin/screens/Settings.js:77
+msgid "Settings could not be loaded."
+msgstr "設定を読み込めませんでした。"
+
+#: assets/src/admin/screens/Settings.js:85
+msgid "General"
+msgstr "一般"
+
+#: assets/src/admin/screens/Settings.js:87
+msgid "Access"
+msgstr "アクセス"
+
+#: assets/src/admin/screens/Settings.js:88
+msgid "Privacy & location"
+msgstr "プライバシーと位置情報"
+
+#: assets/src/admin/screens/Settings.js:93
+msgid "Site-wide options for Bigloop Contact. Widget appearance and display rules are set per widget."
+msgstr "Bigloop Contact のサイト全体の設定です。ウィジェットの見た目と表示ルールはウィジェットごとに設定します。"
+
+#: assets/src/admin/screens/WidgetEditor.js:1009
+msgid "Menu layout"
+msgstr "メニューのレイアウト"
+
+#: assets/src/admin/screens/WidgetEditor.js:1028
+msgid "Menu animation: the Sunflower and Full screen layouts have their own opening and closing animation."
+msgstr "メニューアニメーション：サンフラワーとフルスクリーンのレイアウトには、独自の開閉アニメーションがあります。"
+
+#: assets/src/admin/screens/WidgetEditor.js:1039
+msgid "Menu animation"
+msgstr "メニューアニメーション"
+
+#: assets/src/admin/screens/WidgetEditor.js:1040
+msgid "How the options appear when the menu opens and leave when it closes."
+msgstr "メニューを開いたときの項目の現れ方と、閉じたときの消え方。"
+
+#: assets/src/admin/screens/WidgetEditor.js:189
+msgid "Widget saved."
+msgstr "ウィジェットを保存しました。"
+
+#: assets/src/admin/screens/WidgetEditor.js:189
+msgid "Widget created."
+msgstr "ウィジェットを作成しました。"
+
+#: assets/src/admin/screens/WidgetEditor.js:211
+msgid "The widget could not be loaded."
+msgstr "ウィジェットを読み込めませんでした。"
+
+#: assets/src/admin/screens/WidgetEditor.js:241
+msgid "has errors"
+msgstr "エラーがあります"
+
+#: assets/src/admin/screens/WidgetEditor.js:246
+msgid "Layout"
+msgstr "レイアウト"
+
+#: assets/src/admin/screens/WidgetEditor.js:247
+msgid "Colors"
+msgstr "色"
+
+#: assets/src/admin/screens/WidgetEditor.js:248
+msgid "Typography"
+msgstr "タイポグラフィ"
+
+#: assets/src/admin/screens/WidgetEditor.js:250
+msgid "Effects"
+msgstr "エフェクト"
+
+#: assets/src/admin/screens/WidgetEditor.js:251
+msgid "Position"
+msgstr "位置"
+
+#: assets/src/admin/screens/WidgetEditor.js:252
+msgid "Scheduling"
+msgstr "スケジュール設定"
+
+#: assets/src/admin/screens/WidgetEditor.js:253
+msgid "Visibility"
+msgstr "表示"
+
+#: assets/src/admin/screens/WidgetEditor.js:254
+msgid "Advanced"
+msgstr "詳細設定"
+
+#. translators: %s: device name
+#: assets/src/admin/screens/WidgetEditor.js:277
+#, php-format
+msgid "Editing %s sizes. Fields left empty use the larger screen's value. Switch devices in the preview."
+msgstr "%s のサイズを編集中です。空欄の項目は大きい画面の値を使います。デバイスはプレビューで切り替えられます。"
+
+#: assets/src/admin/screens/WidgetEditor.js:291
+msgid "All widgets"
+msgstr "すべてのウィジェット"
+
+#: assets/src/admin/screens/WidgetEditor.js:294
+msgid "Untitled widget"
+msgstr "無題のウィジェット"
+
+#: assets/src/admin/screens/WidgetEditor.js:295
+msgid "Live"
+msgstr "公開中"
+
+#: assets/src/admin/screens/WidgetEditor.js:300
+msgid "Presets"
+msgstr "プリセット"
+
+#: assets/src/admin/screens/WidgetEditor.js:302
+msgid "Save first to preview on your site"
+msgstr "サイトでプレビューするには先に保存してください"
+
+#: assets/src/admin/screens/WidgetEditor.js:303
+msgid "View on site"
+msgstr "サイトで表示"
+
+#: assets/src/admin/screens/WidgetEditor.js:318
+msgid "Please fix the highlighted fields before saving."
+msgstr "保存する前に、強調表示された項目を修正してください。"
+
+#: assets/src/admin/screens/WidgetEditor.js:329
+msgid "Widget settings"
+msgstr "ウィジェットの設定"
+
+#: assets/src/admin/screens/WidgetEditor.js:334
+msgid "Widget name"
+msgstr "ウィジェット名"
+
+#: assets/src/admin/screens/WidgetEditor.js:334
+msgid "For your reference in the dashboard."
+msgstr "ダッシュボードでの識別用です。"
+
+#: assets/src/admin/screens/WidgetEditor.js:334
+msgid "e.g. Main contact menu"
+msgstr "例：メインの連絡メニュー"
+
+#: assets/src/admin/screens/WidgetEditor.js:336
+msgid "Widget type"
+msgstr "ウィジェットの種類"
+
+#: assets/src/admin/screens/WidgetEditor.js:342
+msgid "One floating button for one action, e.g. \"Call us\"."
+msgstr "1 つのアクション用のフローティングボタン（例：\"お電話ください\"）。"
+
+#: assets/src/admin/screens/WidgetEditor.js:343
+msgid "A floating button that opens several contact options."
+msgstr "複数の連絡方法を開くフローティングボタン。"
+
+#: assets/src/admin/screens/WidgetEditor.js:344
+msgid "A sticky bar across the top or bottom, ideal on mobile."
+msgstr "上部または下部に固定されるバー。モバイルに最適です。"
+
+#: assets/src/admin/screens/WidgetEditor.js:350
+msgid "Button text"
+msgstr "ボタンのテキスト"
+
+#: assets/src/admin/screens/WidgetEditor.js:350
+msgid "Button text (optional)"
+msgstr "ボタンのテキスト（任意）"
+
+#: assets/src/admin/screens/WidgetEditor.js:351
+msgid "Read by screen readers, and shown when \"Show text\" is on. Defaults to \"Contact us\"."
+msgstr "スクリーンリーダーで読み上げられ、\"テキストを表示\" がオンのときに表示されます。既定は \"お問い合わせ\" です。"
+
+#: assets/src/admin/screens/WidgetEditor.js:351
+msgid "Defaults to the action's label."
+msgstr "既定ではアクションのラベルです。"
+
+#: assets/src/admin/screens/WidgetEditor.js:360
+msgid "List name for screen readers"
+msgstr "スクリーンリーダー用のリスト名"
+
+#: assets/src/admin/screens/WidgetEditor.js:360
+msgid "Defaults to \"Contact options\"."
+msgstr "既定は \"連絡方法\" です。"
+
+#: assets/src/admin/screens/WidgetEditor.js:369
+msgid "A single button opens one action."
+msgstr "シングルボタンは 1 つのアクションを開きます。"
+
+#: assets/src/admin/screens/WidgetEditor.js:370
+msgid "Add the contact options to show, in order. Visitors see the first one closest to the button."
+msgstr "表示する連絡方法を順番に追加してください。ボタンに最も近い位置に最初の項目が表示されます。"
+
+#: assets/src/admin/screens/WidgetEditor.js:374
+msgid "No actions in this widget yet"
+msgstr "このウィジェットにはまだアクションがありません"
+
+#: assets/src/admin/screens/WidgetEditor.js:376
+msgid "Choose from your action library below, or create a new one."
+msgstr "下のアクションライブラリから選ぶか、新しく作成してください。"
+
+#: assets/src/admin/screens/WidgetEditor.js:377
+msgid "Create your first action, such as a phone number or WhatsApp chat."
+msgstr "電話番号や WhatsApp チャットなど、最初のアクションを作成してください。"
+
+#: assets/src/admin/screens/WidgetEditor.js:388
+msgid "Missing action"
+msgstr "見つからないアクション"
+
+#: assets/src/admin/screens/WidgetEditor.js:390
+msgid "Disabled: hidden from visitors"
+msgstr "無効：訪問者には非表示"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/WidgetEditor.js:398
+#, php-format
+msgid "Label for %s in this widget"
+msgstr "このウィジェットでの %s のラベル"
+
+#: assets/src/admin/screens/WidgetEditor.js:403 assets/src/admin/screens/Widgets.js:279
+msgid "Move up"
+msgstr "上へ移動"
+
+#: assets/src/admin/screens/WidgetEditor.js:404 assets/src/admin/screens/Widgets.js:282
+msgid "Move down"
+msgstr "下へ移動"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/WidgetEditor.js:405
+#, php-format
+msgid "Remove %s from this widget"
+msgstr "このウィジェットから %s を削除"
+
+#: assets/src/admin/screens/WidgetEditor.js:416
+msgid "Add an action from your library"
+msgstr "ライブラリからアクションを追加"
+
+#: assets/src/admin/screens/WidgetEditor.js:427
+msgid "Add from library…"
+msgstr "ライブラリから追加…"
+
+#: assets/src/admin/screens/WidgetEditor.js:431 assets/src/block/index.js:33
+msgid "disabled"
+msgstr "無効"
+
+#: assets/src/admin/screens/WidgetEditor.js:438
+msgid "Create new action"
+msgstr "新しいアクションを作成"
+
+#: assets/src/admin/screens/WidgetEditor.js:451
+msgid "Shape"
+msgstr "形"
+
+#: assets/src/admin/screens/WidgetEditor.js:452
+msgid "Corner radius"
+msgstr "角の丸み"
+
+#: assets/src/admin/screens/WidgetEditor.js:454
+msgid "Button size"
+msgstr "ボタンのサイズ"
+
+#: assets/src/admin/screens/WidgetEditor.js:455
+msgid "Space between options"
+msgstr "項目の間隔"
+
+#: assets/src/admin/screens/WidgetEditor.js:457
+msgid "Size presets"
+msgstr "サイズのプリセット"
+
+#: assets/src/admin/screens/WidgetEditor.js:467
+msgid "Show text next to the icon"
+msgstr "アイコンの横にテキストを表示"
+
+#: assets/src/admin/screens/WidgetEditor.js:473
+msgid "Option labels in the open menu"
+msgstr "開いたメニューでの項目ラベル"
+
+#: assets/src/admin/screens/WidgetEditor.js:477
+msgid "Show labels"
+msgstr "ラベルを表示"
+
+#: assets/src/admin/screens/WidgetEditor.js:478
+msgid "Icons only (tooltip on hover)"
+msgstr "アイコンのみ（ホバーでツールチップ）"
+
+#: assets/src/admin/screens/WidgetEditor.js:487
+msgid "Placement"
+msgstr "配置"
+
+#: assets/src/admin/screens/WidgetEditor.js:487
+msgid "Bottom"
+msgstr "下"
+
+#: assets/src/admin/screens/WidgetEditor.js:487
+msgid "Top"
+msgstr "上"
+
+#: assets/src/admin/screens/WidgetEditor.js:488
+msgid "Width"
+msgstr "幅"
+
+#: assets/src/admin/screens/WidgetEditor.js:488
+msgid "Full width"
+msgstr "全幅"
+
+#: assets/src/admin/screens/WidgetEditor.js:488
+msgid "Floating pill"
+msgstr "フローティングピル"
+
+#: assets/src/admin/screens/WidgetEditor.js:491
+msgid "Item layout"
+msgstr "項目のレイアウト"
+
+#: assets/src/admin/screens/WidgetEditor.js:495
+msgid "Icon above text"
+msgstr "アイコンを文字の上に"
+
+#: assets/src/admin/screens/WidgetEditor.js:496
+msgid "Icon beside text"
+msgstr "アイコンを文字の横に"
+
+#: assets/src/admin/screens/WidgetEditor.js:497
+msgid "Icons only"
+msgstr "アイコンのみ"
+
+#: assets/src/admin/screens/WidgetEditor.js:498
+msgid "Text only"
+msgstr "テキストのみ"
+
+#: assets/src/admin/screens/WidgetEditor.js:503
+msgid "Bar height on mobile"
+msgstr "モバイルでのバーの高さ"
+
+#: assets/src/admin/screens/WidgetEditor.js:503
+msgid "Empty uses the desktop height."
+msgstr "空欄の場合はデスクトップの高さを使います。"
+
+#: assets/src/admin/screens/WidgetEditor.js:505
+msgid "Bar height"
+msgstr "バーの高さ"
+
+#: assets/src/admin/screens/WidgetEditor.js:507
+msgid "Vertical padding"
+msgstr "上下の余白"
+
+#: assets/src/admin/screens/WidgetEditor.js:509
+msgid "Equal-width actions"
+msgstr "アクションを同じ幅にする"
+
+#: assets/src/admin/screens/WidgetEditor.js:509
+msgid "Off: each action is only as wide as its content."
+msgstr "オフ：各アクションは内容に合わせた幅になります。"
+
+#: assets/src/admin/screens/WidgetEditor.js:510
+msgid "Dividers between actions"
+msgstr "アクション間の区切り線"
+
+#: assets/src/admin/screens/WidgetEditor.js:511 assets/src/admin/screens/WidgetEditor.js:696
+msgid "Shadow"
+msgstr "影"
+
+#: assets/src/admin/screens/WidgetEditor.js:512
+msgid "Keep page content clear of the bar"
+msgstr "ページの内容がバーに隠れないようにする"
+
+#: assets/src/admin/screens/WidgetEditor.js:512
+msgid "Adds space at the edge of the page so the bar never covers your footer or header."
+msgstr "ページの端に余白を追加し、バーがフッターやヘッダーを覆わないようにします。"
+
+#: assets/src/admin/screens/WidgetEditor.js:523
+msgid "Button style"
+msgstr "ボタンのスタイル"
+
+#: assets/src/admin/screens/WidgetEditor.js:527
+msgid "Solid"
+msgstr "塗りつぶし"
+
+#: assets/src/admin/screens/WidgetEditor.js:528
+msgid "Gradient"
+msgstr "グラデーション"
+
+#: assets/src/admin/screens/WidgetEditor.js:529
+msgid "Outline"
+msgstr "アウトライン"
+
+#: assets/src/admin/screens/WidgetEditor.js:530
+msgid "Minimal"
+msgstr "ミニマル"
+
+#: assets/src/admin/screens/WidgetEditor.js:531
+msgid "Transparent"
+msgstr "透明"
+
+#: assets/src/admin/screens/WidgetEditor.js:535
+msgid "Button colour"
+msgstr "ボタンの色"
+
+#: assets/src/admin/screens/WidgetEditor.js:535
+msgid "Accent colour"
+msgstr "アクセントカラー"
+
+#: assets/src/admin/screens/WidgetEditor.js:535
+msgid "Empty uses the action's colour."
+msgstr "空欄の場合はアクションの色を使います。"
+
+#: assets/src/admin/screens/WidgetEditor.js:540
+msgid "Gradient end colour"
+msgstr "グラデーションの終了色"
+
+#: assets/src/admin/screens/WidgetEditor.js:541
+msgid "Gradient angle"
+msgstr "グラデーションの角度"
+
+#: assets/src/admin/screens/WidgetEditor.js:544
+msgid "Hover & pressed"
+msgstr "ホバー時と押下時"
+
+#: assets/src/admin/screens/WidgetEditor.js:546
+msgid "Hover background"
+msgstr "ホバー時の背景"
+
+#: assets/src/admin/screens/WidgetEditor.js:546
+msgid "Empty keeps the normal colour."
+msgstr "空欄の場合は通常の色のままです。"
+
+#: assets/src/admin/screens/WidgetEditor.js:547
+msgid "Hover icon & text"
+msgstr "ホバー時のアイコンと文字"
+
+#: assets/src/admin/screens/WidgetEditor.js:549
+msgid "Pressed background"
+msgstr "押下時の背景"
+
+#: assets/src/admin/screens/WidgetEditor.js:549
+msgid "Empty uses the hover colour."
+msgstr "空欄の場合はホバー時の色を使います。"
+
+#: assets/src/admin/screens/WidgetEditor.js:550
+msgid "Border"
+msgstr "枠線"
+
+#: assets/src/admin/screens/WidgetEditor.js:552
+msgid "Border width"
+msgstr "枠線の太さ"
+
+#: assets/src/admin/screens/WidgetEditor.js:553
+msgid "Border colour"
+msgstr "枠線の色"
+
+#: assets/src/admin/screens/WidgetEditor.js:557
+msgid "Menu option labels"
+msgstr "メニュー項目のラベル"
+
+#: assets/src/admin/screens/WidgetEditor.js:559
+msgid "Label background"
+msgstr "ラベルの背景"
+
+#: assets/src/admin/screens/WidgetEditor.js:56
+msgid "Stack"
+msgstr "スタック"
+
+#: assets/src/admin/screens/WidgetEditor.js:56
+msgid "Options stack next to the button."
+msgstr "項目がボタンの横に積み重なります。"
+
+#: assets/src/admin/screens/WidgetEditor.js:560
+msgid "Label text"
+msgstr "ラベルの文字"
+
+#: assets/src/admin/screens/WidgetEditor.js:564
+msgid "Tooltips"
+msgstr "ツールチップ"
+
+#: assets/src/admin/screens/WidgetEditor.js:566
+msgid "Tooltip background"
+msgstr "ツールチップの背景"
+
+#: assets/src/admin/screens/WidgetEditor.js:567
+msgid "Tooltip text"
+msgstr "ツールチップの文字"
+
+#: assets/src/admin/screens/WidgetEditor.js:569
+msgid "Each action's own icon colour is set in the Actions library."
+msgstr "各アクションのアイコンの色はアクションライブラリで設定します。"
+
+#: assets/src/admin/screens/WidgetEditor.js:57
+msgid "Sunflower"
+msgstr "サンフラワー"
+
+#: assets/src/admin/screens/WidgetEditor.js:57
+msgid "Options fan out around the button in two arcs."
+msgstr "項目がボタンの周りに 2 列の弧で広がります。"
+
+#: assets/src/admin/screens/WidgetEditor.js:574
+msgid "Use each action's colour as the background"
+msgstr "各アクションの色を背景に使う"
+
+#: assets/src/admin/screens/WidgetEditor.js:577
+msgid "Bar background"
+msgstr "バーの背景"
+
+#: assets/src/admin/screens/WidgetEditor.js:578
+msgid "Bar text colour"
+msgstr "バーの文字色"
+
+#: assets/src/admin/screens/WidgetEditor.js:58
+msgid "Full screen"
+msgstr "フルスクリーン"
+
+#: assets/src/admin/screens/WidgetEditor.js:58
+msgid "A frosted-glass screen with large buttons in the middle."
+msgstr "中央に大きなボタンが並ぶ、すりガラス風の画面。"
+
+#: assets/src/admin/screens/WidgetEditor.js:581
+msgid "Divider colour"
+msgstr "区切り線の色"
+
+#: assets/src/admin/screens/WidgetEditor.js:581
+msgid "Empty uses a faint tint of the text colour."
+msgstr "空欄の場合は文字色の淡い色合いを使います。"
+
+#: assets/src/admin/screens/WidgetEditor.js:592
+msgid "Font"
+msgstr "フォント"
+
+#: assets/src/admin/screens/WidgetEditor.js:596
+msgid "System UI (fast, crisp)"
+msgstr "システム UI（高速・くっきり）"
+
+#: assets/src/admin/screens/WidgetEditor.js:597
+msgid "Same as my theme"
+msgstr "テーマと同じ"
+
+#: assets/src/admin/screens/WidgetEditor.js:599
+msgid "Serif"
+msgstr "セリフ"
+
+#: assets/src/admin/screens/WidgetEditor.js:600
+msgid "Monospace"
+msgstr "等幅"
+
+#: assets/src/admin/screens/WidgetEditor.js:601
+msgid "Custom font name…"
+msgstr "カスタムフォント名…"
+
+#: assets/src/admin/screens/WidgetEditor.js:604
+msgid "Font family name"
+msgstr "フォントファミリー名"
+
+#: assets/src/admin/screens/WidgetEditor.js:604
+msgid "A font your theme already loads, e.g. Inter. No external fonts are loaded by this plugin."
+msgstr "テーマですでに読み込まれているフォント（例：Inter）。このプラグインは外部フォントを読み込みません。"
+
+#: assets/src/admin/screens/WidgetEditor.js:607
+msgid "Font size"
+msgstr "フォントサイズ"
+
+#: assets/src/admin/screens/WidgetEditor.js:609
+msgid "Font weight"
+msgstr "フォントの太さ"
+
+#: assets/src/admin/screens/WidgetEditor.js:613
+msgid "Regular"
+msgstr "標準"
+
+#: assets/src/admin/screens/WidgetEditor.js:614 assets/src/admin/screens/WidgetEditor.js:702
+msgid "Medium"
+msgstr "ミディアム"
+
+#: assets/src/admin/screens/WidgetEditor.js:615
+msgid "Semibold"
+msgstr "セミボールド"
+
+#: assets/src/admin/screens/WidgetEditor.js:616
+msgid "Bold"
+msgstr "ボールド"
+
+#: assets/src/admin/screens/WidgetEditor.js:617
+msgid "Extra bold"
+msgstr "エクストラボールド"
+
+#: assets/src/admin/screens/WidgetEditor.js:622
+msgid "Line height"
+msgstr "行の高さ"
+
+#: assets/src/admin/screens/WidgetEditor.js:623
+msgid "Letter spacing"
+msgstr "文字間隔"
+
+#: assets/src/admin/screens/WidgetEditor.js:623
+msgid "In tenths of a pixel, e.g. 5 = 0.5px."
+msgstr "0.1 ピクセル単位（例：5 = 0.5px）。"
+
+#: assets/src/admin/screens/WidgetEditor.js:626
+msgid "Text case"
+msgstr "大文字・小文字"
+
+#: assets/src/admin/screens/WidgetEditor.js:630
+msgid "As typed"
+msgstr "入力どおり"
+
+#: assets/src/admin/screens/WidgetEditor.js:638
+msgid "Text alignment"
+msgstr "文字の配置"
+
+#: assets/src/admin/screens/WidgetEditor.js:643
+msgid "Centre"
+msgstr "中央"
+
+#: assets/src/admin/screens/WidgetEditor.js:648
+msgid "Applies to button text, menu labels and contact bar labels. Labels, tooltips and screen-reader text are edited per action and in the Content tab."
+msgstr "ボタンのテキスト、メニューのラベル、連絡バーのラベルに適用されます。ラベル、ツールチップ、スクリーンリーダー用テキストは、各アクションと「コンテンツ」タブで編集します。"
+
+#: assets/src/admin/screens/WidgetEditor.js:658
+msgid "Button icon"
+msgstr "ボタンのアイコン"
+
+#: assets/src/admin/screens/WidgetEditor.js:660
+msgid "Default (chat bubble)"
+msgstr "デフォルト（吹き出し）"
+
+#: assets/src/admin/screens/WidgetEditor.js:660
+msgid "Action's icon"
+msgstr "アクションのアイコン"
+
+#: assets/src/admin/screens/WidgetEditor.js:666
+msgid "Close icon"
+msgstr "閉じるアイコン"
+
+#: assets/src/admin/screens/WidgetEditor.js:676 assets/src/admin/screens/WidgetEditor.js:678
+msgid "Icon size"
+msgstr "アイコンのサイズ"
+
+#: assets/src/admin/screens/WidgetEditor.js:681
+msgid "Rotate the icon when the menu opens"
+msgstr "メニューを開くときにアイコンを回転"
+
+#: assets/src/admin/screens/WidgetEditor.js:683
+msgid "Each action's icon and colours are chosen in the Actions library."
+msgstr "各アクションのアイコンと色はアクションライブラリで選択します。"
+
+#: assets/src/admin/screens/WidgetEditor.js:685
+msgid "Open Actions"
+msgstr "アクションを開く"
+
+#: assets/src/admin/screens/WidgetEditor.js:700 assets/src/admin/screens/WidgetEditor.js:714 assets/src/admin/screens/WidgetEditor.js:723 assets/src/admin/screens/WidgetEditor.js:737 assets/src/admin/screens/Widgets.js:251
+msgid "None"
+msgstr "なし"
+
+#: assets/src/admin/screens/WidgetEditor.js:701
+msgid "Subtle"
+msgstr "控えめ"
+
+#: assets/src/admin/screens/WidgetEditor.js:703
+msgid "Strong"
+msgstr "強め"
+
+#: assets/src/admin/screens/WidgetEditor.js:707
+msgid "Hover effect"
+msgstr "ホバー効果"
+
+#: assets/src/admin/screens/WidgetEditor.js:711
+msgid "Lift"
+msgstr "浮き上がる"
+
+#: assets/src/admin/screens/WidgetEditor.js:712
+msgid "Grow"
+msgstr "拡大"
+
+#: assets/src/admin/screens/WidgetEditor.js:713
+msgid "Glow"
+msgstr "光る"
+
+#: assets/src/admin/screens/WidgetEditor.js:718
+msgid "Attention effect"
+msgstr "注目効果"
+
+#: assets/src/admin/screens/WidgetEditor.js:719
+msgid "Repeats gently every few seconds. Use sparingly."
+msgstr "数秒ごとにやさしく繰り返します。使いすぎにご注意ください。"
+
+#: assets/src/admin/screens/WidgetEditor.js:724
+msgid "Pulse"
+msgstr "パルス"
+
+#: assets/src/admin/screens/WidgetEditor.js:725 assets/src/admin/screens/WidgetEditor.js:741
+msgid "Bounce"
+msgstr "バウンド"
+
+#: assets/src/admin/screens/WidgetEditor.js:726
+msgid "Shake"
+msgstr "シェイク"
+
+#: assets/src/admin/screens/WidgetEditor.js:733
+msgid "Entrance animation"
+msgstr "表示アニメーション"
+
+#: assets/src/admin/screens/WidgetEditor.js:738
+msgid "Fade"
+msgstr "フェード"
+
+#: assets/src/admin/screens/WidgetEditor.js:739
+msgid "Slide up"
+msgstr "スライドアップ"
+
+#: assets/src/admin/screens/WidgetEditor.js:740
+msgid "Zoom"
+msgstr "ズーム"
+
+#: assets/src/admin/screens/WidgetEditor.js:744
+msgid "Enable animations"
+msgstr "アニメーションを有効化"
+
+#: assets/src/admin/screens/WidgetEditor.js:744
+msgid "Turn off to remove all motion from this widget. Animations are always off for visitors who ask their device for reduced motion."
+msgstr "オフにすると、このウィジェットの動きをすべてなくします。デバイスで「視差効果を減らす」を設定している訪問者には、常にアニメーションがオフになります。"
+
+#: assets/src/admin/screens/WidgetEditor.js:75
+msgid "Circle"
+msgstr "円"
+
+#: assets/src/admin/screens/WidgetEditor.js:759
+msgid "Custom tablet position"
+msgstr "タブレット用の位置を設定"
+
+#: assets/src/admin/screens/WidgetEditor.js:759
+msgid "Off: tablets use the desktop position."
+msgstr "オフ：タブレットはデスクトップの位置を使います。"
+
+#: assets/src/admin/screens/WidgetEditor.js:76
+msgid "Squircle"
+msgstr "スクワークル"
+
+#. translators: %s: device
+#: assets/src/admin/screens/WidgetEditor.js:762
+#, php-format
+msgid "Screen position (%s)"
+msgstr "画面上の位置（%s）"
+
+#: assets/src/admin/screens/WidgetEditor.js:763
+msgid "Side offset"
+msgstr "横方向のオフセット"
+
+#: assets/src/admin/screens/WidgetEditor.js:764
+msgid "Vertical offset"
+msgstr "縦方向のオフセット"
+
+#: assets/src/admin/screens/WidgetEditor.js:77 assets/src/admin/screens/WidgetEditor.js:598
+msgid "Rounded"
+msgstr "角丸"
+
+#: assets/src/admin/screens/WidgetEditor.js:774
+msgid "Follow a schedule"
+msgstr "スケジュールに従う"
+
+#: assets/src/admin/screens/WidgetEditor.js:774
+msgid "Change what this widget shows depending on your business hours. Pages stay correct even when they are cached."
+msgstr "営業時間に応じてウィジェットの表示内容を切り替えます。ページがキャッシュされていても正しく表示されます。"
+
+#: assets/src/admin/screens/WidgetEditor.js:778
+msgid "Create a schedule"
+msgstr "スケジュールを作成"
+
+#: assets/src/admin/screens/WidgetEditor.js:779
+msgid "Set your opening hours once and reuse them in any widget."
+msgstr "営業時間を一度設定すれば、どのウィジェットでも使えます。"
+
+#: assets/src/admin/screens/WidgetEditor.js:78
+msgid "Square"
+msgstr "四角"
+
+#: assets/src/admin/screens/WidgetEditor.js:784
+msgid "Schedule"
+msgstr "スケジュール"
+
+#: assets/src/admin/screens/WidgetEditor.js:788
+msgid "Choose a schedule…"
+msgstr "スケジュールを選択…"
+
+#: assets/src/admin/screens/WidgetEditor.js:788
+msgid "open now"
+msgstr "営業中"
+
+#: assets/src/admin/screens/WidgetEditor.js:788
+msgid "closed now"
+msgstr "営業時間外"
+
+#: assets/src/admin/screens/WidgetEditor.js:79
+msgid "Pill"
+msgstr "ピル型"
+
+#: assets/src/admin/screens/WidgetEditor.js:80
+msgid "Custom"
+msgstr "カスタム"
+
+#: assets/src/admin/screens/WidgetEditor.js:804
+msgid "Outside opening hours"
+msgstr "営業時間外"
+
+#: assets/src/admin/screens/WidgetEditor.js:808
+msgid "Show after-hours actions"
+msgstr "営業時間外のアクションを表示"
+
+#: assets/src/admin/screens/WidgetEditor.js:809
+msgid "Hide the widget"
+msgstr "ウィジェットを非表示"
+
+#: assets/src/admin/screens/WidgetEditor.js:814
+msgid "When each action shows"
+msgstr "各アクションを表示するタイミング"
+
+#: assets/src/admin/screens/WidgetEditor.js:815
+msgid "Add actions on the Actions tab first."
+msgstr "まず「アクション」タブでアクションを追加してください。"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/WidgetEditor.js:821
+#, php-format
+msgid "When to show %s"
+msgstr "%s を表示するタイミング"
+
+#: assets/src/admin/screens/WidgetEditor.js:822
+msgid "Always"
+msgstr "常に"
+
+#: assets/src/admin/screens/WidgetEditor.js:823
+msgid "Only during opening hours"
+msgstr "営業時間中のみ"
+
+#: assets/src/admin/screens/WidgetEditor.js:824
+msgid "Only outside opening hours"
+msgstr "営業時間外のみ"
+
+#: assets/src/admin/screens/WidgetEditor.js:829
+msgid "No action shows during opening hours, so the widget will be hidden then."
+msgstr "営業時間中に表示されるアクションがないため、その間ウィジェットは非表示になります。"
+
+#: assets/src/admin/screens/WidgetEditor.js:830
+msgid "No action shows outside opening hours, so the widget will be hidden then."
+msgstr "営業時間外に表示されるアクションがないため、その間ウィジェットは非表示になります。"
+
+#: assets/src/admin/screens/WidgetEditor.js:831
+msgid "Example: show \"Call us\" only during opening hours and \"WhatsApp\" only outside them."
+msgstr "例：\"お電話ください\" は営業時間中のみ、\"WhatsApp\" は営業時間外のみ表示する。"
+
+#: assets/src/admin/screens/WidgetEditor.js:834
+msgid "The preview always shows every action."
+msgstr "プレビューでは常にすべてのアクションが表示されます。"
+
+#: assets/src/admin/screens/WidgetEditor.js:842
+msgid "Choose the devices that show this widget."
+msgstr "このウィジェットを表示するデバイスを選択してください。"
+
+#: assets/src/admin/screens/WidgetEditor.js:844
+msgid "Screens wider than 1024px"
+msgstr "1024px より広い画面"
+
+#: assets/src/admin/screens/WidgetEditor.js:845
+msgid "768–1024px"
+msgstr "768〜1024px"
+
+#: assets/src/admin/screens/WidgetEditor.js:846
+msgid "Up to 767px"
+msgstr "767px まで"
+
+#: assets/src/admin/screens/WidgetEditor.js:848
+msgid "This widget is hidden on all devices."
+msgstr "このウィジェットはすべてのデバイスで非表示です。"
+
+#. translators: %s: device
+#: assets/src/admin/screens/WidgetEditor.js:849
+#, php-format
+msgid "Hidden on %s, so the preview for this device is empty."
+msgstr "%s では非表示のため、このデバイスのプレビューは空です。"
+
+#: assets/src/admin/screens/WidgetEditor.js:851
+msgid "Pages"
+msgstr "ページ"
+
+#: assets/src/admin/screens/WidgetEditor.js:854
+msgid "When it appears"
+msgstr "表示のタイミング"
+
+#: assets/src/admin/screens/WidgetEditor.js:856
+msgid "After scrolling"
+msgstr "スクロール後"
+
+#: assets/src/admin/screens/WidgetEditor.js:857
+msgid "Unit"
+msgstr "単位"
+
+#: assets/src/admin/screens/WidgetEditor.js:857
+msgid "% of page"
+msgstr "ページの %"
+
+#: assets/src/admin/screens/WidgetEditor.js:858
+msgid "After a delay"
+msgstr "一定時間後"
+
+#: assets/src/admin/screens/WidgetEditor.js:858
+msgid "sec"
+msgstr "秒"
+
+#: assets/src/admin/screens/WidgetEditor.js:860
+msgid "Leave both at 0 to show the widget straight away. Once shown, it stays visible."
+msgstr "両方を 0 にするとウィジェットがすぐに表示されます。一度表示されると表示されたままになります。"
+
+#: assets/src/admin/screens/WidgetEditor.js:866
+msgid "Stacking order (z-index)"
+msgstr "重なり順（z-index）"
+
+#: assets/src/admin/screens/WidgetEditor.js:866
+msgid "Raise this if another element on your site covers the widget."
+msgstr "サイト上の別の要素がウィジェットを覆う場合は値を大きくしてください。"
+
+#: assets/src/admin/screens/WidgetEditor.js:867
+msgid "Extra CSS classes"
+msgstr "追加 CSS クラス"
+
+#: assets/src/admin/screens/WidgetEditor.js:867
+msgid "Space-separated, for your own styling."
+msgstr "スペース区切りで、独自のスタイル用に指定します。"
+
+#: assets/src/admin/screens/WidgetEditor.js:870
+msgid "Embed this widget"
+msgstr "このウィジェットを埋め込む"
+
+#: assets/src/admin/screens/WidgetEditor.js:872
+msgid "Shows the actions as buttons inside a page. Add display=\"floating\" to show it floating on that page only. In the block editor, use the \"Contact Widget\" block."
+msgstr "アクションをページ内のボタンとして表示します。そのページでのみフローティング表示するには display=\"floating\" を追加します。ブロックエディターでは \"連絡ウィジェット\" ブロックを使います。"
+
+#: assets/src/admin/screens/WidgetEditor.js:927
+msgid "Discard unsaved changes?"
+msgstr "保存されていない変更を破棄しますか？"
+
+#: assets/src/admin/screens/WidgetEditor.js:928
+msgid "Your changes to this widget have not been saved."
+msgstr "このウィジェットの変更は保存されていません。"
+
+#: assets/src/admin/screens/WidgetEditor.js:929
+msgid "Discard changes"
+msgstr "変更を破棄"
+
+#: assets/src/admin/screens/WidgetEditor.js:930
+msgid "Keep editing"
+msgstr "編集を続ける"
+
+#: assets/src/admin/screens/WidgetEditor.js:943
+msgid "Switch to a single button?"
+msgstr "シングルボタンに切り替えますか？"
+
+#: assets/src/admin/screens/WidgetEditor.js:944
+msgid "A single button opens one action. Only the first action in this widget will be kept."
+msgstr "シングルボタンは 1 つのアクションを開きます。このウィジェットでは最初のアクションだけが残ります。"
+
+#: assets/src/admin/screens/WidgetEditor.js:945
+msgid "Keep first action"
+msgstr "最初のアクションを残す"
+
+#. translators: 1: saved choice, 2: free choice
+#: assets/src/admin/screens/WidgetEditor.js:975
+#, php-format
+msgid "This widget is set to %1$s, which needs Bigloop Call Button Pro. Visitors see %2$s until Pro is active."
+msgstr "このウィジェットは %1$s に設定されていますが、これには Bigloop Call Button Pro が必要です。Pro が有効になるまで、訪問者には %2$s が表示されます。"
+
+#: assets/src/admin/screens/WidgetEditor.js:982
+msgid "Choices marked Pro come with Bigloop Call Button Pro."
+msgstr "Pro の印が付いた選択肢は Bigloop Call Button Pro で利用できます。"
+
+#: assets/src/admin/screens/Widgets.js:109
+msgid "Widget deleted."
+msgstr "ウィジェットを削除しました。"
+
+#: assets/src/admin/screens/Widgets.js:141
+msgid "Floating buttons, expandable menus and contact bars. There is no limit on how many you create."
+msgstr "フローティングボタン、展開メニュー、連絡バー。作成数に制限はありません。"
+
+#: assets/src/admin/screens/Widgets.js:150
+msgid "Widgets could not be loaded."
+msgstr "ウィジェットを読み込めませんでした。"
+
+#: assets/src/admin/screens/Widgets.js:160
+msgid "Search widgets"
+msgstr "ウィジェットを検索"
+
+#: assets/src/admin/screens/Widgets.js:161
+msgid "Search widgets…"
+msgstr "ウィジェットを検索…"
+
+#: assets/src/admin/screens/Widgets.js:17
+msgid "Single button"
+msgstr "シングルボタン"
+
+#: assets/src/admin/screens/Widgets.js:173
+msgid "Filter by status"
+msgstr "状態で絞り込み"
+
+#: assets/src/admin/screens/Widgets.js:175
+msgid "Any status"
+msgstr "すべての状態"
+
+#: assets/src/admin/screens/Widgets.js:18
+msgid "Expandable menu"
+msgstr "展開メニュー"
+
+#: assets/src/admin/screens/Widgets.js:181
+msgid "Sort by"
+msgstr "並べ替え"
+
+#: assets/src/admin/screens/Widgets.js:19
+msgid "Contact bar"
+msgstr "連絡バー"
+
+#: assets/src/admin/screens/Widgets.js:190
+msgid "Custom order"
+msgstr "カスタム順"
+
+#: assets/src/admin/screens/Widgets.js:191
+msgid "Name A–Z"
+msgstr "名前（A→Z）"
+
+#: assets/src/admin/screens/Widgets.js:192
+msgid "Newest first"
+msgstr "新しい順"
+
+#: assets/src/admin/screens/Widgets.js:193
+msgid "Oldest first"
+msgstr "古い順"
+
+#: assets/src/admin/screens/Widgets.js:194
+msgid "Most clicks"
+msgstr "クリック数が多い順"
+
+#: assets/src/admin/screens/Widgets.js:217
+msgid "Start with a floating call button, a WhatsApp button, a menu of several contact options, or a sticky contact bar for mobile."
+msgstr "フローティング通話ボタン、WhatsApp ボタン、複数の連絡方法をまとめたメニュー、モバイル向けの固定連絡バーから始めましょう。"
+
+#: assets/src/admin/screens/Widgets.js:228
+msgid "Shows on"
+msgstr "表示場所"
+
+#: assets/src/admin/screens/Widgets.js:230
+msgid "Created"
+msgstr "作成日"
+
+#: assets/src/admin/screens/Widgets.js:231
+msgid "Status"
+msgstr "状態"
+
+#: assets/src/admin/screens/Widgets.js:232
+msgid "Manage"
+msgstr "管理"
+
+#: assets/src/admin/screens/Widgets.js:256
+msgid "Opening hours only"
+msgstr "営業時間のみ"
+
+#: assets/src/admin/screens/Widgets.js:256
+msgid "Follows a schedule"
+msgstr "スケジュールに従う"
+
+#. translators: %s: widget name
+#: assets/src/admin/screens/Widgets.js:280
+#, php-format
+msgid "Move %s up"
+msgstr "%s を上へ移動"
+
+#. translators: %s: widget name
+#: assets/src/admin/screens/Widgets.js:283
+#, php-format
+msgid "Move %s down"
+msgstr "%s を下へ移動"
+
+#: assets/src/admin/screens/Widgets.js:290
+msgid "Preview on site"
+msgstr "サイトでプレビュー"
+
+#. translators: %s: widget name
+#: assets/src/admin/screens/Widgets.js:291
+#, php-format
+msgid "Preview %s on your site (opens in a new tab)"
+msgstr "%s をサイトでプレビュー（新しいタブで開きます）"
+
+#: assets/src/admin/screens/Widgets.js:306
+msgid "No widgets match your filters."
+msgstr "絞り込み条件に一致するウィジェットはありません。"
+
+#: assets/src/admin/screens/Widgets.js:316
+msgid "Pagination"
+msgstr "ページ送り"
+
+#. translators: 1: current page, 2: total pages, 3: total widgets
+#: assets/src/admin/screens/Widgets.js:318
+#, php-format
+msgid "Page %1$d of %2$d · %3$d widgets"
+msgstr "%2$d ページ中 %1$d ページ目 · %3$d 個のウィジェット"
+
+#: assets/src/admin/screens/Widgets.js:32
+msgid "Entire site"
+msgstr "サイト全体"
+
+#: assets/src/admin/screens/Widgets.js:322
+msgid "Previous"
+msgstr "前へ"
+
+#: assets/src/admin/screens/Widgets.js:325
+msgid "Next"
+msgstr "次へ"
+
+#: assets/src/admin/screens/Widgets.js:335
+msgid "The widget will be removed from your site. Its actions stay in your library. This cannot be undone."
+msgstr "ウィジェットはサイトから削除されます。アクションはライブラリに残ります。この操作は元に戻せません。"
+
+#: assets/src/admin/screens/Widgets.js:336
+msgid "Delete widget"
+msgstr "ウィジェットを削除"
+
+#: assets/src/admin/screens/Widgets.js:35
+msgid "Pages matching 1 condition"
+msgstr "1 つの条件に一致するページ"
+
+#. translators: %d: number of conditions
+#: assets/src/admin/screens/Widgets.js:38
+#, php-format
+msgid "Pages matching any of %d conditions"
+msgstr "%d 個の条件のいずれかに一致するページ"
+
+#. translators: %d: number of conditions
+#: assets/src/admin/screens/Widgets.js:39
+#, php-format
+msgid "Pages matching all %d conditions"
+msgstr "%d 個の条件すべてに一致するページ"
+
+#: assets/src/admin/screens/Widgets.js:49
+msgid "All devices"
+msgstr "すべてのデバイス"
+
+#: assets/src/admin/screens/Widgets.js:52
+msgid "No devices"
+msgstr "デバイスなし"
+
+#: assets/src/admin/screens/Widgets.js:88
+msgid "Widget enabled. It is now live on your site."
+msgstr "ウィジェットを有効にしました。サイトで公開中です。"
+
+#: assets/src/admin/screens/Widgets.js:88
+msgid "Widget disabled."
+msgstr "ウィジェットを無効にしました。"
+
+#: assets/src/admin/screens/Widgets.js:99
+msgid "Widget duplicated. The copy is disabled until you enable it."
+msgstr "ウィジェットを複製しました。コピーは有効にするまで無効のままです。"
+
+#: assets/src/block/index.js:30
+msgid "Choose a widget…"
+msgstr "ウィジェットを選択…"
+
+#: assets/src/block/index.js:55
+msgid "Buttons in the content"
+msgstr "コンテンツ内のボタン"
+
+#: assets/src/block/index.js:56
+msgid "Floating widget on this page"
+msgstr "このページのフローティングウィジェット"
+
+#: assets/src/block/index.js:89
+msgid "Choose which contact widget to show."
+msgstr "表示する連絡ウィジェットを選択してください。"
+
+#: assets/src/block/index.js:89
+msgid "You have no contact widgets yet. Create one under Bigloop Contact → Create Widget."
+msgstr "連絡ウィジェットはまだありません。Bigloop Contact → ウィジェットを作成 から作成してください。"
+
+#: assets/src/block/index.js:95
+msgid "This widget will float on the page when viewed on the site."
+msgstr "サイトで表示すると、このウィジェットはページ上にフローティング表示されます。"
+
+#: assets/src/block/index.js:99
+msgid "This widget is disabled, so nothing will show on the site. Enable it under Bigloop Contact → Contact Widgets."
+msgstr "このウィジェットは無効のため、サイトには何も表示されません。Bigloop Contact → 連絡ウィジェット で有効にしてください。"
+
+#: blocks/contact-widget/block.json
+msgctxt "block title"
+msgid "Contact Widget"
+msgstr "連絡ウィジェット"
+
+#: blocks/contact-widget/block.json
+msgctxt "block description"
+msgid "Show one of your Bigloop contact widgets as buttons in the content, or as a floating widget on this page."
+msgstr "Bigloop の連絡ウィジェットを、コンテンツ内のボタンまたはこのページのフローティングウィジェットとして表示します。"
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "call"
+msgstr "電話をかける"
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "phone"
+msgstr "電話"
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "whatsapp"
+msgstr "whatsapp"
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "contact"
+msgstr "連絡"
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "button"
+msgstr "ボタン"
+
+#: includes/Actions/ActionTypeRegistry.php:102 assets/src/admin/lib/labels.js:11
+msgid "Phone call"
+msgstr "電話をかける"
+
+#: includes/Actions/ActionTypeRegistry.php:103
+msgid "Starts a phone call on mobile devices and calling apps."
+msgstr "スマートフォンや通話アプリで電話をかけます。"
+
+#: includes/Actions/ActionTypeRegistry.php:113 includes/Actions/ActionTypeRegistry.php:135
+msgid "Phone number"
+msgstr "電話番号"
+
+#: includes/Actions/ActionTypeRegistry.php:116
+msgid "Include the country code for visitors calling from abroad. Add an extension after a comma."
+msgstr "海外から電話する訪問者のために国番号を含めてください。内線番号はカンマの後に追加します。"
+
+#: includes/Actions/ActionTypeRegistry.php:124 assets/src/admin/lib/labels.js:12
+msgid "SMS"
+msgstr "SMS"
+
+#: includes/Actions/ActionTypeRegistry.php:125
+msgid "Opens a new text message."
+msgstr "新しいテキストメッセージを開きます。"
+
+#: includes/Actions/ActionTypeRegistry.php:141 includes/Actions/ActionTypeRegistry.php:164
+msgid "Pre-filled message (optional)"
+msgstr "あらかじめ入力するメッセージ（任意）"
+
+#: includes/Actions/ActionTypeRegistry.php:151 assets/src/admin/lib/labels.js:13 assets/src/admin/screens/Pro.js:119
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#: includes/Actions/ActionTypeRegistry.php:152
+msgid "Opens a WhatsApp chat with your number."
+msgstr "あなたの番号との WhatsApp チャットを開きます。"
+
+#: includes/Actions/ActionTypeRegistry.php:173 assets/src/admin/lib/labels.js:14 assets/src/admin/screens/Pro.js:120
+msgid "Email"
+msgstr "メール"
+
+#: includes/Actions/ActionTypeRegistry.php:174
+msgid "Opens a new email in the visitor's mail app."
+msgstr "訪問者のメールアプリで新しいメールを開きます。"
+
+#: includes/Actions/ActionTypeRegistry.php:184
+msgid "Email address"
+msgstr "メールアドレス"
+
+#: includes/Actions/ActionTypeRegistry.php:190
+msgid "Subject (optional)"
+msgstr "件名（任意）"
+
+#: includes/Actions/ActionTypeRegistry.php:195
+msgid "Message (optional)"
+msgstr "メッセージ（任意）"
+
+#: includes/Actions/ActionTypeRegistry.php:209 assets/src/admin/lib/labels.js:15
+msgid "Map location"
+msgstr "地図上の場所"
+
+#: includes/Actions/ActionTypeRegistry.php:210
+msgid "Shows your location in Google Maps."
+msgstr "Google マップであなたの場所を表示します。"
+
+#: includes/Actions/ActionTypeRegistry.php:221
+msgid "Address, place name or coordinates"
+msgstr "住所、場所の名前、または座標"
+
+#: includes/Actions/ActionTypeRegistry.php:228
+msgid "Google Place ID (optional, for exact matching)"
+msgstr "Google プレイス ID（任意、正確な一致のため）"
+
+#: includes/Actions/ActionTypeRegistry.php:242 assets/src/admin/lib/labels.js:16
+msgid "Directions"
+msgstr "経路案内"
+
+#: includes/Actions/ActionTypeRegistry.php:243
+msgid "Opens turn-by-turn directions to your location."
+msgstr "あなたの場所までのナビゲーションを開きます。"
+
+#: includes/Actions/ActionTypeRegistry.php:254
+msgid "Destination address or coordinates"
+msgstr "目的地の住所または座標"
+
+#: includes/Actions/ActionTypeRegistry.php:261
+msgid "Google Place ID (optional)"
+msgstr "Google プレイス ID（任意）"
+
+#: includes/Actions/ActionTypeRegistry.php:275 assets/src/admin/lib/labels.js:18
+msgid "Appointment booking"
+msgstr "予約"
+
+#: includes/Actions/ActionTypeRegistry.php:276
+msgid "Links to your booking page or scheduling tool."
+msgstr "予約ページやスケジュール管理ツールにリンクします。"
+
+#: includes/Actions/ActionTypeRegistry.php:287
+msgid "Booking page URL"
+msgstr "予約ページの URL"
+
+#: includes/Actions/ActionTypeRegistry.php:297 assets/src/admin/lib/labels.js:17
+msgid "Website link"
+msgstr "ウェブサイトへのリンク"
+
+#: includes/Actions/ActionTypeRegistry.php:298
+msgid "Links to any web page, such as a contact form."
+msgstr "お問い合わせフォームなど、任意のウェブページにリンクします。"
+
+#: includes/Actions/ActionTypeRegistry.php:308
+msgid "Page URL"
+msgstr "ページの URL"
+
+#: includes/Actions/ActionTypeRegistry.php:318
+msgid "Custom link"
+msgstr "カスタムリンク"
+
+#: includes/Actions/ActionTypeRegistry.php:319
+msgid "Any link, including app links such as skype: or facetime:."
+msgstr "skype: や facetime: などのアプリリンクを含む、あらゆるリンク。"
+
+#: includes/Actions/ActionTypeRegistry.php:329
+msgid "Link"
+msgstr "リンク"
+
+#: includes/Actions/ActionTypeRegistry.php:339
+msgid "Telegram"
+msgstr "Telegram"
+
+#: includes/Actions/ActionTypeRegistry.php:340
+msgid "Opens a Telegram chat with your username."
+msgstr "あなたのユーザー名との Telegram チャットを開きます。"
+
+#: includes/Actions/ActionTypeRegistry.php:351
+msgid "Telegram username"
+msgstr "Telegram のユーザー名"
+
+#: includes/Actions/ActionTypeRegistry.php:355
+msgid "Telegram usernames are 5–32 characters: letters, numbers and underscores, starting with a letter."
+msgstr "Telegram のユーザー名は 5～32 文字で、英字・数字・アンダースコアを使い、英字で始まります。"
+
+#: includes/Actions/ActionTypeRegistry.php:363
+msgid "Messenger"
+msgstr "Messenger"
+
+#: includes/Actions/ActionTypeRegistry.php:364
+msgid "Opens a Facebook Messenger chat with your page."
+msgstr "あなたのページとの Facebook Messenger チャットを開きます。"
+
+#: includes/Actions/ActionTypeRegistry.php:375
+msgid "Facebook page username"
+msgstr "Facebook ページのユーザー名"
+
+#: includes/Actions/ActionTypeRegistry.php:379
+msgid "Use your page username (letters, numbers and dots), as in facebook.com/yourpage."
+msgstr "ページのユーザー名（英字・数字・ドット）を、facebook.com/yourpage のように使用します。"
+
+#: includes/Actions/ActionTypeRegistry.php:387
+msgid "Viber"
+msgstr "Viber"
+
+#: includes/Actions/ActionTypeRegistry.php:388
+msgid "Opens a Viber chat with your number (Viber app required)."
+msgstr "あなたの番号との Viber チャットを開きます（Viber アプリが必要です）。"
+
+#: includes/Actions/ActionTypeRegistry.php:401
+msgid "Signal"
+msgstr "Signal"
+
+#: includes/Actions/ActionTypeRegistry.php:402
+msgid "Opens a Signal chat with your number."
+msgstr "あなたの番号との Signal チャットを開きます。"
+
+#: includes/Actions/ActionTypeRegistry.php:416
+msgid "LINE"
+msgstr "LINE"
+
+#: includes/Actions/ActionTypeRegistry.php:417
+msgid "Opens your LINE account so visitors can add and message you."
+msgstr "訪問者があなたを友だち追加してメッセージを送れるよう、LINE アカウントを開きます。"
+
+#: includes/Actions/ActionTypeRegistry.php:428
+msgid "LINE Official Account ID"
+msgstr "LINE 公式アカウント ID"
+
+#: includes/Actions/ActionTypeRegistry.php:432
+msgid "Enter your LINE Official Account ID, as shown in LINE Official Account Manager (e.g. @yourshop)."
+msgstr "LINE Official Account Manager に表示されている LINE 公式アカウント ID を入力してください（例：@yourshop）。"
+
+#: includes/Actions/ActionTypeRegistry.php:95
+msgid "Phone number (with country code)"
+msgstr "電話番号（国番号付き）"
+
+#: includes/Actions/FieldValidator.php:110
+msgid "Phone numbers may contain digits, spaces, +, -, ( ) and an extension."
+msgstr "電話番号には数字、スペース、+、-、( ) と内線番号を使用できます。"
+
+#: includes/Actions/FieldValidator.php:115
+msgid "Enter a phone number with 3 to 17 digits."
+msgstr "3～17 桁の電話番号を入力してください。"
+
+#: includes/Actions/FieldValidator.php:45
+msgid "This field is required."
+msgstr "この項目は必須です。"
+
+#: includes/Actions/FieldValidator.php:48 includes/Domain/WidgetSanitizer.php:613
+msgid "Invalid value."
+msgstr "無効な値です。"
+
+#: includes/Actions/FieldValidator.php:59
+msgid "Enter the full international number including the country code, e.g. +1 555 123 4567."
+msgstr "国番号を含む完全な国際電話番号を入力してください（例：+1 555 123 4567）。"
+
+#: includes/Actions/FieldValidator.php:65
+msgid "Enter a valid email address."
+msgstr "有効なメールアドレスを入力してください。"
+
+#: includes/Actions/FieldValidator.php:71
+msgid "Enter a full web address starting with https:// or http://."
+msgstr "https:// または http:// で始まる完全なウェブアドレスを入力してください。"
+
+#: includes/Actions/FieldValidator.php:75
+msgid "Enter a full link with an allowed protocol (for example https://, tel:, sms: or mailto:)."
+msgstr "許可されたプロトコル（例：https://、tel:、sms:、mailto:）を含む完全なリンクを入力してください。"
+
+#. translators: %d: max characters
+#: includes/Actions/FieldValidator.php:79 includes/Actions/FieldValidator.php:92 includes/Domain/WidgetSanitizer.php:599 includes/Domain/ActionSanitizer.php:78
+#, php-format
+msgid "Use %d characters or fewer."
+msgstr "%d 文字以内で入力してください。"
+
+#: includes/Actions/FieldValidator.php:84
+msgid "Enter a valid username."
+msgstr "有効なユーザー名を入力してください。"
+
+#: includes/Actions/FieldValidator.php:87
+msgid "This does not look like a Google Place ID."
+msgstr "Google プレイス ID ではないようです。"
+
+#: includes/Admin/AdminApp.php:103
+msgid "Bigloop Contact admin assets are missing. If you installed from source, run \"npm run build\"."
+msgstr "Bigloop Contact の管理画面用ファイルが見つかりません。ソースからインストールした場合は \"npm run build\" を実行してください。"
+
+#: includes/Admin/AdminApp.php:225
+msgid "Dashboard"
+msgstr "ダッシュボード"
+
+#: includes/Admin/AdminApp.php:226 includes/Admin/Pages.php:59 includes/Admin/Pages.php:60 assets/src/admin/screens/Overview.js:54 assets/src/admin/screens/Settings.js:76 assets/src/admin/screens/Settings.js:93
+msgid "Settings"
+msgstr "設定"
+
+#: includes/Admin/AdminApp.php:229 assets/src/admin/App.js:130
+msgid "Get Pro"
+msgstr "Pro を入手"
+
+#: includes/Admin/AdminApp.php:41 includes/Admin/AdminApp.php:42 includes/Admin/AdminApp.php:53 includes/Admin/AdminApp.php:81 assets/src/admin/App.js:96
+msgid "Bigloop Contact"
+msgstr "Bigloop Contact"
+
+#: includes/Admin/AdminApp.php:82 assets/src/admin/screens/WidgetEditor.js:788
+msgid "Loading…"
+msgstr "読み込み中…"
+
+#: includes/Admin/AdminApp.php:83
+msgid "Bigloop Contact needs JavaScript enabled in your browser to show its dashboard."
+msgstr "Bigloop Contact のダッシュボードを表示するには、ブラウザで JavaScript を有効にする必要があります。"
+
+#: includes/Admin/Pages.php:29 includes/Admin/Pages.php:30 assets/src/admin/screens/Overview.js:36
+msgid "Overview"
+msgstr "概要"
+
+#: includes/Admin/Pages.php:34 includes/Admin/Pages.php:35 assets/src/admin/screens/Widgets.js:140
+msgid "Contact Widgets"
+msgstr "連絡ウィジェット"
+
+#: includes/Admin/Pages.php:39 includes/Admin/Pages.php:40
+msgid "Create Widget"
+msgstr "ウィジェットを作成"
+
+#: includes/Admin/Pages.php:44 includes/Admin/Pages.php:45 assets/src/admin/screens/Actions.js:102 assets/src/admin/screens/Actions.js:165 assets/src/admin/screens/WidgetEditor.js:245 assets/src/admin/screens/Widgets.js:227
+msgid "Actions"
+msgstr "アクション"
+
+#: includes/Admin/Pages.php:49 includes/Admin/Pages.php:50 includes/PostTypes/PostTypes.php:34 assets/src/admin/screens/Schedules.js:235
+msgid "Schedules"
+msgstr "スケジュール"
+
+#: includes/Admin/Pages.php:54 includes/Admin/Pages.php:55 assets/src/admin/screens/Analytics.js:210 assets/src/admin/screens/Settings.js:86
+msgid "Analytics"
+msgstr "アナリティクス"
+
+#: includes/Admin/Pages.php:64 includes/Admin/Pages.php:65 assets/src/admin/screens/Help.js:11
+msgid "Help & Support"
+msgstr "ヘルプとサポート"
+
+#: includes/Admin/Pages.php:69 includes/Admin/Pages.php:70
+msgid "Pro & Licensing"
+msgstr "Pro とライセンス"
+
+#: includes/Admin/PrivacyPolicy.php:26
+msgid "Bigloop Call Button & Contact Bar adds contact buttons (phone, WhatsApp, email and others) to this site. The text below describes what it stores. Adjust it to match your settings: remove the Google Analytics paragraph unless you turned on Google Analytics events, and the country paragraph unless you turned on country targeting."
+msgstr "Bigloop Call Button & Contact Bar は、このサイトに連絡ボタン（電話、WhatsApp、メールなど）を追加します。以下の文章は、保存する情報を説明しています。設定に合わせて調整してください。Google アナリティクスのイベントを有効にしていない場合は Google アナリティクスの段落を、国別ターゲティングを有効にしていない場合は国の段落を削除してください。"
+
+#: includes/Admin/PrivacyPolicy.php:27
+msgid "Suggested text:"
+msgstr "推奨テキスト："
+
+#: includes/Admin/PrivacyPolicy.php:28
+msgid "When you use one of the contact buttons on this site, we record anonymous usage statistics on our own server: which button was used, the type of device (desktop, tablet or mobile), the page and the time. We do not store your IP address, browser details, cookies or any information that identifies you, and these statistics are never shared with third parties."
+msgstr "このサイトの連絡ボタンを使用すると、どのボタンが使われたか、デバイスの種類（デスクトップ、タブレット、モバイル）、ページ、時刻といった匿名の利用統計を当サイトのサーバーに記録します。IP アドレス、ブラウザの情報、Cookie、その他あなたを特定できる情報は保存せず、これらの統計を第三者と共有することはありません。"
+
+#: includes/Admin/PrivacyPolicy.php:29
+msgid "If this site uses Google Analytics, a button click may also be reported to Google Analytics as an event, under Google's privacy policy."
+msgstr "このサイトが Google アナリティクスを使用している場合、ボタンのクリックは Google のプライバシーポリシーに基づき、イベントとして Google アナリティクスにも送信されることがあります。"
+
+#: includes/Admin/PrivacyPolicy.php:30
+msgid "Some buttons may be shown or hidden depending on your country. The country is provided by our hosting or CDN provider and is not stored on our server; your browser keeps the two-letter country code in session storage until you close the tab, so it is not looked up on every page. Choosing a button opens the corresponding app or service (for example your phone app, WhatsApp or email), and that service's own privacy policy applies."
+msgstr "一部のボタンは、あなたの国に応じて表示・非表示が切り替わることがあります。国の情報はホスティングまたは CDN プロバイダーから提供され、当サイトのサーバーには保存されません。毎回調べ直さないよう、ブラウザはタブを閉じるまで 2 文字の国コードをセッションストレージに保持します。ボタンを選ぶと対応するアプリやサービス（電話アプリ、WhatsApp、メールなど）が開き、そのサービスのプライバシーポリシーが適用されます。"
+
+#: includes/Admin/PrivacyPolicy.php:32 assets/src/admin/screens/Overview.js:200
+msgid "Bigloop Call Button & Contact Bar"
+msgstr "Bigloop Call Button & Contact Bar"
+
+#: includes/Conditions/ConditionRegistry.php:151
+msgid "Choose a condition."
+msgstr "条件を選択してください。"
+
+#: includes/Conditions/ConditionRegistry.php:155
+msgid "Choose how this condition should match."
+msgstr "この条件の一致方法を選択してください。"
+
+#: includes/Conditions/ConditionRegistry.php:193
+msgid "Choose a value for this condition."
+msgstr "この条件の値を選択してください。"
+
+#: includes/Conditions/ConditionRegistry.php:213 includes/Conditions/ConditionRegistry.php:351
+msgid "is"
+msgstr "である"
+
+#: includes/Conditions/ConditionRegistry.php:214
+msgid "is not"
+msgstr "ではない"
+
+#: includes/Conditions/ConditionRegistry.php:230
+msgid "Page"
+msgstr "ページ"
+
+#: includes/Conditions/ConditionRegistry.php:231 includes/Conditions/ConditionRegistry.php:243 includes/Conditions/ConditionRegistry.php:255 includes/Conditions/ConditionRegistry.php:270 includes/Conditions/ConditionRegistry.php:285 assets/src/admin/screens/WidgetEditor.js:244
+msgid "Content"
+msgstr "コンテンツ"
+
+#: includes/Conditions/ConditionRegistry.php:242
+msgid "Post"
+msgstr "投稿"
+
+#: includes/Conditions/ConditionRegistry.php:254
+msgid "Post type"
+msgstr "投稿タイプ"
+
+#: includes/Conditions/ConditionRegistry.php:269
+msgid "Category, tag or taxonomy"
+msgstr "カテゴリー、タグ、タクソノミー"
+
+#: includes/Conditions/ConditionRegistry.php:272
+msgid "has / is in"
+msgstr "含む / 属する"
+
+#: includes/Conditions/ConditionRegistry.php:273
+msgid "does not have"
+msgstr "含まない"
+
+#: includes/Conditions/ConditionRegistry.php:284
+msgid "Special page"
+msgstr "特別なページ"
+
+#: includes/Conditions/ConditionRegistry.php:299
+msgid "URL path"
+msgstr "URL パス"
+
+#: includes/Conditions/ConditionRegistry.php:300 includes/Conditions/ConditionRegistry.php:333
+msgid "Address"
+msgstr "アドレス"
+
+#: includes/Conditions/ConditionRegistry.php:302
+msgid "contains"
+msgstr "を含む"
+
+#: includes/Conditions/ConditionRegistry.php:303
+msgid "does not contain"
+msgstr "を含まない"
+
+#: includes/Conditions/ConditionRegistry.php:304
+msgid "starts with"
+msgstr "で始まる"
+
+#: includes/Conditions/ConditionRegistry.php:305
+msgid "ends with"
+msgstr "で終わる"
+
+#: includes/Conditions/ConditionRegistry.php:306
+msgid "is exactly"
+msgstr "と完全に一致"
+
+#: includes/Conditions/ConditionRegistry.php:332
+msgid "URL parameter"
+msgstr "URL パラメーター"
+
+#: includes/Conditions/ConditionRegistry.php:335
+msgid "is present"
+msgstr "がある"
+
+#: includes/Conditions/ConditionRegistry.php:336
+msgid "is not present"
+msgstr "がない"
+
+#: includes/Conditions/ConditionRegistry.php:337
+msgid "equals"
+msgstr "と等しい"
+
+#: includes/Conditions/ConditionRegistry.php:341
+msgid "Checked in the visitor's browser, so it works with page caching (e.g. ?utm_source=google)."
+msgstr "訪問者のブラウザで確認するため、ページキャッシュがあっても機能します（例：?utm_source=google）。"
+
+#: includes/Conditions/ConditionRegistry.php:349 includes/Conditions/ConditionRegistry.php:350 includes/Conditions/ConditionRegistry.php:364 includes/Conditions/ConditionRegistry.php:382
+msgid "Visitor"
+msgstr "訪問者"
+
+#: includes/Conditions/ConditionRegistry.php:363
+msgid "Country"
+msgstr "国"
+
+#: includes/Conditions/ConditionRegistry.php:366 includes/Conditions/ConditionRegistry.php:384
+msgid "is one of"
+msgstr "次のいずれか"
+
+#: includes/Conditions/ConditionRegistry.php:367 includes/Conditions/ConditionRegistry.php:385
+msgid "is not one of"
+msgstr "次のいずれでもない"
+
+#: includes/Conditions/ConditionRegistry.php:372
+msgid "Needs country detection turned on in Settings → Privacy & location."
+msgstr "設定 → プライバシーと位置情報で国の判定を有効にする必要があります。"
+
+#: includes/Conditions/ConditionRegistry.php:381
+msgid "Language"
+msgstr "言語"
+
+#: includes/Conditions/ConditionRegistry.php:393
+msgid "Uses the language chosen in WPML or Polylang, or the site language."
+msgstr "WPML または Polylang で選択された言語、またはサイトの言語を使用します。"
+
+#: includes/Conditions/ConditionRegistry.php:403
+msgid "Product"
+msgstr "商品"
+
+#: includes/Conditions/ConditionRegistry.php:416
+msgid "Product category"
+msgstr "商品カテゴリー"
+
+#: includes/Conditions/ConditionRegistry.php:419
+msgid "is in"
+msgstr "に含まれる"
+
+#: includes/Conditions/ConditionRegistry.php:420
+msgid "is not in"
+msgstr "に含まれない"
+
+#: includes/Conditions/ConditionRegistry.php:432
+msgid "Shop page"
+msgstr "ショップページ"
+
+#. translators: 1: required PHP version, 2: required WordPress version, 3: current PHP version, 4: current WordPress version.
+#: includes/Core/Requirements.php:44
+#, php-format
+msgid "Bigloop Call Button & Contact Bar requires PHP %1$s+ and WordPress %2$s+. This site runs PHP %3$s and WordPress %4$s. The plugin is inactive until the site is updated."
+msgstr "Bigloop Call Button & Contact Bar には PHP %1$s 以上と WordPress %2$s 以上が必要です。このサイトは PHP %3$s と WordPress %4$s で動作しています。サイトを更新するまでプラグインは無効のままです。"
+
+#: includes/Domain/ActionSanitizer.php:71
+msgid "Choose an action type."
+msgstr "アクションの種類を選択してください。"
+
+#: includes/Domain/ScheduleSanitizer.php:101
+msgid "Choose the first closed day."
+msgstr "休業の初日を選択してください。"
+
+#: includes/Domain/ScheduleSanitizer.php:109
+msgid "The last day must be on or after the first day."
+msgstr "最終日は初日と同じか、それ以降にしてください。"
+
+#: includes/Domain/ScheduleSanitizer.php:123
+msgid "Choose a date."
+msgstr "日付を選択してください。"
+
+#: includes/Domain/ScheduleSanitizer.php:127
+msgid "This date already has special hours."
+msgstr "この日付にはすでに特別な営業時間があります。"
+
+#: includes/Domain/ScheduleSanitizer.php:168
+msgid "Use times like 09:00 and 17:30."
+msgstr "09:00 や 17:30 のような時刻を使用してください。"
+
+#: includes/Domain/ScheduleSanitizer.php:172
+msgid "Opening and closing times must differ."
+msgstr "開始時刻と終了時刻は異なる必要があります。"
+
+#: includes/Domain/ScheduleSanitizer.php:65
+msgid "Give the schedule a name, e.g. \"Office hours\"."
+msgstr "スケジュールに名前を付けてください（例：\"営業時間\"）。"
+
+#: includes/Domain/ScheduleSanitizer.php:71
+msgid "Choose a timezone from the list."
+msgstr "リストからタイムゾーンを選択してください。"
+
+#: includes/Domain/ScheduleSanitizer.php:87 includes/Domain/ScheduleSanitizer.php:105
+msgid "Use a valid date."
+msgstr "有効な日付を使用してください。"
+
+#: includes/Domain/ScheduleSanitizer.php:93
+msgid "The end date must be on or after the start date."
+msgstr "終了日は開始日と同じか、それ以降にしてください。"
+
+#: includes/Domain/WidgetSanitizer.php:383
+msgid "Choose a widget type."
+msgstr "ウィジェットの種類を選択してください。"
+
+#: includes/Domain/WidgetSanitizer.php:390
+msgid "Use 100 characters or fewer."
+msgstr "100 文字以内で入力してください。"
+
+#: includes/Domain/WidgetSanitizer.php:393
+msgid "Give the widget a name so you can find it later."
+msgstr "後で見つけられるよう、ウィジェットに名前を付けてください。"
+
+#: includes/Domain/WidgetSanitizer.php:398 includes/Domain/ActionSanitizer.php:112 includes/Domain/ActionSanitizer.php:118
+msgid "Must be true or false."
+msgstr "true または false である必要があります。"
+
+#: includes/Domain/WidgetSanitizer.php:414
+msgid "This action no longer exists. Remove it from the widget."
+msgstr "このアクションは存在しません。ウィジェットから削除してください。"
+
+#: includes/Domain/WidgetSanitizer.php:423
+msgid "Use 60 characters or fewer."
+msgstr "60 文字以内で入力してください。"
+
+#: includes/Domain/WidgetSanitizer.php:428
+msgid "Choose when this action is shown."
+msgstr "このアクションを表示するタイミングを選択してください。"
+
+#: includes/Domain/WidgetSanitizer.php:441
+msgid "Choose a schedule."
+msgstr "スケジュールを選択してください。"
+
+#: includes/Domain/WidgetSanitizer.php:444
+msgid "This schedule no longer exists. Choose another one."
+msgstr "このスケジュールは存在しません。別のスケジュールを選択してください。"
+
+#: includes/Domain/WidgetSanitizer.php:449
+msgid "Choose which schedule this widget follows."
+msgstr "このウィジェットが従うスケジュールを選択してください。"
+
+#: includes/Domain/WidgetSanitizer.php:460
+msgid "A single button opens one action. Choose \"Expandable menu\" or \"Contact bar\" to show several."
+msgstr "シングルボタンは 1 つのアクションを開きます。複数表示するには \"展開メニュー\" または \"連絡バー\" を選択してください。"
+
+#: includes/Domain/WidgetSanitizer.php:463 includes/REST/WidgetsController.php:397
+msgid "Add at least one action before enabling this widget."
+msgstr "このウィジェットを有効にする前に、アクションを 1 つ以上追加してください。"
+
+#: includes/Domain/WidgetSanitizer.php:601
+msgid "Enter a font family name only, e.g. Inter or Open Sans."
+msgstr "フォントファミリー名のみを入力してください（例：Inter、Open Sans）。"
+
+#. translators: 1: minimum, 2: maximum
+#: includes/Domain/WidgetSanitizer.php:605
+#, php-format
+msgid "Enter a whole number between %1$d and %2$d."
+msgstr "%1$d～%2$d の整数を入力してください。"
+
+#: includes/Domain/WidgetSanitizer.php:607 includes/Domain/ActionSanitizer.php:102
+msgid "Use a hex colour such as #1a73e8."
+msgstr "#1a73e8 のような 16 進数のカラーコードを使用してください。"
+
+#: includes/Domain/WidgetSanitizer.php:609 includes/Domain/ActionSanitizer.php:94
+msgid "Choose an icon from the library."
+msgstr "ライブラリからアイコンを選択してください。"
+
+#: includes/Domain/WidgetSanitizer.php:611
+msgid "Choose one of the available options."
+msgstr "利用可能なオプションから 1 つ選択してください。"
+
+#. translators: %s: widget name
+#: includes/Frontend/FrontendController.php:349
+#, php-format
+msgid "Preview: %s"
+msgstr "プレビュー：%s"
+
+#: includes/Integrations/Elementor/ContactWidget.php:106 assets/src/block/index.js:52
+msgid "Display"
+msgstr "表示"
+
+#: includes/Integrations/Elementor/ContactWidget.php:109
+msgid "Buttons in the page"
+msgstr "ページ内のボタン"
+
+#: includes/Integrations/Elementor/ContactWidget.php:110
+msgid "Floating on this page"
+msgstr "このページでフローティング表示"
+
+#: includes/Integrations/Elementor/ContactWidget.php:118 assets/src/block/index.js:63
+msgid "Alignment"
+msgstr "配置"
+
+#: includes/Integrations/Elementor/ContactWidget.php:122 assets/src/admin/screens/WidgetEditor.js:642 assets/src/block/index.js:66
+msgid "Left"
+msgstr "左"
+
+#: includes/Integrations/Elementor/ContactWidget.php:126 assets/src/block/index.js:67
+msgid "Center"
+msgstr "中央"
+
+#: includes/Integrations/Elementor/ContactWidget.php:130 assets/src/admin/screens/WidgetEditor.js:644 assets/src/block/index.js:68
+msgid "Right"
+msgstr "右"
+
+#. translators: %s: link to the widgets screen
+#: includes/Integrations/Elementor/ContactWidget.php:144
+#, php-format
+msgid "Design the widget and its actions in %s."
+msgstr "ウィジェットとそのアクションは %s でデザインします。"
+
+#: includes/Integrations/Elementor/ContactWidget.php:145
+msgid "Bigloop Contact → Contact Widgets"
+msgstr "Bigloop Contact → 連絡ウィジェット"
+
+#: includes/Integrations/Elementor/ContactWidget.php:177
+msgid "Choose a contact widget in the panel."
+msgstr "パネルで連絡ウィジェットを選択してください。"
+
+#: includes/Integrations/Elementor/ContactWidget.php:179
+msgid "This widget floats on the page. Preview the page to see it."
+msgstr "このウィジェットはページ上にフローティング表示されます。確認するにはページをプレビューしてください。"
+
+#: includes/Integrations/Elementor/ContactWidget.php:181
+msgid "This contact widget is disabled or has no active actions."
+msgstr "この連絡ウィジェットは無効になっているか、有効なアクションがありません。"
+
+#: includes/Integrations/Elementor/ContactWidget.php:37
+msgid "Contact Widget"
+msgstr "連絡ウィジェット"
+
+#: includes/Integrations/Elementor/ContactWidget.php:73
+msgid "— Choose a widget —"
+msgstr "— ウィジェットを選択 —"
+
+#. translators: %s: widget name
+#: includes/Integrations/Elementor/ContactWidget.php:79
+#, php-format
+msgid "%s (disabled)"
+msgstr "%s（無効）"
+
+#: includes/Integrations/Elementor/ContactWidget.php:92 assets/src/block/index.js:39
+msgid "Contact widget"
+msgstr "連絡ウィジェット"
+
+#: includes/Integrations/Elementor/ContactWidget.php:97 assets/src/admin/screens/Widgets.js:226 assets/src/block/index.js:49
+msgid "Widget"
+msgstr "ウィジェット"
+
+#: includes/PostTypes/PostTypes.php:32
+msgid "Contact widgets"
+msgstr "連絡ウィジェット"
+
+#: includes/PostTypes/PostTypes.php:33 assets/src/admin/screens/Overview.js:95
+msgid "Contact actions"
+msgstr "連絡アクション"
+
+#: includes/PostTypes/PostTypes.php:35 assets/src/admin/components/PresetsModal.js:107
+msgid "Design presets"
+msgstr "デザインプリセット"
+
+#: includes/Presets/BuiltinPresets.php:100
+msgid "WhatsApp Green"
+msgstr "WhatsApp グリーン"
+
+#: includes/Presets/BuiltinPresets.php:101
+msgid "WhatsApp-style green, darkened slightly so white text stays readable."
+msgstr "WhatsApp 風のグリーン。白い文字が読みやすいよう少し暗めにしています。"
+
+#: includes/Presets/BuiltinPresets.php:132
+msgid "Professional Business"
+msgstr "プロフェッショナル"
+
+#: includes/Presets/BuiltinPresets.php:133
+msgid "Navy squircle, refined type and a subtle border."
+msgstr "ネイビーのスクワークル、洗練された文字、さりげない枠線。"
+
+#: includes/Presets/BuiltinPresets.php:168
+msgid "Medical Practice"
+msgstr "医療機関"
+
+#: includes/Presets/BuiltinPresets.php:169
+msgid "Calm teal, soft rounded corners, reassuring and clear."
+msgstr "落ち着いたティール、柔らかな角丸、安心感がありわかりやすいデザイン。"
+
+#: includes/Presets/BuiltinPresets.php:202
+msgid "Restaurant"
+msgstr "レストラン"
+
+#: includes/Presets/BuiltinPresets.php:203
+msgid "Warm terracotta pill with \"Reserve\" energy."
+msgstr "「予約」を促す、温かみのあるテラコッタのピル型。"
+
+#: includes/Presets/BuiltinPresets.php:237
+msgid "Real Estate"
+msgstr "不動産"
+
+#: includes/Presets/BuiltinPresets.php:238
+msgid "Charcoal and gold, premium and understated."
+msgstr "チャコールとゴールド、上品で控えめ。"
+
+#: includes/Presets/BuiltinPresets.php:26
+msgid "Modern Minimal"
+msgstr "モダンミニマル"
+
+#: includes/Presets/BuiltinPresets.php:27
+msgid "Squircle shape, frosted white button, quiet shadows."
+msgstr "スクワークル形、すりガラス風の白いボタン、控えめな影。"
+
+#: includes/Presets/BuiltinPresets.php:275
+msgid "Service Business"
+msgstr "サービス業"
+
+#: includes/Presets/BuiltinPresets.php:276
+msgid "Bold blue, big tap target, built for \"call now\"."
+msgstr "鮮やかなブルー、大きなタップ領域。「今すぐ電話」のために。"
+
+#: includes/Presets/BuiltinPresets.php:309
+msgid "Dark Modern"
+msgstr "モダンダーク"
+
+#: includes/Presets/BuiltinPresets.php:310
+msgid "Near-black squircle with a soft glow on hover."
+msgstr "ほぼ黒のスクワークル。ホバー時にやわらかく光ります。"
+
+#: includes/Presets/BuiltinPresets.php:347
+msgid "Colorful Contact Bar"
+msgstr "カラフルな連絡バー"
+
+#: includes/Presets/BuiltinPresets.php:348
+msgid "Each action in its own colour, edge to edge."
+msgstr "各アクションがそれぞれの色で、端から端まで。"
+
+#: includes/Presets/BuiltinPresets.php:66
+msgid "Classic Call Button"
+msgstr "クラシックな通話ボタン"
+
+#: includes/Presets/BuiltinPresets.php:67
+msgid "The familiar green circle with a gentle pulse."
+msgstr "おなじみの緑の丸ボタンに、やさしいパルス。"
+
+#: includes/Rendering/Renderer.php:182
+msgid "Contact us"
+msgstr "お問い合わせ"
+
+#: includes/Rendering/Renderer.php:183 includes/Rendering/Renderer.php:249
+msgid "Contact options"
+msgstr "連絡方法"
+
+#: includes/REST/ActionsController.php:406
+msgid "Action not found."
+msgstr "アクションが見つかりません。"
+
+#: includes/REST/AnalyticsController.php:138
+msgid "You are not allowed to view these statistics."
+msgstr "この統計を表示する権限がありません。"
+
+#: includes/REST/AnalyticsController.php:175
+msgid "Choose a valid date range."
+msgstr "有効な期間を選択してください。"
+
+#: includes/REST/AnalyticsController.php:179
+msgid "Choose a range of two years or less."
+msgstr "2 年以内の期間を選択してください。"
+
+#: includes/REST/Controller.php:38
+msgid "You are not allowed to manage Bigloop Contact."
+msgstr "Bigloop Contact を管理する権限がありません。"
+
+#: includes/REST/PresetsController.php:238
+msgid "Give the preset a name (up to 60 characters)."
+msgstr "プリセットに名前を付けてください（60 文字以内）。"
+
+#: includes/REST/PresetsController.php:242
+msgid "Use 160 characters or fewer."
+msgstr "160 文字以内で入力してください。"
+
+#: includes/REST/PresetsController.php:247
+msgid "A preset needs at least one style setting."
+msgstr "プリセットには少なくとも 1 つのスタイル設定が必要です。"
+
+#: includes/REST/PresetsController.php:293
+msgid "Preset not found."
+msgstr "プリセットが見つかりません。"
+
+#. translators: %s: schedule name
+#: includes/REST/SchedulesController.php:266 includes/REST/PresetsController.php:216 includes/REST/ActionsController.php:326 includes/Repositories/WidgetRepository.php:61
+#, php-format
+msgid "%s (copy)"
+msgstr "%s（コピー）"
+
+#: includes/REST/SchedulesController.php:381
+msgid "Schedule not found."
+msgstr "スケジュールが見つかりません。"
+
+#: includes/REST/SettingsController.php:79
+msgid "Some settings are invalid. Nothing was saved."
+msgstr "一部の設定が無効です。何も保存されていません。"
+
+#: includes/REST/WidgetsController.php:412
+msgid "Provide the widget ids in order."
+msgstr "ウィジェット ID を順番に指定してください。"
+
+#: includes/REST/WidgetsController.php:450 includes/Repositories/WidgetRepository.php:56
+msgid "Widget not found."
+msgstr "ウィジェットが見つかりません。"
+
+#: includes/REST/WidgetsController.php:462 includes/REST/SchedulesController.php:393 includes/REST/PresetsController.php:252 includes/REST/ActionsController.php:418 assets/src/admin/components/ActionEditor.js:201
+msgid "Please fix the highlighted fields."
+msgstr "強調表示された項目を修正してください。"
+
+#: includes/Settings/Settings.php:80
+msgid "Use letters, numbers and underscores, starting with a letter."
+msgstr "英字・数字・アンダースコアを使い、英字で始めてください。"
+
+#: includes/Settings/Settings.php:98
+msgid "Use a server variable name containing GEO or COUNTRY, e.g. GEOIP_COUNTRY_CODE."
+msgstr "GEO または COUNTRY を含むサーバー変数名を使用してください（例：GEOIP_COUNTRY_CODE）。"

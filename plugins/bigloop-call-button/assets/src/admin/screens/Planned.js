@@ -22,16 +22,16 @@ export default function Planned( { route, boot, navigate } ) {
 			<Card>
 				<EmptyState
 					icon={ c.icon }
-					title={ __( 'This section is being built', 'bigloop-call-button' ) }
+					title={ __( 'This section is being built', 'bigloop-call-button-contact-bar' ) }
 					action={
 						<Button variant="secondary" href={ boot.pages.overview.url } onClick={ linkHandler( navigate, 'overview' ) }>
-							{ __( 'Back to Overview', 'bigloop-call-button' ) }
+							{ __( 'Back to Overview', 'bigloop-call-button-contact-bar' ) }
 						</Button>
 					}
 				>
 					<p>{ c.lead }</p>
 					<p style={ { marginTop: 12 } }>
-						<Badge tone="info">{ __( 'In development', 'bigloop-call-button' ) }</Badge>
+						<Badge tone="info">{ __( 'In development', 'bigloop-call-button-contact-bar' ) }</Badge>
 					</p>
 				</EmptyState>
 			</Card>

@@ -62,11 +62,11 @@ export default function MultiPicker( { label, value = [], onChange, options, sea
 		<div className={ cx( 'bl-field', 'blcb-mp', error && 'has-error' ) }>
 			{ label && <label className="bl-field__label" htmlFor={ id }>{ label }</label> }
 			{ value.length > 0 && (
-				<ul className="blcb-mp__chips" aria-label={ __( 'Selected', 'bigloop-call-button' ) }>
+				<ul className="blcb-mp__chips" aria-label={ __( 'Selected', 'bigloop-call-button-contact-bar' ) }>
 					{ value.map( ( v ) => (
 						<li key={ v } className="blcb-mp__chip">
 							{ labelOf( v ) }
-							<button type="button" onClick={ () => toggle( v ) } aria-label={ sprintf( /* translators: %s: item */ __( 'Remove %s', 'bigloop-call-button' ), labelOf( v ) ) }>
+							<button type="button" onClick={ () => toggle( v ) } aria-label={ sprintf( /* translators: %s: item */ __( 'Remove %s', 'bigloop-call-button-contact-bar' ), labelOf( v ) ) }>
 								<X size={ 12 } aria-hidden="true" />
 							</button>
 						</li>
@@ -79,7 +79,7 @@ export default function MultiPicker( { label, value = [], onChange, options, sea
 				role="combobox"
 				aria-autocomplete="list"
 				className="bl-input"
-				placeholder={ placeholder || __( 'Search…', 'bigloop-call-button' ) }
+				placeholder={ placeholder || __( 'Search…', 'bigloop-call-button-contact-bar' ) }
 				value={ query }
 				onFocus={ () => setOpen( true ) }
 				onChange={ ( e ) => {
@@ -100,7 +100,7 @@ export default function MultiPicker( { label, value = [], onChange, options, sea
 							</button>
 						</li>
 					) ) }
-					{ results.length === 0 && <li className="blcb-mp__none bl-muted">{ search && ! query ? __( 'Type to search…', 'bigloop-call-button' ) : __( 'No matches', 'bigloop-call-button' ) }</li> }
+					{ results.length === 0 && <li className="blcb-mp__none bl-muted">{ search && ! query ? __( 'Type to search…', 'bigloop-call-button-contact-bar' ) : __( 'No matches', 'bigloop-call-button-contact-bar' ) }</li> }
 				</ul>
 			) }
 			{ error && <p className="bl-field__error" role="alert">{ error }</p> }

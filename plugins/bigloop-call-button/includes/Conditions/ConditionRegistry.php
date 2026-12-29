@@ -148,11 +148,11 @@ final class ConditionRegistry {
 		$raw       = is_array( $raw ) ? $raw : array();
 		$condition = $this->get( (string) ( $raw['type'] ?? '' ) );
 		if ( ! $condition ) {
-			return array( 'error' => __( 'Choose a condition.', 'bigloop-call-button' ) );
+			return array( 'error' => __( 'Choose a condition.', 'bigloop-call-button-contact-bar' ) );
 		}
 		$op = (string) ( $raw['op'] ?? '' );
 		if ( ! array_key_exists( $op, $condition->operators() ) ) {
-			return array( 'error' => __( 'Choose how this condition should match.', 'bigloop-call-button' ) );
+			return array( 'error' => __( 'Choose how this condition should match.', 'bigloop-call-button-contact-bar' ) );
 		}
 
 		$kind  = $condition->value_kind();
@@ -190,7 +190,7 @@ final class ConditionRegistry {
 		}
 
 		if ( null === $clean ) {
-			return array( 'error' => __( 'Choose a value for this condition.', 'bigloop-call-button' ) );
+			return array( 'error' => __( 'Choose a value for this condition.', 'bigloop-call-button-contact-bar' ) );
 		}
 		return array(
 			'rule' => array(
@@ -210,8 +210,8 @@ final class ConditionRegistry {
 	public static function with_defaults( array $env = array() ): self {
 		$r      = new self();
 		$is     = array(
-			'is'     => __( 'is', 'bigloop-call-button' ),
-			'is_not' => __( 'is not', 'bigloop-call-button' ),
+			'is'     => __( 'is', 'bigloop-call-button-contact-bar' ),
+			'is_not' => __( 'is not', 'bigloop-call-button-contact-bar' ),
 		);
 		$in_ids = static function ( array $rule, Context $ctx ): bool {
 			$hit = $ctx->get( 'singular' ) && in_array( (int) $ctx->get( 'object_id' ), (array) $rule['value'], true );
@@ -227,8 +227,8 @@ final class ConditionRegistry {
 			new Condition(
 				'page',
 				array(
-					'label'     => __( 'Page', 'bigloop-call-button' ),
-					'group'     => __( 'Content', 'bigloop-call-button' ),
+					'label'     => __( 'Page', 'bigloop-call-button-contact-bar' ),
+					'group'     => __( 'Content', 'bigloop-call-button-contact-bar' ),
 					'operators' => $is,
 					'value'     => 'ids:page',
 					'evaluate'  => $in_ids,
@@ -239,8 +239,8 @@ final class ConditionRegistry {
 			new Condition(
 				'post',
 				array(
-					'label'     => __( 'Post', 'bigloop-call-button' ),
-					'group'     => __( 'Content', 'bigloop-call-button' ),
+					'label'     => __( 'Post', 'bigloop-call-button-contact-bar' ),
+					'group'     => __( 'Content', 'bigloop-call-button-contact-bar' ),
 					'operators' => $is,
 					'value'     => 'ids:post',
 					'evaluate'  => $in_ids,
@@ -251,8 +251,8 @@ final class ConditionRegistry {
 			new Condition(
 				'post_type',
 				array(
-					'label'     => __( 'Post type', 'bigloop-call-button' ),
-					'group'     => __( 'Content', 'bigloop-call-button' ),
+					'label'     => __( 'Post type', 'bigloop-call-button-contact-bar' ),
+					'group'     => __( 'Content', 'bigloop-call-button-contact-bar' ),
 					'operators' => $is,
 					'value'     => 'strings:post_types',
 					'evaluate'  => static function ( array $rule, Context $ctx ): bool {
@@ -266,11 +266,11 @@ final class ConditionRegistry {
 			new Condition(
 				'taxonomy',
 				array(
-					'label'     => __( 'Category, tag or taxonomy', 'bigloop-call-button' ),
-					'group'     => __( 'Content', 'bigloop-call-button' ),
+					'label'     => __( 'Category, tag or taxonomy', 'bigloop-call-button-contact-bar' ),
+					'group'     => __( 'Content', 'bigloop-call-button-contact-bar' ),
 					'operators' => array(
-						'is'     => __( 'has / is in', 'bigloop-call-button' ),
-						'is_not' => __( 'does not have', 'bigloop-call-button' ),
+						'is'     => __( 'has / is in', 'bigloop-call-button-contact-bar' ),
+						'is_not' => __( 'does not have', 'bigloop-call-button-contact-bar' ),
 					),
 					'value'     => 'terms',
 					'evaluate'  => $terms,
@@ -281,8 +281,8 @@ final class ConditionRegistry {
 			new Condition(
 				'special',
 				array(
-					'label'     => __( 'Special page', 'bigloop-call-button' ),
-					'group'     => __( 'Content', 'bigloop-call-button' ),
+					'label'     => __( 'Special page', 'bigloop-call-button-contact-bar' ),
+					'group'     => __( 'Content', 'bigloop-call-button-contact-bar' ),
 					'operators' => $is,
 					'value'     => 'choice:front|blog|search|404|archive',
 					'evaluate'  => static function ( array $rule, Context $ctx ): bool {
@@ -296,14 +296,14 @@ final class ConditionRegistry {
 			new Condition(
 				'url',
 				array(
-					'label'     => __( 'URL path', 'bigloop-call-button' ),
-					'group'     => __( 'Address', 'bigloop-call-button' ),
+					'label'     => __( 'URL path', 'bigloop-call-button-contact-bar' ),
+					'group'     => __( 'Address', 'bigloop-call-button-contact-bar' ),
 					'operators' => array(
-						'contains'     => __( 'contains', 'bigloop-call-button' ),
-						'not_contains' => __( 'does not contain', 'bigloop-call-button' ),
-						'starts_with'  => __( 'starts with', 'bigloop-call-button' ),
-						'ends_with'    => __( 'ends with', 'bigloop-call-button' ),
-						'equals'       => __( 'is exactly', 'bigloop-call-button' ),
+						'contains'     => __( 'contains', 'bigloop-call-button-contact-bar' ),
+						'not_contains' => __( 'does not contain', 'bigloop-call-button-contact-bar' ),
+						'starts_with'  => __( 'starts with', 'bigloop-call-button-contact-bar' ),
+						'ends_with'    => __( 'ends with', 'bigloop-call-button-contact-bar' ),
+						'equals'       => __( 'is exactly', 'bigloop-call-button-contact-bar' ),
 					),
 					'value'     => 'text',
 					'evaluate'  => static function ( array $rule, Context $ctx ): bool {
@@ -329,16 +329,16 @@ final class ConditionRegistry {
 			new Condition(
 				'url_param',
 				array(
-					'label'     => __( 'URL parameter', 'bigloop-call-button' ),
-					'group'     => __( 'Address', 'bigloop-call-button' ),
+					'label'     => __( 'URL parameter', 'bigloop-call-button-contact-bar' ),
+					'group'     => __( 'Address', 'bigloop-call-button-contact-bar' ),
 					'operators' => array(
-						'exists'     => __( 'is present', 'bigloop-call-button' ),
-						'not_exists' => __( 'is not present', 'bigloop-call-button' ),
-						'equals'     => __( 'equals', 'bigloop-call-button' ),
+						'exists'     => __( 'is present', 'bigloop-call-button-contact-bar' ),
+						'not_exists' => __( 'is not present', 'bigloop-call-button-contact-bar' ),
+						'equals'     => __( 'equals', 'bigloop-call-button-contact-bar' ),
 					),
 					'value'     => 'kv',
 					'side'      => 'client',
-					'note'      => __( 'Checked in the visitor\'s browser, so it works with page caching (e.g. ?utm_source=google).', 'bigloop-call-button' ),
+					'note'      => __( 'Checked in the visitor\'s browser, so it works with page caching (e.g. ?utm_source=google).', 'bigloop-call-button-contact-bar' ),
 				)
 			)
 		);
@@ -346,9 +346,9 @@ final class ConditionRegistry {
 			new Condition(
 				'login',
 				array(
-					'label'     => __( 'Visitor', 'bigloop-call-button' ),
-					'group'     => __( 'Visitor', 'bigloop-call-button' ),
-					'operators' => array( 'is' => __( 'is', 'bigloop-call-button' ) ),
+					'label'     => __( 'Visitor', 'bigloop-call-button-contact-bar' ),
+					'group'     => __( 'Visitor', 'bigloop-call-button-contact-bar' ),
+					'operators' => array( 'is' => __( 'is', 'bigloop-call-button-contact-bar' ) ),
 					'value'     => 'choice:logged_in|logged_out',
 					'evaluate'  => static function ( array $rule, Context $ctx ): bool {
 						return ( 'logged_in' === $rule['value'] ) === (bool) $ctx->get( 'logged_in' );
@@ -360,16 +360,37 @@ final class ConditionRegistry {
 			new Condition(
 				'country',
 				array(
-					'label'     => __( 'Country', 'bigloop-call-button' ),
-					'group'     => __( 'Visitor', 'bigloop-call-button' ),
+					'label'     => __( 'Country', 'bigloop-call-button-contact-bar' ),
+					'group'     => __( 'Visitor', 'bigloop-call-button-contact-bar' ),
 					'operators' => array(
-						'in'     => __( 'is one of', 'bigloop-call-button' ),
-						'not_in' => __( 'is not one of', 'bigloop-call-button' ),
+						'in'     => __( 'is one of', 'bigloop-call-button-contact-bar' ),
+						'not_in' => __( 'is not one of', 'bigloop-call-button-contact-bar' ),
 					),
 					'value'     => 'strings:countries',
 					'side'      => 'client',
 					'available' => ! empty( $env['geo'] ),
-					'note'      => __( 'Needs country detection turned on in Settings → Privacy & location.', 'bigloop-call-button' ),
+					'note'      => __( 'Needs country detection turned on in Settings → Privacy & location.', 'bigloop-call-button-contact-bar' ),
+				)
+			)
+		);
+
+		$r->register(
+			new Condition(
+				'language',
+				array(
+					'label'     => __( 'Language', 'bigloop-call-button-contact-bar' ),
+					'group'     => __( 'Visitor', 'bigloop-call-button-contact-bar' ),
+					'operators' => array(
+						'in'     => __( 'is one of', 'bigloop-call-button-contact-bar' ),
+						'not_in' => __( 'is not one of', 'bigloop-call-button-contact-bar' ),
+					),
+					'value'     => 'strings:languages',
+					'evaluate'  => static function ( array $rule, Context $ctx ): bool {
+						$lang = strtolower( (string) $ctx->get( 'language' ) );
+						$hit  = '' !== $lang && in_array( $lang, array_map( 'strtolower', (array) $rule['value'] ), true );
+						return 'not_in' === $rule['op'] ? ! $hit : $hit;
+					},
+					'note'      => __( 'Uses the language chosen in WPML or Polylang, or the site language.', 'bigloop-call-button-contact-bar' ),
 				)
 			)
 		);
@@ -379,7 +400,7 @@ final class ConditionRegistry {
 			new Condition(
 				'woo_product',
 				array(
-					'label'     => __( 'Product', 'bigloop-call-button' ),
+					'label'     => __( 'Product', 'bigloop-call-button-contact-bar' ),
 					'group'     => 'WooCommerce',
 					'operators' => $is,
 					'value'     => 'ids:product',
@@ -392,11 +413,11 @@ final class ConditionRegistry {
 			new Condition(
 				'woo_category',
 				array(
-					'label'     => __( 'Product category', 'bigloop-call-button' ),
+					'label'     => __( 'Product category', 'bigloop-call-button-contact-bar' ),
 					'group'     => 'WooCommerce',
 					'operators' => array(
-						'is'     => __( 'is in', 'bigloop-call-button' ),
-						'is_not' => __( 'is not in', 'bigloop-call-button' ),
+						'is'     => __( 'is in', 'bigloop-call-button-contact-bar' ),
+						'is_not' => __( 'is not in', 'bigloop-call-button-contact-bar' ),
 					),
 					'value'     => 'terms',
 					'available' => $woo,
@@ -408,7 +429,7 @@ final class ConditionRegistry {
 			new Condition(
 				'woo_page',
 				array(
-					'label'     => __( 'Shop page', 'bigloop-call-button' ),
+					'label'     => __( 'Shop page', 'bigloop-call-button-contact-bar' ),
 					'group'     => 'WooCommerce',
 					'operators' => $is,
 					'value'     => 'choice:shop|product|cart|checkout|account',

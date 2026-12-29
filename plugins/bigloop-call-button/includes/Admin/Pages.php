@@ -26,48 +26,48 @@ final class Pages {
 		$pages = array(
 			'overview'  => array(
 				'slug'  => self::PARENT,
-				'title' => __( 'Overview', 'bigloop-call-button' ),
-				'menu'  => __( 'Overview', 'bigloop-call-button' ),
+				'title' => __( 'Overview', 'bigloop-call-button-contact-bar' ),
+				'menu'  => __( 'Overview', 'bigloop-call-button-contact-bar' ),
 			),
 			'widgets'   => array(
 				'slug'  => 'bigloop-contact-widgets',
-				'title' => __( 'Contact Widgets', 'bigloop-call-button' ),
-				'menu'  => __( 'Contact Widgets', 'bigloop-call-button' ),
+				'title' => __( 'Contact Widgets', 'bigloop-call-button-contact-bar' ),
+				'menu'  => __( 'Contact Widgets', 'bigloop-call-button-contact-bar' ),
 			),
 			'new'       => array(
 				'slug'  => 'bigloop-contact-new',
-				'title' => __( 'Create Widget', 'bigloop-call-button' ),
-				'menu'  => __( 'Create Widget', 'bigloop-call-button' ),
+				'title' => __( 'Create Widget', 'bigloop-call-button-contact-bar' ),
+				'menu'  => __( 'Create Widget', 'bigloop-call-button-contact-bar' ),
 			),
 			'actions'   => array(
 				'slug'  => 'bigloop-contact-actions',
-				'title' => __( 'Actions', 'bigloop-call-button' ),
-				'menu'  => __( 'Actions', 'bigloop-call-button' ),
+				'title' => __( 'Actions', 'bigloop-call-button-contact-bar' ),
+				'menu'  => __( 'Actions', 'bigloop-call-button-contact-bar' ),
 			),
 			'schedules' => array(
 				'slug'  => 'bigloop-contact-schedules',
-				'title' => __( 'Schedules', 'bigloop-call-button' ),
-				'menu'  => __( 'Schedules', 'bigloop-call-button' ),
+				'title' => __( 'Schedules', 'bigloop-call-button-contact-bar' ),
+				'menu'  => __( 'Schedules', 'bigloop-call-button-contact-bar' ),
 			),
 			'analytics' => array(
 				'slug'  => 'bigloop-contact-analytics',
-				'title' => __( 'Analytics', 'bigloop-call-button' ),
-				'menu'  => __( 'Analytics', 'bigloop-call-button' ),
+				'title' => __( 'Analytics', 'bigloop-call-button-contact-bar' ),
+				'menu'  => __( 'Analytics', 'bigloop-call-button-contact-bar' ),
 			),
 			'settings'  => array(
 				'slug'  => 'bigloop-contact-settings',
-				'title' => __( 'Settings', 'bigloop-call-button' ),
-				'menu'  => __( 'Settings', 'bigloop-call-button' ),
+				'title' => __( 'Settings', 'bigloop-call-button-contact-bar' ),
+				'menu'  => __( 'Settings', 'bigloop-call-button-contact-bar' ),
 			),
 			'help'      => array(
 				'slug'  => 'bigloop-contact-help',
-				'title' => __( 'Help & Support', 'bigloop-call-button' ),
-				'menu'  => __( 'Help & Support', 'bigloop-call-button' ),
+				'title' => __( 'Help & Support', 'bigloop-call-button-contact-bar' ),
+				'menu'  => __( 'Help & Support', 'bigloop-call-button-contact-bar' ),
 			),
 			'pro'       => array(
 				'slug'  => 'bigloop-contact-pro',
-				'title' => __( 'Pro & Licensing', 'bigloop-call-button' ),
-				'menu'  => __( 'Pro & Licensing', 'bigloop-call-button' ),
+				'title' => __( 'Pro & Licensing', 'bigloop-call-button-contact-bar' ),
+				'menu'  => __( 'Pro & Licensing', 'bigloop-call-button-contact-bar' ),
 			),
 		);
 

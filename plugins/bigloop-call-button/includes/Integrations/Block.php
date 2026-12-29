@@ -53,7 +53,7 @@ final class Block {
 		if ( is_readable( $asset_file ) ) {
 			$asset = require $asset_file;
 			wp_register_script( self::EDITOR_HANDLE, BLCB_URL . 'assets/build/block.js', $asset['dependencies'], $asset['version'], true );
-			wp_set_script_translations( self::EDITOR_HANDLE, 'bigloop-call-button', BLCB_DIR . 'languages' );
+			wp_set_script_translations( self::EDITOR_HANDLE, 'bigloop-call-button-contact-bar' ); // Language packs first, then the bundled files (I18n\Languages).
 		}
 
 		register_block_type(

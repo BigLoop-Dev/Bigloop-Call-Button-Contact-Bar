@@ -323,7 +323,7 @@ final class ActionsController extends Controller {
 		$id = $this->actions->create(
 			array(
 				/* translators: %s: action name */
-				'title'   => sprintf( __( '%s (copy)', 'bigloop-call-button' ), $doc['title'] ),
+				'title'   => sprintf( __( '%s (copy)', 'bigloop-call-button-contact-bar' ), $doc['title'] ),
 				'enabled' => $doc['enabled'],
 				'config'  => $doc['config'],
 			)
@@ -403,7 +403,7 @@ final class ActionsController extends Controller {
 	 * @return \WP_Error
 	 */
 	private function not_found(): \WP_Error {
-		return new \WP_Error( 'blcb_not_found', __( 'Action not found.', 'bigloop-call-button' ), array( 'status' => 404 ) );
+		return new \WP_Error( 'blcb_not_found', __( 'Action not found.', 'bigloop-call-button-contact-bar' ), array( 'status' => 404 ) );
 	}
 
 	/**
@@ -415,7 +415,7 @@ final class ActionsController extends Controller {
 	private function invalid( array $errors ): \WP_Error {
 		return new \WP_Error(
 			'blcb_invalid_action',
-			__( 'Please fix the highlighted fields.', 'bigloop-call-button' ),
+			__( 'Please fix the highlighted fields.', 'bigloop-call-button-contact-bar' ),
 			array(
 				'status' => 400,
 				'errors' => $errors,

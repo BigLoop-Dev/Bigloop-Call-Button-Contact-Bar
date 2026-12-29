@@ -34,7 +34,7 @@ final class ContactWidget extends \Elementor\Widget_Base {
 	 * @return string
 	 */
 	public function get_title() {
-		return __( 'Contact Widget', 'bigloop-call-button' );
+		return __( 'Contact Widget', 'bigloop-call-button-contact-bar' );
 	}
 
 	/**
@@ -70,13 +70,13 @@ final class ContactWidget extends \Elementor\Widget_Base {
 	 * @return array<string,string>
 	 */
 	private function widget_options(): array {
-		$options = array( '' => __( '— Choose a widget —', 'bigloop-call-button' ) );
+		$options = array( '' => __( '— Choose a widget —', 'bigloop-call-button-contact-bar' ) );
 		$repo    = Plugin::instance()->container()->get( WidgetRepository::class );
 		foreach ( $repo->list( array( 'per_page' => 100 ) )['items'] as $widget ) {
 			$options[ (string) $widget['id'] ] = $widget['enabled']
 				? (string) $widget['title']
 				/* translators: %s: widget name */
-				: sprintf( __( '%s (disabled)', 'bigloop-call-button' ), (string) $widget['title'] );
+				: sprintf( __( '%s (disabled)', 'bigloop-call-button-contact-bar' ), (string) $widget['title'] );
 		}
 		return $options;
 	}
@@ -89,12 +89,12 @@ final class ContactWidget extends \Elementor\Widget_Base {
 	protected function register_controls() {
 		$this->start_controls_section(
 			'section_widget',
-			array( 'label' => __( 'Contact widget', 'bigloop-call-button' ) )
+			array( 'label' => __( 'Contact widget', 'bigloop-call-button-contact-bar' ) )
 		);
 		$this->add_control(
 			'widget_id',
 			array(
-				'label'   => __( 'Widget', 'bigloop-call-button' ),
+				'label'   => __( 'Widget', 'bigloop-call-button-contact-bar' ),
 				'type'    => \Elementor\Controls_Manager::SELECT,
 				'options' => $this->widget_options(),
 				'default' => '',
@@ -103,11 +103,11 @@ final class ContactWidget extends \Elementor\Widget_Base {
 		$this->add_control(
 			'display',
 			array(
-				'label'   => __( 'Display', 'bigloop-call-button' ),
+				'label'   => __( 'Display', 'bigloop-call-button-contact-bar' ),
 				'type'    => \Elementor\Controls_Manager::SELECT,
 				'options' => array(
-					'inline'   => __( 'Buttons in the page', 'bigloop-call-button' ),
-					'floating' => __( 'Floating on this page', 'bigloop-call-button' ),
+					'inline'   => __( 'Buttons in the page', 'bigloop-call-button-contact-bar' ),
+					'floating' => __( 'Floating on this page', 'bigloop-call-button-contact-bar' ),
 				),
 				'default' => 'inline',
 			)
@@ -115,19 +115,19 @@ final class ContactWidget extends \Elementor\Widget_Base {
 		$this->add_control(
 			'align',
 			array(
-				'label'     => __( 'Alignment', 'bigloop-call-button' ),
+				'label'     => __( 'Alignment', 'bigloop-call-button-contact-bar' ),
 				'type'      => \Elementor\Controls_Manager::CHOOSE,
 				'options'   => array(
 					'left'   => array(
-						'title' => __( 'Left', 'bigloop-call-button' ),
+						'title' => __( 'Left', 'bigloop-call-button-contact-bar' ),
 						'icon'  => 'eicon-text-align-left',
 					),
 					'center' => array(
-						'title' => __( 'Center', 'bigloop-call-button' ),
+						'title' => __( 'Center', 'bigloop-call-button-contact-bar' ),
 						'icon'  => 'eicon-text-align-center',
 					),
 					'right'  => array(
-						'title' => __( 'Right', 'bigloop-call-button' ),
+						'title' => __( 'Right', 'bigloop-call-button-contact-bar' ),
 						'icon'  => 'eicon-text-align-right',
 					),
 				),
@@ -141,8 +141,8 @@ final class ContactWidget extends \Elementor\Widget_Base {
 				'type'            => \Elementor\Controls_Manager::RAW_HTML,
 				'raw'             => sprintf(
 					/* translators: %s: link to the widgets screen */
-					esc_html__( 'Design the widget and its actions in %s.', 'bigloop-call-button' ),
-					'<a href="' . esc_url( admin_url( 'admin.php?page=bigloop-contact-widgets' ) ) . '" target="_blank">' . esc_html__( 'Bigloop Contact → Contact Widgets', 'bigloop-call-button' ) . '</a>'
+					esc_html__( 'Design the widget and its actions in %s.', 'bigloop-call-button-contact-bar' ),
+					'<a href="' . esc_url( admin_url( 'admin.php?page=bigloop-contact-widgets' ) ) . '" target="_blank">' . esc_html__( 'Bigloop Contact → Contact Widgets', 'bigloop-call-button-contact-bar' ) . '</a>'
 				),
 				'content_classes' => 'elementor-descriptor',
 			)
@@ -174,11 +174,11 @@ final class ContactWidget extends \Elementor\Widget_Base {
 
 		if ( '' === $html && $this->is_editor() ) {
 			if ( ! $id ) {
-				$message = __( 'Choose a contact widget in the panel.', 'bigloop-call-button' );
+				$message = __( 'Choose a contact widget in the panel.', 'bigloop-call-button-contact-bar' );
 			} elseif ( 'floating' === $display ) {
-				$message = __( 'This widget floats on the page. Preview the page to see it.', 'bigloop-call-button' );
+				$message = __( 'This widget floats on the page. Preview the page to see it.', 'bigloop-call-button-contact-bar' );
 			} else {
-				$message = __( 'This contact widget is disabled or has no active actions.', 'bigloop-call-button' );
+				$message = __( 'This contact widget is disabled or has no active actions.', 'bigloop-call-button-contact-bar' );
 			}
 			echo '<div class="elementor-alert elementor-alert-info">' . esc_html( $message ) . '</div>';
 			return;

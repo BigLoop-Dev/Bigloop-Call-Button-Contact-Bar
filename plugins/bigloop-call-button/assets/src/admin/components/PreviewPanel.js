@@ -11,18 +11,21 @@ import { Monitor, Tablet, Smartphone, Sun, Moon, RotateCcw, ChevronsUpDown } fro
 import { post } from '../lib/api';
 
 export const DEVICES = {
-	desktop: { width: 1280, height: 800, label: () => __( 'Desktop', 'bigloop-call-button' ), Icon: Monitor },
-	tablet: { width: 820, height: 1000, label: () => __( 'Tablet', 'bigloop-call-button' ), Icon: Tablet },
-	mobile: { width: 390, height: 780, label: () => __( 'Mobile', 'bigloop-call-button' ), Icon: Smartphone },
+	desktop: { width: 1280, height: 800, label: () => __( 'Desktop', 'bigloop-call-button-contact-bar' ), Icon: Monitor },
+	tablet: { width: 820, height: 1000, label: () => __( 'Tablet', 'bigloop-call-button-contact-bar' ), Icon: Tablet },
+	mobile: { width: 390, height: 780, label: () => __( 'Mobile', 'bigloop-call-button-contact-bar' ), Icon: Smartphone },
 };
 
-export function shellHtml( { cssUrl, jsUrl, theme } ) {
+export function shellHtml( { cssUrl, jsUrl, theme, extra = {} } ) {
+	const esc = ( url ) => String( url ).replace( /["<>]/g, '' );
+	const extraCss = ( extra.css || [] ).map( ( url ) => `<link rel="stylesheet" href="${ esc( url ) }">` ).join( '' );
+	const extraJs = ( extra.js || [] ).map( ( url ) => `<script src="${ esc( url ) }" defer></script>` ).join( '' );
 	const dark = theme === 'dark';
 	const pal = dark
 		? { bg: '#0f1115', text: '#e5e7eb', muted: '#9ca3af', card: '#181b22', line: '#262a33', accent: '#a5b4fc', hero: 'linear-gradient(135deg,#1e1b4b,#0f172a)' }
 		: { bg: '#ffffff', text: '#111827', muted: '#6b7280', card: '#f8fafc', line: '#e5e7eb', accent: '#4338ca', hero: 'linear-gradient(135deg,#eef2ff,#f8fafc)' };
 	return `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="${ cssUrl }">
+<link rel="stylesheet" href="${ cssUrl }">${ extraCss }
 <style>
 *{box-sizing:border-box}body{margin:0;font:16px/1.6 Georgia,'Times New Roman',serif;background:${ pal.bg };color:${ pal.text }}
 header{display:flex;justify-content:space-between;align-items:center;padding:18px 6vw;border-bottom:1px solid ${ pal.line };font-family:system-ui,sans-serif}
@@ -57,7 +60,7 @@ header b{font-size:18px}nav{display:flex;gap:22px;color:${ pal.muted };font-size
   parent.postMessage({source:'blcb-preview',type:'ready'},'*');
 })();
 </script>
-<script src="${ jsUrl }" defer></script>
+<script src="${ jsUrl }" defer></script>${ extraJs }
 </body></html>`;
 }
 
@@ -74,7 +77,7 @@ export default function PreviewPanel( { boot, draft, device, onDevice, onErrors 
 	const replay = useRef( true );
 	const seq = useRef( 0 );
 
-	const srcDoc = useMemo( () => shellHtml( { cssUrl: boot.frontendCss, jsUrl: boot.frontendJs, theme } ), [ boot.frontendCss, boot.frontendJs, theme ] );
+	const srcDoc = useMemo( () => shellHtml( { cssUrl: boot.frontendCss, jsUrl: boot.frontendJs, theme, extra: boot.previewAssets } ), [ boot.frontendCss, boot.frontendJs, boot.previewAssets, theme ] );
 
 	// Messages from the preview iframe.
 	useEffect( () => {
@@ -86,7 +89,7 @@ export default function PreviewPanel( { boot, draft, device, onDevice, onErrors 
 				replay.current = true;
 				setReady( true );
 			} else if ( e.data.type === 'click' ) {
-				toast.info( sprintf( /* translators: %s: link */ __( 'Preview only: this would open %s', 'bigloop-call-button' ), String( e.data.href ).slice( 0, 120 ) ) );
+				toast.info( sprintf( /* translators: %s: link */ __( 'Preview only: this would open %s', 'bigloop-call-button-contact-bar' ), String( e.data.href ).slice( 0, 120 ) ) );
 			}
 		};
 		window.addEventListener( 'message', onMessage );
@@ -145,7 +148,7 @@ export default function PreviewPanel( { boot, draft, device, onDevice, onErrors 
 	return (
 		<div className="blcb-preview">
 			<div className="blcb-preview__bar">
-				<div className="blcb-preview__devices" role="radiogroup" aria-label={ __( 'Preview device', 'bigloop-call-button' ) }>
+				<div className="blcb-preview__devices" role="radiogroup" aria-label={ __( 'Preview device', 'bigloop-call-button-contact-bar' ) }>
 					{ Object.entries( DEVICES ).map( ( [ key, d ] ) => (
 						<button key={ key } type="button" role="radio" aria-checked={ device === key } className={ cx( 'blcb-iconbtn', device === key && 'is-active' ) } onClick={ () => onDevice( key ) } title={ d.label() }>
 							<d.Icon size={ 16 } aria-hidden="true" />
@@ -155,42 +158,42 @@ export default function PreviewPanel( { boot, draft, device, onDevice, onErrors 
 				</div>
 				<div className="blcb-preview__tools">
 					{ draft.config.type === 'menu' && (
-						<button type="button" className={ cx( 'blcb-iconbtn', expanded && 'is-active' ) } aria-pressed={ expanded } onClick={ () => setExpanded( ( v ) => ! v ) } title={ __( 'Show the menu open', 'bigloop-call-button' ) }>
+						<button type="button" className={ cx( 'blcb-iconbtn', expanded && 'is-active' ) } aria-pressed={ expanded } onClick={ () => setExpanded( ( v ) => ! v ) } title={ __( 'Show the menu open', 'bigloop-call-button-contact-bar' ) }>
 							<ChevronsUpDown size={ 16 } aria-hidden="true" />
-							<span className="bl-visually-hidden">{ __( 'Show the menu open', 'bigloop-call-button' ) }</span>
+							<span className="bl-visually-hidden">{ __( 'Show the menu open', 'bigloop-call-button-contact-bar' ) }</span>
 						</button>
 					) }
-					<button type="button" className="blcb-iconbtn" onClick={ () => setTheme( ( t ) => ( t === 'light' ? 'dark' : 'light' ) ) } title={ theme === 'light' ? __( 'Dark background', 'bigloop-call-button' ) : __( 'Light background', 'bigloop-call-button' ) }>
+					<button type="button" className="blcb-iconbtn" onClick={ () => setTheme( ( t ) => ( t === 'light' ? 'dark' : 'light' ) ) } title={ theme === 'light' ? __( 'Dark background', 'bigloop-call-button-contact-bar' ) : __( 'Light background', 'bigloop-call-button-contact-bar' ) }>
 						{ theme === 'light' ? <Moon size={ 16 } aria-hidden="true" /> : <Sun size={ 16 } aria-hidden="true" /> }
-						<span className="bl-visually-hidden">{ __( 'Toggle background', 'bigloop-call-button' ) }</span>
+						<span className="bl-visually-hidden">{ __( 'Toggle background', 'bigloop-call-button-contact-bar' ) }</span>
 					</button>
-					<button type="button" className="blcb-iconbtn" onClick={ replayAnimations } title={ __( 'Replay entrance animation', 'bigloop-call-button' ) }>
+					<button type="button" className="blcb-iconbtn" onClick={ replayAnimations } title={ __( 'Replay entrance animation', 'bigloop-call-button-contact-bar' ) }>
 						<RotateCcw size={ 16 } aria-hidden="true" />
-						<span className="bl-visually-hidden">{ __( 'Replay entrance animation', 'bigloop-call-button' ) }</span>
+						<span className="bl-visually-hidden">{ __( 'Replay entrance animation', 'bigloop-call-button-contact-bar' ) }</span>
 					</button>
 				</div>
-				<Badge tone="accent">{ __( 'Preview', 'bigloop-call-button' ) }</Badge>
+				<Badge tone="accent">{ __( 'Preview', 'bigloop-call-button-contact-bar' ) }</Badge>
 			</div>
 			<div className="blcb-preview__stage" ref={ wrap } style={ { height: Math.round( dev.height * scale ) + 2 } }>
 				<iframe
 					ref={ frame }
-					title={ sprintf( /* translators: %s: device */ __( 'Widget preview (%s)', 'bigloop-call-button' ), dev.label() ) }
+					title={ sprintf( /* translators: %s: device */ __( 'Widget preview (%s)', 'bigloop-call-button-contact-bar' ), dev.label() ) }
 					className="blcb-preview__frame"
 					sandbox="allow-scripts"
 					srcDoc={ srcDoc }
 					style={ { width: dev.width, height: dev.height, transform: `scale(${ scale })` } }
 				/>
 				{ result && result.empty && (
-					<div className="blcb-preview__empty">{ __( 'Add at least one enabled action to see the widget.', 'bigloop-call-button' ) }</div>
+					<div className="blcb-preview__empty">{ __( 'Add at least one enabled action to see the widget.', 'bigloop-call-button-contact-bar' ) }</div>
 				) }
 				{ loading && (
 					<span className="blcb-preview__spinner">
-						<Spinner size="sm" label={ __( 'Updating preview', 'bigloop-call-button' ) } />
+						<Spinner size="sm" label={ __( 'Updating preview', 'bigloop-call-button-contact-bar' ) } />
 					</span>
 				) }
 			</div>
 			<p className="blcb-preview__note">
-				{ sprintf( /* translators: 1: device, 2: width */ __( '%1$s · %2$dpx wide · Links are disabled in the preview.', 'bigloop-call-button' ), dev.label(), dev.width ) }
+				{ sprintf( /* translators: 1: device, 2: width */ __( '%1$s · %2$dpx wide · Links are disabled in the preview.', 'bigloop-call-button-contact-bar' ), dev.label(), dev.width ) }
 			</p>
 		</div>
 	);

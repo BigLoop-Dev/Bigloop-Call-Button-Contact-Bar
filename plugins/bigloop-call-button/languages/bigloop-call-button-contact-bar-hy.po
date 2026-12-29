@@ -1,0 +1,3916 @@
+# Copyright (C) 2026 Bigloop
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Bigloop Call Button & Contact Bar\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bigloop-call-button-contact-bar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: bigloop-call-button-contact-bar\n"
+"Language: hy\n"
+"Language-Team: Armenian\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: assets/src/admin/App.js:115 assets/src/admin/components/ProLock.js:37
+msgid "Available in Pro: see what it adds"
+msgstr "Հասանելի է Pro-ում՝ տեսեք, թե ինչ է այն ավելացնում"
+
+#: assets/src/admin/App.js:121
+msgid "(Pro)"
+msgstr "(Pro)"
+
+#: assets/src/admin/App.js:130 assets/src/admin/components/ProLock.js:22 assets/src/admin/screens/Pro.js:542
+msgid "Pro"
+msgstr "Pro"
+
+#: assets/src/admin/App.js:28 assets/src/admin/screens/Pro.js:196
+msgid "Leads"
+msgstr "Հայտեր"
+
+#: assets/src/admin/App.js:29
+msgid "Campaigns"
+msgstr "Արշավներ"
+
+#: assets/src/admin/App.js:91
+msgid "Dismiss notification"
+msgstr "Փակել ծանուցումը"
+
+#: assets/src/admin/App.js:99
+msgid "Bigloop Contact sections"
+msgstr "Bigloop Contact-ի բաժիններ"
+
+#: assets/src/admin/components/ActionEditor.js:108
+msgid "Action created."
+msgstr "Գործողությունը ստեղծվեց։"
+
+#: assets/src/admin/components/ActionEditor.js:108
+msgid "Action saved."
+msgstr "Գործողությունը պահպանվեց։"
+
+#: assets/src/admin/components/ActionEditor.js:123
+msgid "New contact action"
+msgstr "Կապի նոր գործողություն"
+
+#: assets/src/admin/components/ActionEditor.js:123
+msgid "What should happen when a visitor taps this action?"
+msgstr "Ի՞նչ պետք է տեղի ունենա, երբ այցելուը սեղմի այս գործողությունը։"
+
+#: assets/src/admin/components/ActionEditor.js:123 assets/src/admin/components/ActionEditor.js:182 assets/src/admin/components/IconPicker.js:27 assets/src/admin/components/PresetsModal.js:107 assets/src/admin/screens/Schedules.js:97
+msgid "Close"
+msgstr "Փակել"
+
+#: assets/src/admin/components/ActionEditor.js:158
+msgid "Callback request"
+msgstr "Հետզանգի հայտ"
+
+#: assets/src/admin/components/ActionEditor.js:16
+msgid "Call, text & email"
+msgstr "Զանգ, SMS և էլ. փոստ"
+
+#: assets/src/admin/components/ActionEditor.js:160
+msgid "Visitors leave their number in a short form and you call them back."
+msgstr "Այցելուները կարճ ձևում թողնում են իրենց համարը, և դուք հետ եք զանգում։"
+
+#: assets/src/admin/components/ActionEditor.js:17
+msgid "Messaging apps"
+msgstr "Հաղորդակցման հավելվածներ"
+
+#. translators: %s: action type
+#: assets/src/admin/components/ActionEditor.js:179
+#, php-format
+msgid "New %s action"
+msgstr "Նոր գործողություն՝ %s"
+
+#: assets/src/admin/components/ActionEditor.js:179
+msgid "Edit action"
+msgstr "Խմբագրել գործողությունը"
+
+#: assets/src/admin/components/ActionEditor.js:18
+msgid "Location"
+msgstr "Տեղադրություն"
+
+#: assets/src/admin/components/ActionEditor.js:187
+msgid "Change type"
+msgstr "Փոխել տեսակը"
+
+#: assets/src/admin/components/ActionEditor.js:19
+msgid "Links & booking"
+msgstr "Հղումներ և ամրագրում"
+
+#: assets/src/admin/components/ActionEditor.js:191 assets/src/admin/screens/Actions.js:222 assets/src/admin/screens/Analytics.js:334 assets/src/admin/screens/Schedules.js:101 assets/src/admin/screens/Schedules.js:298 assets/src/admin/screens/Settings.js:236
+msgid "Cancel"
+msgstr "Չեղարկել"
+
+#: assets/src/admin/components/ActionEditor.js:194
+msgid "Create action"
+msgstr "Ստեղծել գործողություն"
+
+#: assets/src/admin/components/ActionEditor.js:194
+msgid "Save action"
+msgstr "Պահպանել գործողությունը"
+
+#: assets/src/admin/components/ActionEditor.js:207
+msgid "Destination"
+msgstr "Նպատակակետ"
+
+#: assets/src/admin/components/ActionEditor.js:228
+msgid "Link visitors will open"
+msgstr "Հղումը, որը կբացեն այցելուները"
+
+#: assets/src/admin/components/ActionEditor.js:234
+msgid "Test"
+msgstr "Փորձարկել"
+
+#: assets/src/admin/components/ActionEditor.js:235 assets/src/admin/screens/Help.js:19 assets/src/admin/screens/Help.js:34 assets/src/admin/screens/Overview.js:231 assets/src/admin/screens/Overview.js:237 assets/src/admin/screens/Pro.js:51
+msgid "(opens in a new tab)"
+msgstr "(բացվում է նոր ներդիրում)"
+
+#: assets/src/admin/components/ActionEditor.js:240
+msgid "Fill in the required fields to see the link."
+msgstr "Լրացրեք պարտադիր դաշտերը՝ հղումը տեսնելու համար։"
+
+#: assets/src/admin/components/ActionEditor.js:244
+msgid "Text"
+msgstr "Տեքստ"
+
+#: assets/src/admin/components/ActionEditor.js:245
+msgid "Button label"
+msgstr "Կոճակի պիտակ"
+
+#: assets/src/admin/components/ActionEditor.js:245
+msgid "Shown next to the icon in menus and contact bars."
+msgstr "Ցուցադրվում է պատկերակի կողքին ընտրացանկերում և կոնտակտային վահանակներում։"
+
+#: assets/src/admin/components/ActionEditor.js:246
+msgid "Tooltip (optional)"
+msgstr "Հուշում (ըստ ցանկության)"
+
+#: assets/src/admin/components/ActionEditor.js:246
+msgid "Appears on hover on desktop, e.g. \"Mon–Fri, 9am–5pm\"."
+msgstr "Հայտնվում է համակարգչում մկնիկը վրան պահելիս, օր.՝ \"Երկ–Ուրբ, 9:00–17:00\"։"
+
+#: assets/src/admin/components/ActionEditor.js:247
+msgid "Screen reader label (optional)"
+msgstr "Պիտակ էկրանի ընթերցիչների համար (ըստ ցանկության)"
+
+#: assets/src/admin/components/ActionEditor.js:247
+msgid "Read aloud instead of the label, e.g. \"Call our office on 555 123 4567\"."
+msgstr "Կարդացվում է բարձրաձայն պիտակի փոխարեն, օր.՝ \"Զանգահարեք մեր գրասենյակ 555 123 4567 համարով\"։"
+
+#: assets/src/admin/components/ActionEditor.js:248
+msgid "Internal name"
+msgstr "Ներքին անուն"
+
+#: assets/src/admin/components/ActionEditor.js:248
+msgid "Only shown in the dashboard, to tell similar actions apart."
+msgstr "Ցուցադրվում է միայն վահանակում՝ նման գործողությունները տարբերելու համար։"
+
+#: assets/src/admin/components/ActionEditor.js:252
+msgid "Look"
+msgstr "Տեսք"
+
+#: assets/src/admin/components/ActionEditor.js:260 assets/src/admin/screens/WidgetEditor.js:658
+msgid "Icon"
+msgstr "Պատկերակ"
+
+#: assets/src/admin/components/ActionEditor.js:262
+msgid "Default icon"
+msgstr "Լռելյայն պատկերակ"
+
+#: assets/src/admin/components/ActionEditor.js:266
+msgid "Background colour"
+msgstr "Ֆոնի գույն"
+
+#: assets/src/admin/components/ActionEditor.js:266 assets/src/admin/components/ActionEditor.js:267 assets/src/admin/screens/WidgetEditor.js:270
+msgid "Reset"
+msgstr "Վերակայել"
+
+#: assets/src/admin/components/ActionEditor.js:267 assets/src/admin/screens/WidgetEditor.js:536
+msgid "Icon & text colour"
+msgstr "Պատկերակի և տեքստի գույն"
+
+#: assets/src/admin/components/ActionEditor.js:269
+msgid "Open in a new tab"
+msgstr "Բացել նոր ներդիրում"
+
+#: assets/src/admin/components/ActionEditor.js:270
+msgid "Phone, SMS and email links always open in the visitor's app."
+msgstr "Հեռախոսի, SMS-ի և էլ. փոստի հղումները միշտ բացվում են այցելուի հավելվածում։"
+
+#: assets/src/admin/components/ActionEditor.js:274
+msgid "Default (yes)"
+msgstr "Լռելյայն (այո)"
+
+#: assets/src/admin/components/ActionEditor.js:274
+msgid "Default (no)"
+msgstr "Լռելյայն (ոչ)"
+
+#: assets/src/admin/components/ActionEditor.js:275
+msgid "Yes"
+msgstr "Այո"
+
+#: assets/src/admin/components/ActionEditor.js:276
+msgid "No"
+msgstr "Ոչ"
+
+#: assets/src/admin/components/ActionEditor.js:279 assets/src/admin/screens/Overview.js:151 assets/src/admin/screens/WidgetEditor.js:306 assets/src/admin/screens/Widgets.js:176
+msgid "Enabled"
+msgstr "Միացված"
+
+#: assets/src/admin/components/ActionEditor.js:279
+msgid "Disabled actions are hidden from every widget."
+msgstr "Անջատված գործողությունները թաքցվում են բոլոր վիջեթներում։"
+
+#: assets/src/admin/components/AnchorPicker.js:18
+msgid "Top left"
+msgstr "Վերևում ձախ"
+
+#: assets/src/admin/components/AnchorPicker.js:19
+msgid "Top right"
+msgstr "Վերևում աջ"
+
+#: assets/src/admin/components/AnchorPicker.js:20
+msgid "Middle left"
+msgstr "Մեջտեղում ձախ"
+
+#: assets/src/admin/components/AnchorPicker.js:21
+msgid "Middle right"
+msgstr "Մեջտեղում աջ"
+
+#: assets/src/admin/components/AnchorPicker.js:22
+msgid "Bottom left"
+msgstr "Ներքևում ձախ"
+
+#: assets/src/admin/components/AnchorPicker.js:23
+msgid "Bottom centre"
+msgstr "Ներքևում կենտրոնում"
+
+#: assets/src/admin/components/AnchorPicker.js:24
+msgid "Bottom right"
+msgstr "Ներքևում աջ"
+
+#: assets/src/admin/components/IconPicker.js:24
+msgid "All"
+msgstr "Բոլորը"
+
+#: assets/src/admin/components/IconPicker.js:27
+msgid "Choose an icon"
+msgstr "Ընտրեք պատկերակ"
+
+#: assets/src/admin/components/IconPicker.js:33
+msgid "Search icons…"
+msgstr "Որոնել պատկերակներ…"
+
+#: assets/src/admin/components/IconPicker.js:34
+msgid "Search icons"
+msgstr "Որոնել պատկերակներ"
+
+#: assets/src/admin/components/IconPicker.js:47
+msgid "Use default icon"
+msgstr "Օգտագործել լռելյայն պատկերակը"
+
+#: assets/src/admin/components/IconPicker.js:51
+msgid "Categories"
+msgstr "Կատեգորիաներ"
+
+#: assets/src/admin/components/IconPicker.js:58 assets/src/admin/screens/WidgetEditor.js:249
+msgid "Icons"
+msgstr "Պատկերակներ"
+
+#: assets/src/admin/components/IconPicker.js:79
+msgid "No icons match your search."
+msgstr "Ձեր որոնմանը համապատասխանող պատկերակներ չկան։"
+
+#: assets/src/admin/components/MultiPicker.js:103
+msgid "Type to search…"
+msgstr "Գրեք՝ որոնելու համար…"
+
+#: assets/src/admin/components/MultiPicker.js:103
+msgid "No matches"
+msgstr "Համընկնումներ չկան"
+
+#: assets/src/admin/components/MultiPicker.js:65
+msgid "Selected"
+msgstr "Ընտրված"
+
+#. translators: %s: item
+#: assets/src/admin/components/MultiPicker.js:69
+#, php-format
+msgid "Remove %s"
+msgstr "Հեռացնել %s"
+
+#: assets/src/admin/components/MultiPicker.js:82
+msgid "Search…"
+msgstr "Որոնել…"
+
+#: assets/src/admin/components/PluginNotice.js:23
+msgid "Review request"
+msgstr "Կարծիքի խնդրանք"
+
+#: assets/src/admin/components/PluginNotice.js:23
+msgid "Support the plugin"
+msgstr "Աջակցեք պլագինին"
+
+#. translators: %s: number of clicks
+#: assets/src/admin/components/PluginNotice.js:30
+#, php-format
+msgid "Your contact buttons have been used %s times."
+msgstr "Ձեր կապի կոճակներն օգտագործվել են %s անգամ։"
+
+#: assets/src/admin/components/PluginNotice.js:31
+msgid "Enjoying Bigloop Contact?"
+msgstr "Ձեզ դո՞ւր է գալիս Bigloop Contact-ը"
+
+#: assets/src/admin/components/PluginNotice.js:35
+msgid "If the plugin helps your business, a short review on WordPress.org helps others find it. It only takes a minute."
+msgstr "Եթե պլագինն օգնում է ձեր բիզնեսին, WordPress.org-ում կարճ կարծիքն օգնում է ուրիշներին գտնել այն։ Դա ընդամենը մեկ րոպե կխլի։"
+
+#: assets/src/admin/components/PluginNotice.js:36
+msgid "The free version is built and maintained by a small team. If it saves you time, you can buy us a coffee."
+msgstr "Անվճար տարբերակը ստեղծում և սպասարկում է փոքր թիմ։ Եթե այն խնայում է ձեր ժամանակը, կարող եք մեզ սուրճ հյուրասիրել։"
+
+#: assets/src/admin/components/PluginNotice.js:41 assets/src/admin/screens/Help.js:33
+msgid "Leave a review"
+msgstr "Թողնել կարծիք"
+
+#: assets/src/admin/components/PluginNotice.js:41
+msgid "Buy us a coffee"
+msgstr "Հյուրասիրեք մեզ սուրճ"
+
+#: assets/src/admin/components/PluginNotice.js:44
+msgid "Maybe later"
+msgstr "Գուցե ավելի ուշ"
+
+#: assets/src/admin/components/PluginNotice.js:46 assets/src/admin/components/PluginNotice.js:46
+msgid "Don't show this again"
+msgstr "Այլևս ցույց չտալ"
+
+#: assets/src/admin/components/PresetsModal.js:100
+msgid "Preset deleted."
+msgstr "Նախադրվածքը ջնջվեց։"
+
+#: assets/src/admin/components/PresetsModal.js:104
+msgid "Built-in presets"
+msgstr "Ներկառուցված նախադրվածքներ"
+
+#: assets/src/admin/components/PresetsModal.js:104
+msgid "Your presets"
+msgstr "Ձեր նախադրվածքները"
+
+#: assets/src/admin/components/PresetsModal.js:107
+msgid "Apply a ready-made style, then fine-tune anything. Presets change colours, shape, type and effects, never your actions or positions."
+msgstr "Կիրառեք պատրաստի ոճ, ապա կարգավորեք ցանկացած մանրուք։ Նախադրվածքները փոխում են գույները, ձևը, տառատեսակը և էֆեկտները, բայց երբեք ձեր գործողությունները կամ դիրքերը։"
+
+#: assets/src/admin/components/PresetsModal.js:114
+msgid "Save the current widget style below to reuse it on other widgets."
+msgstr "Պահպանեք վիջեթի ընթացիկ ոճը ստորև՝ այն այլ վիջեթներում կրկին օգտագործելու համար։"
+
+#. translators: %s: preset name
+#: assets/src/admin/components/PresetsModal.js:131
+#, php-format
+msgid "\"%s\" applied. Remember to save the widget."
+msgstr "\"%s\"-ը կիրառվեց։ Չմոռանաք պահպանել վիջեթը։"
+
+#: assets/src/admin/components/PresetsModal.js:135
+msgid "Apply"
+msgstr "Կիրառել"
+
+#. translators: %s: preset name
+#: assets/src/admin/components/PresetsModal.js:137 assets/src/admin/screens/Actions.js:193 assets/src/admin/screens/Schedules.js:281 assets/src/admin/screens/Widgets.js:294
+#, php-format
+msgid "Duplicate %s"
+msgstr "Կրկնօրինակել %s"
+
+#. translators: %s: preset name
+#: assets/src/admin/components/PresetsModal.js:138 assets/src/admin/screens/Actions.js:196 assets/src/admin/screens/Schedules.js:284 assets/src/admin/screens/Widgets.js:297
+#, php-format
+msgid "Delete %s"
+msgstr "Ջնջել %s"
+
+#: assets/src/admin/components/PresetsModal.js:140
+msgid "Built-in"
+msgstr "Ներկառուցված"
+
+#: assets/src/admin/components/PresetsModal.js:148
+msgid "Save this widget's current style as a preset"
+msgstr "Պահպանել այս վիջեթի ընթացիկ ոճը որպես նախադրվածք"
+
+#: assets/src/admin/components/PresetsModal.js:148
+msgid "Preset name"
+msgstr "Նախադրվածքի անվանում"
+
+#: assets/src/admin/components/PresetsModal.js:150
+msgid "Save preset"
+msgstr "Պահպանել նախադրվածքը"
+
+#: assets/src/admin/components/PresetsModal.js:76
+msgid "Preset saved."
+msgstr "Նախադրվածքը պահպանվեց։"
+
+#: assets/src/admin/components/PresetsModal.js:92
+msgid "Preset duplicated."
+msgstr "Նախադրվածքը կրկնօրինակվեց։"
+
+#: assets/src/admin/components/PreviewPanel.js:14 assets/src/admin/lib/labels.js:27 assets/src/admin/screens/Analytics.js:266 assets/src/admin/screens/WidgetEditor.js:751 assets/src/admin/screens/WidgetEditor.js:844 assets/src/admin/screens/Widgets.js:44
+msgid "Desktop"
+msgstr "Համակարգիչ"
+
+#: assets/src/admin/components/PreviewPanel.js:15 assets/src/admin/lib/labels.js:28 assets/src/admin/screens/Analytics.js:265 assets/src/admin/screens/WidgetEditor.js:752 assets/src/admin/screens/WidgetEditor.js:845 assets/src/admin/screens/Widgets.js:45
+msgid "Tablet"
+msgstr "Պլանշետ"
+
+#: assets/src/admin/components/PreviewPanel.js:151
+msgid "Preview device"
+msgstr "Նախադիտման սարք"
+
+#: assets/src/admin/components/PreviewPanel.js:16 assets/src/admin/lib/labels.js:29 assets/src/admin/screens/Analytics.js:264 assets/src/admin/screens/WidgetEditor.js:753 assets/src/admin/screens/WidgetEditor.js:846 assets/src/admin/screens/Widgets.js:46
+msgid "Mobile"
+msgstr "Բջջային"
+
+#: assets/src/admin/components/PreviewPanel.js:161 assets/src/admin/components/PreviewPanel.js:163
+msgid "Show the menu open"
+msgstr "Ցույց տալ ընտրացանկը բաց"
+
+#: assets/src/admin/components/PreviewPanel.js:166
+msgid "Dark background"
+msgstr "Մուգ ֆոն"
+
+#: assets/src/admin/components/PreviewPanel.js:166
+msgid "Light background"
+msgstr "Բաց ֆոն"
+
+#: assets/src/admin/components/PreviewPanel.js:168
+msgid "Toggle background"
+msgstr "Փոխել ֆոնը"
+
+#: assets/src/admin/components/PreviewPanel.js:170 assets/src/admin/components/PreviewPanel.js:172
+msgid "Replay entrance animation"
+msgstr "Կրկնել մուտքի անիմացիան"
+
+#: assets/src/admin/components/PreviewPanel.js:175
+msgid "Preview"
+msgstr "Նախադիտում"
+
+#. translators: %s: device
+#: assets/src/admin/components/PreviewPanel.js:180
+#, php-format
+msgid "Widget preview (%s)"
+msgstr "Վիջեթի նախադիտում (%s)"
+
+#: assets/src/admin/components/PreviewPanel.js:187
+msgid "Add at least one enabled action to see the widget."
+msgstr "Վիջեթը տեսնելու համար ավելացրեք առնվազն մեկ միացված գործողություն։"
+
+#: assets/src/admin/components/PreviewPanel.js:191
+msgid "Updating preview"
+msgstr "Նախադիտումը թարմացվում է"
+
+#. translators: 1: device, 2: width
+#: assets/src/admin/components/PreviewPanel.js:196
+#, php-format
+msgid "%1$s · %2$dpx wide · Links are disabled in the preview."
+msgstr "%1$s · %2$dpx լայնություն · Նախադիտման մեջ հղումներն անջատված են։"
+
+#. translators: %s: link
+#: assets/src/admin/components/PreviewPanel.js:92
+#, php-format
+msgid "Preview only: this would open %s"
+msgstr "Միայն նախադիտում․ սա կբացեր %s"
+
+#: assets/src/admin/components/ProLock.js:79 assets/src/admin/screens/Overview.js:214 assets/src/admin/screens/WidgetEditor.js:987
+msgid "See what Pro adds"
+msgstr "Տեսեք, թե ինչ է ավելացնում Pro-ն"
+
+#: assets/src/admin/components/Responsive.js:32
+msgid "Customised for this device"
+msgstr "Հարմարեցված այս սարքի համար"
+
+#. translators: 1: value, 2: unit
+#: assets/src/admin/components/Responsive.js:43
+#, php-format
+msgid "Inherits %1$s%2$s from the larger screen. Type to override."
+msgstr "Ժառանգում է %1$s%2$s ավելի մեծ էկրանից։ Գրեք՝ փոխելու համար։"
+
+#: assets/src/admin/components/Responsive.js:49
+msgid "Use larger-screen value"
+msgstr "Օգտագործել ավելի մեծ էկրանի արժեքը"
+
+#: assets/src/admin/components/RuleBuilder.js:102
+msgid "Search terms…"
+msgstr "Որոնել տերմիններ…"
+
+#: assets/src/admin/components/RuleBuilder.js:114
+msgid "Parameter"
+msgstr "Պարամետր"
+
+#: assets/src/admin/components/RuleBuilder.js:115
+msgid "Value"
+msgstr "Արժեք"
+
+#: assets/src/admin/components/RuleBuilder.js:142
+msgid "Loading conditions…"
+msgstr "Պայմանները բեռնվում են…"
+
+#: assets/src/admin/components/RuleBuilder.js:157
+msgid "Shown on every page of your site."
+msgstr "Ցուցադրվում է ձեր կայքի բոլոր էջերում։"
+
+#: assets/src/admin/components/RuleBuilder.js:160
+msgid "Show this widget when"
+msgstr "Ցույց տալ այս վիջեթը, երբ"
+
+#: assets/src/admin/components/RuleBuilder.js:164
+msgid "all conditions match"
+msgstr "բոլոր պայմանները համընկնում են"
+
+#: assets/src/admin/components/RuleBuilder.js:165
+msgid "any condition matches"
+msgstr "որևէ պայման համընկնում է"
+
+#: assets/src/admin/components/RuleBuilder.js:175
+msgid "or"
+msgstr "կամ"
+
+#: assets/src/admin/components/RuleBuilder.js:175
+msgid "and"
+msgstr "և"
+
+#. translators: %d: rule number
+#: assets/src/admin/components/RuleBuilder.js:180
+#, php-format
+msgid "Condition %d"
+msgstr "Պայման %d"
+
+#: assets/src/admin/components/RuleBuilder.js:193
+msgid "unavailable"
+msgstr "հասանելի չէ"
+
+#: assets/src/admin/components/RuleBuilder.js:200
+msgid "Operator"
+msgstr "Օպերատոր"
+
+#. translators: %d: rule number
+#: assets/src/admin/components/RuleBuilder.js:208
+#, php-format
+msgid "Remove condition %d"
+msgstr "Հեռացնել %d պայմանը"
+
+#: assets/src/admin/components/RuleBuilder.js:214
+msgid "This condition is not available on this site."
+msgstr "Այս պայմանը հասանելի չէ այս կայքում։"
+
+#: assets/src/admin/components/RuleBuilder.js:223
+msgid "Add condition"
+msgstr "Ավելացնել պայման"
+
+#: assets/src/admin/components/RuleBuilder.js:223
+msgid "Only show on certain pages…"
+msgstr "Ցույց տալ միայն որոշ էջերում…"
+
+#: assets/src/admin/components/RuleBuilder.js:28
+msgid "Front page"
+msgstr "Գլխավոր էջ"
+
+#: assets/src/admin/components/RuleBuilder.js:29
+msgid "Blog / posts page"
+msgstr "Բլոգի / գրառումների էջ"
+
+#: assets/src/admin/components/RuleBuilder.js:30
+msgid "Search results"
+msgstr "Որոնման արդյունքներ"
+
+#: assets/src/admin/components/RuleBuilder.js:31
+msgid "404 not found"
+msgstr "404 չի գտնվել"
+
+#: assets/src/admin/components/RuleBuilder.js:32
+msgid "Any archive"
+msgstr "Ցանկացած արխիվ"
+
+#: assets/src/admin/components/RuleBuilder.js:33
+msgid "logged in"
+msgstr "մուտք է գործել"
+
+#: assets/src/admin/components/RuleBuilder.js:34
+msgid "logged out"
+msgstr "մուտք չի գործել"
+
+#: assets/src/admin/components/RuleBuilder.js:35
+msgid "Shop"
+msgstr "Խանութ"
+
+#: assets/src/admin/components/RuleBuilder.js:36
+msgid "Any product page"
+msgstr "Ցանկացած ապրանքի էջ"
+
+#: assets/src/admin/components/RuleBuilder.js:37
+msgid "Cart"
+msgstr "Զամբյուղ"
+
+#: assets/src/admin/components/RuleBuilder.js:38
+msgid "Checkout"
+msgstr "Պատվերի ձևակերպում"
+
+#: assets/src/admin/components/RuleBuilder.js:39
+msgid "My account"
+msgstr "Իմ հաշիվը"
+
+#: assets/src/admin/components/RuleBuilder.js:67
+msgid "Search by title…"
+msgstr "Որոնել ըստ վերնագրի…"
+
+#: assets/src/admin/components/RuleBuilder.js:74
+msgid "Choose post types…"
+msgstr "Ընտրեք բովանդակության տեսակներ…"
+
+#: assets/src/admin/components/RuleBuilder.js:77
+msgid "Choose languages…"
+msgstr "Ընտրեք լեզուներ…"
+
+#: assets/src/admin/components/RuleBuilder.js:80
+msgid "Search countries…"
+msgstr "Որոնել երկրներ…"
+
+#: assets/src/admin/components/RuleBuilder.js:88
+msgid "Taxonomy"
+msgstr "Տաքսոնոմիա"
+
+#: assets/src/admin/components/RuleBuilder.js:89
+msgid "Choose…"
+msgstr "Ընտրեք…"
+
+#: assets/src/admin/lib/labels.js:19
+msgid "Custom action"
+msgstr "Հատուկ գործողություն"
+
+#: assets/src/admin/lib/labels.js:30
+msgid "Unknown device"
+msgstr "Անհայտ սարք"
+
+#: assets/src/admin/screens/Actions.js:103
+msgid "Your reusable contact actions. Add them to any widget; edit an action once and every widget using it updates."
+msgstr "Ձեր կրկնակի օգտագործվող կապի գործողությունները։ Ավելացրեք դրանք ցանկացած վիջեթի․ խմբագրեք գործողությունը մեկ անգամ, և այն օգտագործող բոլոր վիջեթները կթարմացվեն։"
+
+#: assets/src/admin/screens/Actions.js:106
+msgid "New action"
+msgstr "Նոր գործողություն"
+
+#: assets/src/admin/screens/Actions.js:112
+msgid "Actions could not be loaded."
+msgstr "Չհաջողվեց բեռնել գործողությունները։"
+
+#: assets/src/admin/screens/Actions.js:112 assets/src/admin/screens/Analytics.js:232 assets/src/admin/screens/Overview.js:65 assets/src/admin/screens/Schedules.js:243 assets/src/admin/screens/Settings.js:77 assets/src/admin/screens/WidgetEditor.js:211
+msgid "Try again"
+msgstr "Կրկին փորձել"
+
+#: assets/src/admin/screens/Actions.js:122
+msgid "Search actions"
+msgstr "Որոնել գործողություններ"
+
+#: assets/src/admin/screens/Actions.js:123
+msgid "Search actions…"
+msgstr "Որոնել գործողություններ…"
+
+#: assets/src/admin/screens/Actions.js:126 assets/src/admin/screens/Widgets.js:164
+msgid "Filter by type"
+msgstr "Զտել ըստ տեսակի"
+
+#: assets/src/admin/screens/Actions.js:128 assets/src/admin/screens/Widgets.js:166
+msgid "All types"
+msgstr "Բոլոր տեսակները"
+
+#. translators: %d: number of actions
+#: assets/src/admin/screens/Actions.js:137
+#, php-format
+msgid "%d action"
+msgid_plural "%d actions"
+msgstr[0] "%d գործողություն"
+msgstr[1] "%d գործողություն"
+
+#: assets/src/admin/screens/Actions.js:153
+msgid "No contact actions yet"
+msgstr "Կապի գործողություններ դեռ չկան"
+
+#: assets/src/admin/screens/Actions.js:156
+msgid "Create your first action"
+msgstr "Ստեղծեք ձեր առաջին գործողությունը"
+
+#: assets/src/admin/screens/Actions.js:160
+msgid "An action is one way to reach you: a phone number, a WhatsApp chat, an email address, your location or a booking link."
+msgstr "Գործողությունը ձեզ հետ կապվելու եղանակ է՝ հեռախոսահամար, WhatsApp զրույց, էլ. փոստի հասցե, ձեր տեղադրությունը կամ ամրագրման հղում։"
+
+#: assets/src/admin/screens/Actions.js:175
+msgid "Needs attention"
+msgstr "Պահանջում է ուշադրություն"
+
+#. translators: %d: number of widgets
+#: assets/src/admin/screens/Actions.js:180
+#, php-format
+msgid "Used in %d widget"
+msgid_plural "Used in %d widgets"
+msgstr[0] "Օգտագործվում է %d վիջեթում"
+msgstr[1] "Օգտագործվում է %d վիջեթում"
+
+#: assets/src/admin/screens/Actions.js:181 assets/src/admin/screens/Schedules.js:274
+msgid "Not used yet"
+msgstr "Դեռ չի օգտագործվում"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/Actions.js:184 assets/src/admin/screens/Widgets.js:270
+#, php-format
+msgid "Enable %s"
+msgstr "Միացնել %s"
+
+#: assets/src/admin/screens/Actions.js:189 assets/src/admin/screens/Schedules.js:277 assets/src/admin/screens/Widgets.js:287
+msgid "Edit"
+msgstr "Խմբագրել"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/Actions.js:190 assets/src/admin/screens/Schedules.js:278 assets/src/admin/screens/Widgets.js:288
+#, php-format
+msgid "Edit %s"
+msgstr "Խմբագրել %s"
+
+#: assets/src/admin/screens/Actions.js:192 assets/src/admin/screens/Schedules.js:280 assets/src/admin/screens/Widgets.js:293
+msgid "Duplicate"
+msgstr "Կրկնօրինակել"
+
+#: assets/src/admin/screens/Actions.js:195 assets/src/admin/screens/Schedules.js:283 assets/src/admin/screens/Widgets.js:296
+msgid "Delete"
+msgstr "Ջնջել"
+
+#: assets/src/admin/screens/Actions.js:201
+msgid "No actions match your filters."
+msgstr "Ձեր զտիչներին համապատասխանող գործողություններ չկան։"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/Actions.js:210 assets/src/admin/screens/Schedules.js:295 assets/src/admin/screens/Widgets.js:334
+#, php-format
+msgid "Delete \"%s\"?"
+msgstr "Ջնջե՞լ \"%s\"-ը"
+
+#. translators: 1: number of widgets, 2: widget names
+#: assets/src/admin/screens/Actions.js:215
+#, php-format
+msgid "It will be removed from %1$d widget: %2$s. This cannot be undone."
+msgid_plural "It will be removed from %1$d widgets: %2$s. This cannot be undone."
+msgstr[0] "Այն կհեռացվի %1$d վիջեթից՝ %2$s։ Սա հնարավոր չէ հետարկել։"
+msgstr[1] "Այն կհեռացվի %1$d վիջեթից՝ %2$s։ Սա հնարավոր չէ հետարկել։"
+
+#: assets/src/admin/screens/Actions.js:219 assets/src/admin/screens/Schedules.js:296
+msgid "This cannot be undone."
+msgstr "Սա հնարավոր չէ հետարկել։"
+
+#: assets/src/admin/screens/Actions.js:221
+msgid "Delete action"
+msgstr "Ջնջել գործողությունը"
+
+#: assets/src/admin/screens/Actions.js:68
+msgid "Action enabled."
+msgstr "Գործողությունը միացվեց։"
+
+#: assets/src/admin/screens/Actions.js:68
+msgid "Action disabled. It is hidden from all widgets."
+msgstr "Գործողությունն անջատվեց։ Այն թաքցված է բոլոր վիջեթներում։"
+
+#: assets/src/admin/screens/Actions.js:77
+msgid "Action duplicated."
+msgstr "Գործողությունը կրկնօրինակվեց։"
+
+#: assets/src/admin/screens/Actions.js:87
+msgid "Action deleted."
+msgstr "Գործողությունը ջնջվեց։"
+
+#. translators: 1: date or week, 2: number of clicks
+#: assets/src/admin/screens/Analytics.js:115
+#, php-format
+msgid "%1$s: %2$s click"
+msgid_plural "%1$s: %2$s clicks"
+msgstr[0] "%1$s՝ %2$s սեղմում"
+msgstr[1] "%1$s՝ %2$s սեղմում"
+
+#: assets/src/admin/screens/Analytics.js:118
+msgid "Show as a table"
+msgstr "Ցույց տալ աղյուսակով"
+
+#: assets/src/admin/screens/Analytics.js:122
+msgid "Day"
+msgstr "Օր"
+
+#: assets/src/admin/screens/Analytics.js:122
+msgid "Week"
+msgstr "Շաբաթ"
+
+#: assets/src/admin/screens/Analytics.js:123 assets/src/admin/screens/Analytics.js:238 assets/src/admin/screens/Widgets.js:229
+msgid "Clicks"
+msgstr "Սեղմումներ"
+
+#: assets/src/admin/screens/Analytics.js:196
+msgid "No clicks in the previous period"
+msgstr "Նախորդ ժամանակահատվածում սեղմումներ չկան"
+
+#. translators: 1: percentage change with sign, 2: number of days
+#: assets/src/admin/screens/Analytics.js:200
+#, php-format
+msgid "%1$s vs the previous %2$d days"
+msgstr "%1$s նախորդ %2$d օրվա համեմատ"
+
+#: assets/src/admin/screens/Analytics.js:211
+msgid "How visitors use your contact buttons. Statistics are stored on your own site, without cookies or personal data."
+msgstr "Ինչպես են այցելուներն օգտագործում ձեր կապի կոճակները։ Վիճակագրությունը պահվում է ձեր սեփական կայքում՝ առանց cookie-ների և անձնական տվյալների։"
+
+#: assets/src/admin/screens/Analytics.js:215
+msgid "Period"
+msgstr "Ժամանակահատված"
+
+#: assets/src/admin/screens/Analytics.js:219
+msgid "12 months"
+msgstr "12 ամիս"
+
+#. translators: %d: number of days
+#: assets/src/admin/screens/Analytics.js:219
+#, php-format
+msgid "%d days"
+msgstr "%d օր"
+
+#: assets/src/admin/screens/Analytics.js:221
+msgid "Refresh"
+msgstr "Թարմացնել"
+
+#: assets/src/admin/screens/Analytics.js:227
+msgid "Click tracking is turned off"
+msgstr "Սեղմումների հաշվառումն անջատված է"
+
+#: assets/src/admin/screens/Analytics.js:227
+msgid "Open settings"
+msgstr "Բացել կարգավորումները"
+
+#: assets/src/admin/screens/Analytics.js:228
+msgid "New clicks are not being recorded. Earlier statistics are still shown below."
+msgstr "Նոր սեղմումներ չեն գրանցվում։ Նախկին վիճակագրությունը դեռ ցուցադրվում է ստորև։"
+
+#: assets/src/admin/screens/Analytics.js:239
+msgid "Daily average"
+msgstr "Օրական միջինը"
+
+#. translators: %d: number of days
+#: assets/src/admin/screens/Analytics.js:239
+#, php-format
+msgid "Over %d days"
+msgstr "%d օրվա ընթացքում"
+
+#: assets/src/admin/screens/Analytics.js:240
+msgid "Most used action"
+msgstr "Ամենաշատ օգտագործված գործողությունը"
+
+#. translators: %s: number
+#: assets/src/admin/screens/Analytics.js:240
+#, php-format
+msgid "%s clicks"
+msgstr "%s սեղմում"
+
+#: assets/src/admin/screens/Analytics.js:240 assets/src/admin/screens/Overview.js:114
+msgid "No clicks yet"
+msgstr "Սեղմումներ դեռ չկան"
+
+#: assets/src/admin/screens/Analytics.js:241
+msgid "From mobile"
+msgstr "Բջջայիններից"
+
+#: assets/src/admin/screens/Analytics.js:241
+msgid "Share of clicks on phones"
+msgstr "Հեռախոսներից սեղմումների բաժինը"
+
+#: assets/src/admin/screens/Analytics.js:244
+msgid "Clicks over time"
+msgstr "Սեղմումները ժամանակի ընթացքում"
+
+#. translators: %s: timezone
+#: assets/src/admin/screens/Analytics.js:244
+#, php-format
+msgid "Days follow your site timezone (%s)."
+msgstr "Օրերը հաշվվում են ձեր կայքի ժամային գոտով (%s)։"
+
+#: assets/src/admin/screens/Analytics.js:247
+msgid "No clicks in this period"
+msgstr "Այս ժամանակահատվածում սեղմումներ չկան"
+
+#: assets/src/admin/screens/Analytics.js:248
+msgid "Clicks appear here as soon as visitors use your contact buttons. Your own clicks are not counted while you are logged in as an administrator."
+msgstr "Սեղմումներն այստեղ կհայտնվեն, հենց որ այցելուներն օգտագործեն ձեր կապի կոճակները։ Ձեր սեփական սեղմումները չեն հաշվվում, քանի դեռ մուտք եք գործել որպես ադմինիստրատոր։"
+
+#: assets/src/admin/screens/Analytics.js:256
+msgid "By action type"
+msgstr "Ըստ գործողության տեսակի"
+
+#: assets/src/admin/screens/Analytics.js:259
+msgid "By device"
+msgstr "Ըստ սարքի"
+
+#: assets/src/admin/screens/Analytics.js:270
+msgid "By widget"
+msgstr "Ըստ վիջեթի"
+
+#. translators: %d: id
+#: assets/src/admin/screens/Analytics.js:271
+#, php-format
+msgid "Deleted widget #%d"
+msgstr "Ջնջված վիջեթ #%d"
+
+#: assets/src/admin/screens/Analytics.js:273
+msgid "Top actions"
+msgstr "Լավագույն գործողությունները"
+
+#. translators: %d: id
+#: assets/src/admin/screens/Analytics.js:274
+#, php-format
+msgid "Deleted action #%d"
+msgstr "Ջնջված գործողություն #%d"
+
+#: assets/src/admin/screens/Analytics.js:277
+msgid "Top pages"
+msgstr "Լավագույն էջերը"
+
+#. translators: %s: date
+#: assets/src/admin/screens/Analytics.js:278
+#, php-format
+msgid "Page details are kept for the retention period, so this list covers clicks since %s."
+msgstr "Էջերի մանրամասները պահվում են պահպանման ժամկետի ընթացքում, ուստի այս ցանկը ներառում է սեղմումները %s-ից ի վեր։"
+
+#. translators: %d: id
+#: assets/src/admin/screens/Analytics.js:286
+#, php-format
+msgid "Page #%d"
+msgstr "Էջ #%d"
+
+#. translators: %d: id
+#: assets/src/admin/screens/Analytics.js:289
+#, php-format
+msgid "Deleted page #%d"
+msgstr "Ջնջված էջ #%d"
+
+#: assets/src/admin/screens/Analytics.js:296
+msgid "Clicks on archive pages and the home page of a blog are not linked to a page."
+msgstr "Արխիվային էջերում և բլոգի գլխավոր էջում կատարված սեղմումները չեն կապվում որևէ էջի հետ։"
+
+#: assets/src/admin/screens/Analytics.js:305
+msgid "Where your calls come from"
+msgstr "Որտեղից են գալիս ձեր զանգերը"
+
+#: assets/src/admin/screens/Analytics.js:306
+msgid "See which campaigns, search engines, social networks and websites bring the visitors who call, message and request callbacks."
+msgstr "Տեսեք, թե որ արշավները, որոնողական համակարգերը, սոցիալական ցանցերը և կայքերն են բերում այն այցելուներին, ովքեր զանգում են, գրում և հետզանգ պատվիրում։"
+
+#: assets/src/admin/screens/Analytics.js:322
+msgid "Each click stores the widget, the action, the device type (desktop, tablet or mobile), the page and the time. No IP addresses, cookies, browser details or personal data are stored, so no consent banner is needed for these statistics."
+msgstr "Յուրաքանչյուր սեղմում պահպանում է վիջեթը, գործողությունը, սարքի տեսակը (համակարգիչ, պլանշետ կամ բջջային), էջը և ժամը։ IP հասցեներ, cookie-ներ, դիտարկիչի տվյալներ կամ անձնական տվյալներ չեն պահվում, ուստի այս վիճակագրության համար համաձայնության պաստառ պետք չէ։"
+
+#: assets/src/admin/screens/Analytics.js:324
+msgid "Delete all statistics"
+msgstr "Ջնջել ամբողջ վիճակագրությունը"
+
+#: assets/src/admin/screens/Analytics.js:331
+msgid "Delete all statistics?"
+msgstr "Ջնջե՞լ ամբողջ վիճակագրությունը"
+
+#: assets/src/admin/screens/Analytics.js:332
+msgid "All recorded clicks will be permanently deleted. Widgets and settings are not affected."
+msgstr "Բոլոր գրանցված սեղմումները ընդմիշտ կջնջվեն։ Վիջեթներն ու կարգավորումները չեն փոխվի։"
+
+#: assets/src/admin/screens/Analytics.js:333
+msgid "Delete statistics"
+msgstr "Ջնջել վիճակագրությունը"
+
+#: assets/src/admin/screens/Analytics.js:341
+msgid "Statistics deleted."
+msgstr "Վիճակագրությունը ջնջվեց։"
+
+#. translators: 1: first day, 2: last day
+#: assets/src/admin/screens/Analytics.js:53
+#, php-format
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+#: assets/src/admin/screens/Analytics.js:86
+msgid "Clicks over time. The table below lists the same numbers."
+msgstr "Սեղմումները ժամանակի ընթացքում։ Ստորև աղյուսակը ցույց է տալիս նույն թվերը։"
+
+#: assets/src/admin/screens/Help.js:11
+msgid "Answers, support and developer resources."
+msgstr "Պատասխաններ, աջակցություն և ռեսուրսներ մշակողների համար։"
+
+#: assets/src/admin/screens/Help.js:14
+msgid "Get support"
+msgstr "Ստանալ աջակցություն"
+
+#: assets/src/admin/screens/Help.js:15
+msgid "Questions or problems? Ask in the support forum. Please include your WordPress and PHP versions from the Overview → System card."
+msgstr "Հարցե՞ր կամ խնդիրներ։ Հարցրեք աջակցության ֆորումում։ Խնդրում ենք նշել ձեր WordPress-ի և PHP-ի տարբերակները Ակնարկ → Համակարգ քարտից։"
+
+#: assets/src/admin/screens/Help.js:18
+msgid "Open the support forum"
+msgstr "Բացել աջակցության ֆորումը"
+
+#: assets/src/admin/screens/Help.js:23
+msgid "Your privacy"
+msgstr "Ձեր գաղտնիությունը"
+
+#: assets/src/admin/screens/Help.js:24
+msgid "This plugin makes no requests to external servers, sends nothing to Bigloop, and sets no cookies. Statistics are stored in your own database."
+msgstr "Այս պլագինը հարցումներ չի ուղարկում արտաքին սերվերներին, ոչինչ չի ուղարկում Bigloop-ին և cookie-ներ չի տեղադրում։ Վիճակագրությունը պահվում է ձեր սեփական տվյալների բազայում։"
+
+#: assets/src/admin/screens/Help.js:26
+msgid "No account required"
+msgstr "Հաշիվ պետք չէ"
+
+#: assets/src/admin/screens/Help.js:29
+msgid "Enjoying the plugin?"
+msgstr "Ձեզ դո՞ւր է գալիս պլագինը"
+
+#: assets/src/admin/screens/Help.js:30
+msgid "An honest review on WordPress.org helps other site owners find the plugin and helps us improve it."
+msgstr "Անկեղծ կարծիքը WordPress.org-ում օգնում է կայքերի այլ սեփականատերերին գտնել պլագինը և օգնում է մեզ բարելավել այն։"
+
+#: assets/src/admin/screens/Help.js:40
+msgid "For developers"
+msgstr "Մշակողների համար"
+
+#: assets/src/admin/screens/Help.js:40
+msgid "Extend the plugin through its versioned public API. Avoid calling internal classes directly."
+msgstr "Ընդլայնեք պլագինը դրա տարբերակավորված հանրային API-ի միջոցով։ Խուսափեք ներքին դասերն ուղղակիորեն կանչելուց։"
+
+#: assets/src/admin/screens/Help.js:53
+msgid "Public API version:"
+msgstr "Հանրային API-ի տարբերակ՝"
+
+#: assets/src/admin/screens/Help.js:53
+msgid "REST namespace:"
+msgstr "REST անվանատարածք՝"
+
+#: assets/src/admin/screens/Help.js:56
+msgid "Your own scripts can listen for the \"bigloop:contact-click\" event on document. All hooks, filters and REST routes are listed in docs/developers.md inside the plugin folder."
+msgstr "Ձեր սեփական սկրիպտները կարող են լսել \"bigloop:contact-click\" իրադարձությունը document-ի վրա։ Բոլոր hook-երը, ֆիլտրերը և REST ուղիները նշված են պլագինի թղթապանակի docs/developers.md ֆայլում։"
+
+#: assets/src/admin/screens/Overview.js:102
+msgid "Total clicks"
+msgstr "Ընդհանուր սեղմումներ"
+
+#. translators: %s: number of clicks
+#: assets/src/admin/screens/Overview.js:104
+#, php-format
+msgid "%s in the last 30 days"
+msgstr "%s վերջին 30 օրում"
+
+#: assets/src/admin/screens/Overview.js:112
+msgid "Most popular action"
+msgstr "Ամենահայտնի գործողությունը"
+
+#. translators: %s: number of clicks
+#: assets/src/admin/screens/Overview.js:114
+#, php-format
+msgid "%s clicks · last 30 days"
+msgstr "%s սեղմում · վերջին 30 օր"
+
+#: assets/src/admin/screens/Overview.js:122
+msgid "Widget status"
+msgstr "Վիջեթների կարգավիճակը"
+
+#: assets/src/admin/screens/Overview.js:123
+msgid "Floating buttons, menus and contact bars on your site."
+msgstr "Լողացող կոճակներ, ընտրացանկեր և կոնտակտային վահանակներ ձեր կայքում։"
+
+#: assets/src/admin/screens/Overview.js:127
+msgid "View all"
+msgstr "Տեսնել բոլորը"
+
+#: assets/src/admin/screens/Overview.js:137 assets/src/admin/screens/Widgets.js:210
+msgid "No contact widgets yet"
+msgstr "Կոնտակտային վիջեթներ դեռ չկան"
+
+#: assets/src/admin/screens/Overview.js:140 assets/src/admin/screens/Widgets.js:213
+msgid "Create your first widget"
+msgstr "Ստեղծեք ձեր առաջին վիջեթը"
+
+#: assets/src/admin/screens/Overview.js:144
+msgid "Create a call button, a WhatsApp button or a full contact bar. Each widget can have as many actions as you like."
+msgstr "Ստեղծեք զանգի կոճակ, WhatsApp կոճակ կամ ամբողջական կոնտակտային վահանակ։ Յուրաքանչյուր վիջեթ կարող է ունենալ որքան ցանկանաք գործողություններ։"
+
+#: assets/src/admin/screens/Overview.js:157 assets/src/admin/screens/WidgetEditor.js:295 assets/src/admin/screens/Widgets.js:177
+msgid "Disabled"
+msgstr "Անջատված"
+
+#: assets/src/admin/screens/Overview.js:165
+msgid "Recent activity"
+msgstr "Վերջին գործողությունները"
+
+#: assets/src/admin/screens/Overview.js:165
+msgid "The latest visitor clicks on your contact actions."
+msgstr "Այցելուների վերջին սեղմումները ձեր կապի գործողությունների վրա։"
+
+#: assets/src/admin/screens/Overview.js:174
+msgid "No clicks recorded yet"
+msgstr "Սեղմումներ դեռ չեն գրանցվել"
+
+#: assets/src/admin/screens/Overview.js:175
+msgid "Clicks appear here once a widget is live. Analytics are stored on your own site only."
+msgstr "Սեղմումները կհայտնվեն այստեղ, երբ վիջեթը գործարկվի։ Վերլուծությունը պահվում է միայն ձեր սեփական կայքում։"
+
+#: assets/src/admin/screens/Overview.js:197
+msgid "Your edition"
+msgstr "Ձեր տարբերակը"
+
+#: assets/src/admin/screens/Overview.js:201
+msgid "Free · Active"
+msgstr "Անվճար · Ակտիվ"
+
+#: assets/src/admin/screens/Overview.js:204
+msgid "Pro add-on"
+msgstr "Pro հավելում"
+
+#: assets/src/admin/screens/Overview.js:205
+msgid "Active"
+msgstr "Ակտիվ"
+
+#: assets/src/admin/screens/Overview.js:205
+msgid "Not installed"
+msgstr "Տեղադրված չէ"
+
+#: assets/src/admin/screens/Overview.js:207
+msgid "Every Free feature works without an account or licence key."
+msgstr "Անվճար տարբերակի բոլոր հնարավորություններն աշխատում են առանց հաշվի և լիցենզիայի բանալու։"
+
+#: assets/src/admin/screens/Overview.js:211
+msgid "Pro adds callback forms with a lead inbox, campaign tracking, and the Sunflower and Full screen menus."
+msgstr "Pro-ն ավելացնում է հետզանգի ձևեր՝ հայտերի մուտքային արկղով, արշավների հետևում և Արևածաղիկ ու Ամբողջ էկրան ընտրացանկերը։"
+
+#: assets/src/admin/screens/Overview.js:221
+msgid "Resources"
+msgstr "Ռեսուրսներ"
+
+#: assets/src/admin/screens/Overview.js:225
+msgid "Help & getting started"
+msgstr "Օգնություն և առաջին քայլեր"
+
+#: assets/src/admin/screens/Overview.js:230
+msgid "Support forum"
+msgstr "Աջակցության ֆորում"
+
+#: assets/src/admin/screens/Overview.js:244
+msgid "System"
+msgstr "Համակարգ"
+
+#: assets/src/admin/screens/Overview.js:246
+msgid "Plugin"
+msgstr "Պլագին"
+
+#: assets/src/admin/screens/Overview.js:248
+msgid "Database schema"
+msgstr "Տվյալների բազայի սխեմա"
+
+#: assets/src/admin/screens/Overview.js:251
+msgid "Up to date"
+msgstr "Արդիական է"
+
+#: assets/src/admin/screens/Overview.js:251
+msgid "Update pending"
+msgstr "Թարմացումը սպասվում է"
+
+#. translators: %s: user display name
+#: assets/src/admin/screens/Overview.js:39
+#, php-format
+msgid "Welcome, %s"
+msgstr "Բարի գալուստ, %s"
+
+#: assets/src/admin/screens/Overview.js:40
+msgid "Welcome"
+msgstr "Բարի գալուստ"
+
+#: assets/src/admin/screens/Overview.js:43
+msgid "Help visitors reach you in one tap. Build floating buttons, expandable contact menus and sticky contact bars, with no account, no limits, and your data staying on your site."
+msgstr "Օգնեք այցելուներին կապվել ձեզ հետ մեկ հպումով։ Ստեղծեք լողացող կոճակներ, բացվող կապի ընտրացանկեր և ամրացված կոնտակտային վահանակներ՝ առանց հաշվի, առանց սահմանափակումների, իսկ ձեր տվյալները մնում են ձեր կայքում։"
+
+#: assets/src/admin/screens/Overview.js:48 assets/src/admin/screens/WidgetEditor.js:294 assets/src/admin/screens/WidgetEditor.js:312 assets/src/admin/screens/Widgets.js:144
+msgid "Create widget"
+msgstr "Ստեղծել վիջեթ"
+
+#: assets/src/admin/screens/Overview.js:51
+msgid "Manage widgets"
+msgstr "Կառավարել վիջեթները"
+
+#: assets/src/admin/screens/Overview.js:62
+msgid "The dashboard could not load."
+msgstr "Չհաջողվեց բեռնել վահանակը։"
+
+#: assets/src/admin/screens/Overview.js:74
+msgid "Database update needs attention"
+msgstr "Տվյալների բազայի թարմացումը պահանջում է ուշադրություն"
+
+#. translators: 1: schema version, 2: database error
+#: assets/src/admin/screens/Overview.js:77
+#, php-format
+msgid "Updating the database to schema version %1$d failed: %2$s. Deactivate and reactivate the plugin to retry, or contact your host if the problem continues."
+msgstr "Տվյալների բազան %1$d սխեմայի տարբերակին թարմացնելը ձախողվեց՝ %2$s։ Կրկին փորձելու համար անջատեք և նորից միացրեք պլագինը, կամ դիմեք ձեր հոսթինգին, եթե խնդիրը շարունակվի։"
+
+#: assets/src/admin/screens/Overview.js:89
+msgid "Active widgets"
+msgstr "Ակտիվ վիջեթներ"
+
+#. translators: %d: number of widgets
+#: assets/src/admin/screens/Overview.js:91
+#, php-format
+msgid "%d widget in total"
+msgid_plural "%d widgets in total"
+msgstr[0] "Ընդամենը %d վիջեթ"
+msgstr[1] "Ընդամենը %d վիջեթ"
+
+#: assets/src/admin/screens/Overview.js:95
+msgid "Phone, WhatsApp, email and more"
+msgstr "Հեռախոս, WhatsApp, էլ. փոստ և այլն"
+
+#: assets/src/admin/screens/Planned.js:25
+msgid "This section is being built"
+msgstr "Այս բաժինը մշակման փուլում է"
+
+#: assets/src/admin/screens/Planned.js:28
+msgid "Back to Overview"
+msgstr "Վերադառնալ ակնարկին"
+
+#: assets/src/admin/screens/Planned.js:34
+msgid "In development"
+msgstr "Մշակման փուլում"
+
+#: assets/src/admin/screens/Pro.js:118
+msgid "Call us"
+msgstr "Զանգահարեք մեզ"
+
+#: assets/src/admin/screens/Pro.js:121
+msgid "Book online"
+msgstr "Ամրագրեք առցանց"
+
+#: assets/src/admin/screens/Pro.js:142
+msgid "Request a callback"
+msgstr "Պատվիրել հետզանգ"
+
+#: assets/src/admin/screens/Pro.js:145 assets/src/admin/screens/Schedules.js:112
+msgid "Name"
+msgstr "Անուն"
+
+#: assets/src/admin/screens/Pro.js:156
+msgid "Phone"
+msgstr "Հեռախոս"
+
+#: assets/src/admin/screens/Pro.js:167
+msgid "Call me back"
+msgstr "Զանգահարեք ինձ"
+
+#: assets/src/admin/screens/Pro.js:171
+msgid "Thanks! We will call you back soon."
+msgstr "Շնորհակալություն։ Շուտով հետ կզանգահարենք։"
+
+#: assets/src/admin/screens/Pro.js:185
+msgid "New"
+msgstr "Նոր"
+
+#: assets/src/admin/screens/Pro.js:190
+msgid "Contacted"
+msgstr "Կապ հաստատված"
+
+#: assets/src/admin/screens/Pro.js:192
+msgid "Won"
+msgstr "Հաջողված"
+
+#: assets/src/admin/screens/Pro.js:224
+msgid "Calls and leads by source"
+msgstr "Զանգեր և հայտեր ըստ աղբյուրի"
+
+#: assets/src/admin/screens/Pro.js:244 assets/src/admin/screens/WidgetEditor.js:61
+msgid "Fold"
+msgstr "Ծալում"
+
+#: assets/src/admin/screens/Pro.js:245 assets/src/admin/screens/WidgetEditor.js:62
+msgid "Pop"
+msgstr "Ցատկ"
+
+#: assets/src/admin/screens/Pro.js:246 assets/src/admin/screens/WidgetEditor.js:63
+msgid "Slide"
+msgstr "Սահում"
+
+#: assets/src/admin/screens/Pro.js:273
+msgid "Callback requests"
+msgstr "Հետզանգի հայտեր"
+
+#: assets/src/admin/screens/Pro.js:274
+msgid "Add a \"Call me back\" button. Visitors leave their name and number in a short, accessible form, and you get an email right away. Built-in spam protection with no CAPTCHA, and it works with page caching."
+msgstr "Ավելացրեք \"Զանգահարեք ինձ\" կոճակ։ Այցելուները կարճ և մատչելի ձևում թողնում են իրենց անունն ու համարը, և դուք անմիջապես նամակ եք ստանում։ Ներկառուցված սպամից պաշտպանություն՝ առանց CAPTCHA-ի, և այն աշխատում է էջերի քեշավորման հետ։"
+
+#: assets/src/admin/screens/Pro.js:279
+msgid "Name, phone, email and message fields"
+msgstr "Անվան, հեռախոսի, էլ. փոստի և հաղորդագրության դաշտեր"
+
+#: assets/src/admin/screens/Pro.js:283
+msgid "Instant email notification"
+msgstr "Ակնթարթային ծանուցում էլ. փոստով"
+
+#: assets/src/admin/screens/Pro.js:284
+msgid "Spam protection without CAPTCHAs"
+msgstr "Սպամից պաշտպանություն առանց CAPTCHA-ի"
+
+#: assets/src/admin/screens/Pro.js:291
+msgid "Lead inbox"
+msgstr "Հայտերի մուտքային արկղ"
+
+#: assets/src/admin/screens/Pro.js:292
+msgid "Every request lands in a simple inbox inside WordPress. Mark leads as contacted, qualified, won or lost, add notes, assign them to your team and export to CSV."
+msgstr "Յուրաքանչյուր հայտ հասնում է WordPress-ի ներսում գտնվող պարզ մուտքային արկղ։ Նշեք հայտերը որպես կապ հաստատված, որակավորված, հաջողված կամ կորցրած, ավելացրեք նշումներ, հանձնարարեք դրանք ձեր թիմին և արտահանեք CSV։"
+
+#: assets/src/admin/screens/Pro.js:297
+msgid "Statuses, notes and history"
+msgstr "Կարգավիճակներ, նշումներ և պատմություն"
+
+#: assets/src/admin/screens/Pro.js:298
+msgid "Assign leads to team members"
+msgstr "Հանձնարարեք հայտերը թիմի անդամներին"
+
+#: assets/src/admin/screens/Pro.js:299
+msgid "CSV export and privacy tools"
+msgstr "CSV արտահանում և գաղտնիության գործիքներ"
+
+#: assets/src/admin/screens/Pro.js:306
+msgid "Campaign tracking"
+msgstr "Արշավների հետևում"
+
+#: assets/src/admin/screens/Pro.js:307
+msgid "See which ads, newsletters, search engines, social networks and AI assistants bring the visitors who call, message and request callbacks. No cookies needed."
+msgstr "Տեսեք, թե որ գովազդները, տեղեկագրերը, որոնողական համակարգերը, սոցիալական ցանցերը և արհեստական բանականության օգնականներն են բերում զանգող, գրող և հետզանգ պատվիրող այցելուներին։ Cookie-ներ պետք չեն։"
+
+#: assets/src/admin/screens/Pro.js:312
+msgid "UTM campaigns, sources and landing pages"
+msgstr "UTM արշավներ, աղբյուրներ և մուտքի էջեր"
+
+#: assets/src/admin/screens/Pro.js:316
+msgid "Clicks and leads side by side"
+msgstr "Սեղմումներ և հայտեր կողք կողքի"
+
+#: assets/src/admin/screens/Pro.js:317
+msgid "Cookie-free"
+msgstr "Առանց cookie-ների"
+
+#: assets/src/admin/screens/Pro.js:324
+msgid "Sunflower menu"
+msgstr "Արևածաղիկ ընտրացանկ"
+
+#: assets/src/admin/screens/Pro.js:325
+msgid "Your contact options bloom around the button in two arcs that always open toward the middle of the screen, from any corner or edge, on desktop and mobile."
+msgstr "Ձեր կապի տարբերակները բացվում են կոճակի շուրջ երկու աղեղով, որոնք միշտ ուղղված են դեպի էկրանի կենտրոն՝ ցանկացած անկյունից կամ եզրից, համակարգչում և բջջայինում։"
+
+#: assets/src/admin/screens/Pro.js:330
+msgid "Fits any corner or edge automatically"
+msgstr "Ինքնաշխատ հարմարվում է ցանկացած անկյան կամ եզրի"
+
+#: assets/src/admin/screens/Pro.js:334
+msgid "Labels appear on hover"
+msgstr "Պիտակները հայտնվում են մկնիկը վրան պահելիս"
+
+#: assets/src/admin/screens/Pro.js:335
+msgid "Blooms open, folds back in"
+msgstr "Բացվում է ծաղկի պես և ետ ծալվում"
+
+#: assets/src/admin/screens/Pro.js:342
+msgid "Full screen menu"
+msgstr "Ամբողջ էկրանի ընտրացանկ"
+
+#: assets/src/admin/screens/Pro.js:343
+msgid "One tap blurs the page behind a frosted liquid-glass layer and shows big, easy-to-tap buttons in the middle of the screen, with a playful entrance."
+msgstr "Մեկ հպումով էջը մշուշվում է փայլատ «հեղուկ ապակու» շերտի հետևում, և էկրանի կենտրոնում հայտնվում են մեծ, հեշտությամբ սեղմվող կոճակներ՝ զվարճալի անիմացիայով։"
+
+#: assets/src/admin/screens/Pro.js:348
+msgid "Large buttons with labels"
+msgstr "Մեծ կոճակներ՝ պիտակներով"
+
+#: assets/src/admin/screens/Pro.js:349
+msgid "Scrolls when you have many options"
+msgstr "Ոլորվում է, երբ տարբերակները շատ են"
+
+#: assets/src/admin/screens/Pro.js:350
+msgid "Keyboard and screen-reader friendly"
+msgstr "Հարմար է ստեղնաշարի և էկրանի ընթերցիչների համար"
+
+#: assets/src/admin/screens/Pro.js:357
+msgid "More menu animations"
+msgstr "Ընտրացանկի ավելի շատ անիմացիաներ"
+
+#: assets/src/admin/screens/Pro.js:358
+msgid "Give the stacked menu more personality with the springy Pop and the sideways Slide, for opening and closing."
+msgstr "Ավելի շատ անհատականություն տվեք շարված ընտրացանկին՝ զսպանակավոր Ցատկով և կողային Սահումով՝ բացելիս և փակելիս։"
+
+#: assets/src/admin/screens/Pro.js:363
+msgid "Pop and Slide"
+msgstr "Ցատկ և Սահում"
+
+#: assets/src/admin/screens/Pro.js:364
+msgid "Respects reduced motion"
+msgstr "Հարգում է շարժման նվազեցման կարգավորումը"
+
+#: assets/src/admin/screens/Pro.js:392
+msgid "Floating buttons, expandable menus and contact bars"
+msgstr "Լողացող կոճակներ, բացվող ընտրացանկեր և կոնտակտային վահանակներ"
+
+#: assets/src/admin/screens/Pro.js:400
+msgid "Unlimited widgets and actions, full styling, squircle shapes"
+msgstr "Անսահմանափակ վիջեթներ և գործողություններ, ամբողջական ձևավորում, squircle ձևեր"
+
+#: assets/src/admin/screens/Pro.js:408
+msgid "Scheduling, holidays and display rules"
+msgstr "Ժամանակացույցեր, տոներ և ցուցադրման կանոններ"
+
+#: assets/src/admin/screens/Pro.js:415
+msgid "Click analytics"
+msgstr "Սեղմումների վերլուծություն"
+
+#: assets/src/admin/screens/Pro.js:417
+msgid "Stack menu with the Fold animation"
+msgstr "Շարված ընտրացանկ՝ Ծալում անիմացիայով"
+
+#: assets/src/admin/screens/Pro.js:422
+msgid "Callback requests and lead inbox"
+msgstr "Հետզանգի հայտեր և հայտերի մուտքային արկղ"
+
+#: assets/src/admin/screens/Pro.js:427
+msgid "Campaign and source tracking"
+msgstr "Արշավների և աղբյուրների հետևում"
+
+#: assets/src/admin/screens/Pro.js:432
+msgid "Sunflower and Full screen menus"
+msgstr "Արևածաղիկ և Ամբողջ էկրան ընտրացանկեր"
+
+#: assets/src/admin/screens/Pro.js:437
+msgid "Pop and Slide animations"
+msgstr "Ցատկ և Սահում անիմացիաներ"
+
+#: assets/src/admin/screens/Pro.js:442
+msgid "Automatic Pro updates and priority support"
+msgstr "Pro-ի ավտոմատ թարմացումներ և առաջնահերթ աջակցություն"
+
+#: assets/src/admin/screens/Pro.js:457
+msgid "Bigloop Call Button Pro"
+msgstr "Bigloop Call Button Pro"
+
+#: assets/src/admin/screens/Pro.js:463
+msgid "Turn more visitors into calls and leads"
+msgstr "Ավելի շատ այցելուների վերածեք զանգերի և հայտերի"
+
+#: assets/src/admin/screens/Pro.js:469
+msgid "Pro adds callback forms with a lead inbox, shows which campaigns bring you customers, and gives your contact menu two eye-catching new layouts. The free plugin keeps working exactly as it does today."
+msgstr "Pro-ն ավելացնում է հետզանգի ձևեր՝ հայտերի մուտքային արկղով, ցույց է տալիս, թե որ արշավներն են բերում հաճախորդներ, և ձեր կապի ընտրացանկին տալիս է երկու նոր ուշագրավ դասավորություն։ Անվճար պլագինը շարունակում է աշխատել ճիշտ այնպես, ինչպես այսօր։"
+
+#: assets/src/admin/screens/Pro.js:48
+msgid "Get Bigloop Call Button Pro"
+msgstr "Ստանալ Bigloop Call Button Pro"
+
+#: assets/src/admin/screens/Pro.js:480
+msgid "Compare Free and Pro"
+msgstr "Համեմատել Անվճար և Pro տարբերակները"
+
+#: assets/src/admin/screens/Pro.js:530
+msgid "Free and Pro"
+msgstr "Անվճար և Pro"
+
+#: assets/src/admin/screens/Pro.js:535
+msgid "Feature"
+msgstr "Հնարավորություն"
+
+#: assets/src/admin/screens/Pro.js:538
+msgid "Free"
+msgstr "Անվճար"
+
+#: assets/src/admin/screens/Pro.js:554 assets/src/admin/screens/Pro.js:574
+msgid "Included"
+msgstr "Ներառված է"
+
+#: assets/src/admin/screens/Pro.js:561
+msgid "Not included"
+msgstr "Ներառված չէ"
+
+#: assets/src/admin/screens/Pro.js:589
+msgid "Coming next to Pro: A/B testing, CRM, Slack and webhook integrations, multiple locations and dynamic numbers, white-label and scheduled email reports."
+msgstr "Շուտով Pro-ում՝ A/B թեստավորում, CRM, Slack-ի և webhook-ների ինտեգրումներ, մի քանի տեղադրություններ և դինամիկ համարներ, white-label և պլանավորված էլ. փոստով հաշվետվություններ։"
+
+#: assets/src/admin/screens/Pro.js:599
+msgid "Ready for more calls and leads?"
+msgstr "Պատրա՞ստ եք ավելի շատ զանգերի և հայտերի"
+
+#: assets/src/admin/screens/Pro.js:605
+msgid "Install Pro next to the free plugin. Your widgets, actions and settings stay exactly as they are."
+msgstr "Տեղադրեք Pro-ն անվճար պլագինի կողքին։ Ձեր վիջեթները, գործողությունները և կարգավորումները կմնան ճիշտ այնպես, ինչպես կան։"
+
+#: assets/src/admin/screens/Schedules.js:104
+msgid "Save schedule"
+msgstr "Պահպանել ժամանակացույցը"
+
+#: assets/src/admin/screens/Schedules.js:104
+msgid "Create schedule"
+msgstr "Ստեղծել ժամանակացույց"
+
+#: assets/src/admin/screens/Schedules.js:11
+msgid "Monday"
+msgstr "Երկուշաբթի"
+
+#: assets/src/admin/screens/Schedules.js:115
+msgid "Timezone"
+msgstr "Ժամային գոտի"
+
+#. translators: %s: timezone
+#: assets/src/admin/screens/Schedules.js:118
+#, php-format
+msgid "Site timezone (%s)"
+msgstr "Կայքի ժամային գոտի (%s)"
+
+#: assets/src/admin/screens/Schedules.js:12
+msgid "Tuesday"
+msgstr "Երեքշաբթի"
+
+#: assets/src/admin/screens/Schedules.js:129
+msgid "Weekly hours"
+msgstr "Շաբաթական ժամեր"
+
+#: assets/src/admin/screens/Schedules.js:13
+msgid "Wednesday"
+msgstr "Չորեքշաբթի"
+
+#: assets/src/admin/screens/Schedules.js:139
+msgid "Copy Monday's hours to Tuesday–Friday"
+msgstr "Պատճենել երկուշաբթիի ժամերը երեքշաբթիից ուրբաթ"
+
+#: assets/src/admin/screens/Schedules.js:14
+msgid "Thursday"
+msgstr "Հինգշաբթի"
+
+#: assets/src/admin/screens/Schedules.js:141
+msgid "A closing time earlier than the opening time runs past midnight (e.g. 20:00–02:00)."
+msgstr "Բացման ժամից ավելի վաղ փակման ժամը նշանակում է, որ աշխատանքը շարունակվում է կեսգիշերից հետո (օր.՝ 20:00–02:00)։"
+
+#: assets/src/admin/screens/Schedules.js:143
+msgid "Holidays & closures"
+msgstr "Տոներ և փակ օրեր"
+
+#: assets/src/admin/screens/Schedules.js:146
+msgid "First closed day"
+msgstr "Առաջին փակ օրը"
+
+#: assets/src/admin/screens/Schedules.js:148
+msgid "Last closed day"
+msgstr "Վերջին փակ օրը"
+
+#: assets/src/admin/screens/Schedules.js:149
+msgid "Label (optional)"
+msgstr "Պիտակ (ըստ ցանկության)"
+
+#: assets/src/admin/screens/Schedules.js:149
+msgid "Label"
+msgstr "Պիտակ"
+
+#: assets/src/admin/screens/Schedules.js:15
+msgid "Friday"
+msgstr "Ուրբաթ"
+
+#: assets/src/admin/screens/Schedules.js:150
+msgid "Remove closure"
+msgstr "Հեռացնել փակ օրը"
+
+#: assets/src/admin/screens/Schedules.js:155
+msgid "Add closure"
+msgstr "Ավելացնել փակ օր"
+
+#: assets/src/admin/screens/Schedules.js:158
+msgid "Special opening hours"
+msgstr "Աշխատանքային հատուկ ժամեր"
+
+#: assets/src/admin/screens/Schedules.js:16
+msgid "Saturday"
+msgstr "Շաբաթ"
+
+#: assets/src/admin/screens/Schedules.js:161
+msgid "Date"
+msgstr "Ամսաթիվ"
+
+#: assets/src/admin/screens/Schedules.js:163
+msgid "Remove special hours"
+msgstr "Հեռացնել հատուկ ժամերը"
+
+#: assets/src/admin/screens/Schedules.js:168
+msgid "Add special hours for a date"
+msgstr "Ավելացնել հատուկ ժամեր որոշակի ամսաթվի համար"
+
+#: assets/src/admin/screens/Schedules.js:17
+msgid "Sunday"
+msgstr "Կիրակի"
+
+#: assets/src/admin/screens/Schedules.js:171
+msgid "Active period (optional)"
+msgstr "Գործողության ժամանակահատված (ըստ ցանկության)"
+
+#: assets/src/admin/screens/Schedules.js:173
+msgid "Starts"
+msgstr "Սկսվում է"
+
+#: assets/src/admin/screens/Schedules.js:175
+msgid "Ends"
+msgstr "Ավարտվում է"
+
+#: assets/src/admin/screens/Schedules.js:177
+msgid "Outside this period the schedule counts as closed. Leave empty to run indefinitely."
+msgstr "Այս ժամանակահատվածից դուրս ժամանակացույցը համարվում է փակ։ Թողեք դատարկ՝ անժամկետ գործելու համար։"
+
+#: assets/src/admin/screens/Schedules.js:185 assets/src/admin/screens/Schedules.js:271
+msgid "Open now"
+msgstr "Հիմա բաց է"
+
+#: assets/src/admin/screens/Schedules.js:185 assets/src/admin/screens/Schedules.js:271
+msgid "Closed now"
+msgstr "Հիմա փակ է"
+
+#. translators: %s: date/time
+#: assets/src/admin/screens/Schedules.js:192
+#, php-format
+msgid "Closes %s"
+msgstr "Փակվում է %s"
+
+#. translators: %s: date/time
+#: assets/src/admin/screens/Schedules.js:192
+#, php-format
+msgid "Opens %s"
+msgstr "Բացվում է %s"
+
+#: assets/src/admin/screens/Schedules.js:195
+msgid "Next 7 days"
+msgstr "Հաջորդ 7 օրը"
+
+#: assets/src/admin/screens/Schedules.js:236
+msgid "Business hours, holidays and special opening times. Use a schedule to hide a widget after hours, or to swap actions, e.g. show WhatsApp instead of the phone when you're closed."
+msgstr "Աշխատանքային ժամեր, տոներ և հատուկ ժամեր։ Օգտագործեք ժամանակացույց՝ աշխատանքային ժամերից հետո վիջեթը թաքցնելու կամ գործողությունները փոխելու համար, օր.՝ փակ ժամերին հեռախոսի փոխարեն ցույց տալ WhatsApp-ը։"
+
+#: assets/src/admin/screens/Schedules.js:251 assets/src/admin/screens/WidgetEditor.js:778
+msgid "No schedules yet"
+msgstr "Ժամանակացույցեր դեռ չկան"
+
+#: assets/src/admin/screens/Schedules.js:251
+msgid "Create your business hours"
+msgstr "Ստեղծեք ձեր աշխատանքային ժամերը"
+
+#: assets/src/admin/screens/Schedules.js:252
+msgid "Times follow your site's timezone by default, and pages stay correct even when they are cached."
+msgstr "Ժամերը լռելյայն հաշվվում են ձեր կայքի ժամային գոտով, և էջերը ճիշտ են աշխատում նույնիսկ քեշավորված լինելիս։"
+
+#: assets/src/admin/screens/Schedules.js:26
+msgid "Closed"
+msgstr "Փակ է"
+
+#: assets/src/admin/screens/Schedules.js:267
+msgid "Mon"
+msgstr "Երկ"
+
+#. translators: %d: number of widgets
+#: assets/src/admin/screens/Schedules.js:274
+#, php-format
+msgid "Used by %d widget"
+msgid_plural "Used by %d widgets"
+msgstr[0] "Օգտագործվում է %d վիջեթում"
+msgstr[1] "Օգտագործվում է %d վիջեթում"
+
+#: assets/src/admin/screens/Schedules.js:281
+msgid "Schedule duplicated."
+msgstr "Ժամանակացույցը կրկնօրինակվեց։"
+
+#. translators: %s: widget names
+#: assets/src/admin/screens/Schedules.js:296
+#, php-format
+msgid "These widgets will stop following a schedule and show at all times: %s."
+msgstr "Այս վիջեթներն այլևս չեն հետևի ժամանակացույցին և կցուցադրվեն միշտ՝ %s։"
+
+#: assets/src/admin/screens/Schedules.js:297
+msgid "Delete schedule"
+msgstr "Ջնջել ժամանակացույցը"
+
+#: assets/src/admin/screens/Schedules.js:306
+msgid "Schedule deleted."
+msgstr "Ժամանակացույցը ջնջվեց։"
+
+#: assets/src/admin/screens/Schedules.js:34
+msgid "Opens"
+msgstr "Բացվում է"
+
+#: assets/src/admin/screens/Schedules.js:36
+msgid "Closes"
+msgstr "Փակվում է"
+
+#: assets/src/admin/screens/Schedules.js:37
+msgid "Remove these hours"
+msgstr "Հեռացնել այս ժամերը"
+
+#: assets/src/admin/screens/Schedules.js:43
+msgid "Add hours"
+msgstr "Ավելացնել ժամեր"
+
+#: assets/src/admin/screens/Schedules.js:43
+msgid "Open this day"
+msgstr "Բաց է այս օրը"
+
+#: assets/src/admin/screens/Schedules.js:51
+msgid "Business hours"
+msgstr "Աշխատանքային ժամեր"
+
+#: assets/src/admin/screens/Schedules.js:81
+msgid "Schedule saved."
+msgstr "Ժամանակացույցը պահպանվեց։"
+
+#: assets/src/admin/screens/Schedules.js:81
+msgid "Schedule created."
+msgstr "Ժամանակացույցը ստեղծվեց։"
+
+#: assets/src/admin/screens/Schedules.js:94
+msgid "Edit schedule"
+msgstr "Խմբագրել ժամանակացույցը"
+
+#: assets/src/admin/screens/Schedules.js:94 assets/src/admin/screens/Schedules.js:239 assets/src/admin/screens/WidgetEditor.js:791
+msgid "New schedule"
+msgstr "Նոր ժամանակացույց"
+
+#: assets/src/admin/screens/Settings.js:105
+msgid "Settings sections"
+msgstr "Կարգավորումների բաժիններ"
+
+#: assets/src/admin/screens/Settings.js:110
+msgid "Remove all data when the plugin is deleted"
+msgstr "Հեռացնել բոլոր տվյալները պլագինը ջնջելիս"
+
+#: assets/src/admin/screens/Settings.js:111
+msgid "When enabled, deleting the plugin from the Plugins screen permanently removes all widgets, actions, schedules, presets, statistics and settings. Deactivating never removes data."
+msgstr "Միացված լինելու դեպքում «Պլագիններ» էկրանից պլագինը ջնջելիս ընդմիշտ հեռացվում են բոլոր վիջեթները, գործողությունները, ժամանակացույցերը, նախադրվածքները, վիճակագրությունը և կարգավորումները։ Անջատելը երբեք տվյալներ չի հեռացնում։"
+
+#: assets/src/admin/screens/Settings.js:120
+msgid "Record clicks"
+msgstr "Գրանցել սեղմումները"
+
+#: assets/src/admin/screens/Settings.js:121
+msgid "Counts clicks on your contact actions and stores them on this site. No cookies, IP addresses or personal data are stored."
+msgstr "Հաշվում է ձեր կապի գործողությունների սեղմումները և պահում դրանք այս կայքում։ Cookie-ներ, IP հասցեներ կամ անձնական տվյալներ չեն պահվում։"
+
+#: assets/src/admin/screens/Settings.js:129
+msgid "Don't count my own clicks"
+msgstr "Չհաշվել իմ սեփական սեղմումները"
+
+#: assets/src/admin/screens/Settings.js:130
+msgid "Clicks by logged-in users who can manage Bigloop Contact are ignored."
+msgstr "Bigloop Contact-ը կառավարելու իրավունք ունեցող մուտք գործած օգտատերերի սեղմումները անտեսվում են։"
+
+#: assets/src/admin/screens/Settings.js:135
+msgid "Keep detailed click records for"
+msgstr "Պահել սեղմումների մանրամասն գրառումները"
+
+#: assets/src/admin/screens/Settings.js:136
+msgid "Daily totals are kept indefinitely. Detailed records (used for the top pages list) are deleted after this many days."
+msgstr "Օրական ընդհանուր թվերը պահվում են անժամկետ։ Մանրամասն գրառումները (օգտագործվում են լավագույն էջերի ցանկի համար) ջնջվում են այսքան օր անց։"
+
+#: assets/src/admin/screens/Settings.js:137
+msgid "days"
+msgstr "օր"
+
+#: assets/src/admin/screens/Settings.js:147
+msgid "Send click events to Google Analytics"
+msgstr "Ուղարկել սեղմումների իրադարձությունները Google Analytics"
+
+#: assets/src/admin/screens/Settings.js:148
+msgid "Off by default. When you turn this on and your site already uses Google Analytics 4 or Google Tag Manager, each click is also sent to your own Google Analytics property as an event. This plugin never loads Google scripts itself."
+msgstr "Լռելյայն անջատված է։ Եթե այն միացնեք, և ձեր կայքն արդեն օգտագործում է Google Analytics 4 կամ Google Tag Manager, յուրաքանչյուր սեղմում որպես իրադարձություն կուղարկվի նաև ձեր Google Analytics հատկությանը։ Այս պլագինը երբեք ինքնուրույն չի բեռնում Google-ի սկրիպտներ։"
+
+#: assets/src/admin/screens/Settings.js:154
+msgid "Event name"
+msgstr "Իրադարձության անուն"
+
+#: assets/src/admin/screens/Settings.js:155
+msgid "Parameters sent with the event: widget_id, action_id, action_type and link_text."
+msgstr "Իրադարձության հետ ուղարկվող պարամետրեր՝ widget_id, action_id, action_type և link_text։"
+
+#: assets/src/admin/screens/Settings.js:167
+msgid "Enable country targeting"
+msgstr "Միացնել ըստ երկրի թիրախավորումը"
+
+#: assets/src/admin/screens/Settings.js:168
+msgid "Lets display rules show or hide widgets by the visitor's country. The country is read from a header your host or CDN already adds (such as Cloudflare's). No external service is contacted and nothing is stored about visitors."
+msgstr "Թույլ է տալիս ցուցադրման կանոններին ցույց տալ կամ թաքցնել վիջեթները՝ ըստ այցելուի երկրի։ Երկիրը կարդացվում է վերնագրից, որն արդեն ավելացնում է ձեր հոսթինգը կամ CDN-ը (օրինակ՝ Cloudflare-ը)։ Արտաքին ծառայությունների դիմում չի կատարվում, և այցելուների մասին ոչինչ չի պահվում։"
+
+#: assets/src/admin/screens/Settings.js:176
+msgid "Country source"
+msgstr "Երկրի աղբյուրը"
+
+#: assets/src/admin/screens/Settings.js:181
+msgid "Automatic (Cloudflare, then server header)"
+msgstr "Ավտոմատ (Cloudflare, ապա սերվերի վերնագիր)"
+
+#: assets/src/admin/screens/Settings.js:182
+msgid "Cloudflare (CF-IPCountry)"
+msgstr "Cloudflare (CF-IPCountry)"
+
+#: assets/src/admin/screens/Settings.js:183
+msgid "Server variable set by my host"
+msgstr "Իմ հոսթինգի կողմից սահմանված սերվերի փոփոխական"
+
+#: assets/src/admin/screens/Settings.js:188
+msgid "Server variable name"
+msgstr "Սերվերի փոփոխականի անուն"
+
+#: assets/src/admin/screens/Settings.js:189
+msgid "For example GEOIP_COUNTRY_CODE or HTTP_X_COUNTRY_CODE. The name must contain GEO or COUNTRY."
+msgstr "Օրինակ՝ GEOIP_COUNTRY_CODE կամ HTTP_X_COUNTRY_CODE։ Անունը պետք է պարունակի GEO կամ COUNTRY։"
+
+#: assets/src/admin/screens/Settings.js:195
+msgid "Visitors whose country can't be determined never match \"is one of\" rules and are never excluded by \"is not one of\" rules."
+msgstr "Այն այցելուները, որոնց երկիրը հնարավոր չէ որոշել, երբեք չեն համապատասխանում \"մեկն է հետևյալներից\" կանոններին և երբեք չեն բացառվում \"հետևյալներից ոչ մեկը չէ\" կանոններով։"
+
+#: assets/src/admin/screens/Settings.js:202
+msgid "Allow Editors to manage contact widgets"
+msgstr "Թույլ տալ խմբագիրներին կառավարել կոնտակտային վիջեթները"
+
+#: assets/src/admin/screens/Settings.js:203
+msgid "Administrators always have access. When enabled, users with the Editor role can also manage widgets, settings and analytics."
+msgstr "Ադմինիստրատորները միշտ մուտք ունեն։ Միացված լինելու դեպքում «Խմբագիր» դերով օգտատերերը նույնպես կարող են կառավարել վիջեթները, կարգավորումները և վերլուծությունը։"
+
+#: assets/src/admin/screens/Settings.js:216
+msgid "Save settings"
+msgstr "Պահպանել կարգավորումները"
+
+#: assets/src/admin/screens/Settings.js:218
+msgid "You have unsaved changes."
+msgstr "Դուք ունեք չպահպանված փոփոխություններ։"
+
+#: assets/src/admin/screens/Settings.js:218
+msgid "All changes saved."
+msgstr "Բոլոր փոփոխությունները պահպանված են։"
+
+#: assets/src/admin/screens/Settings.js:222
+msgid "Discard"
+msgstr "Չեղարկել փոփոխությունները"
+
+#: assets/src/admin/screens/Settings.js:225 assets/src/admin/screens/WidgetEditor.js:312
+msgid "Save changes"
+msgstr "Պահպանել փոփոխությունները"
+
+#: assets/src/admin/screens/Settings.js:233
+msgid "Delete data on uninstall?"
+msgstr "Ջնջե՞լ տվյալները ապատեղադրելիս"
+
+#: assets/src/admin/screens/Settings.js:234
+msgid "If you later delete the plugin, all widgets, statistics and settings will be permanently removed. This cannot be undone. You can turn this off again at any time before deleting."
+msgstr "Եթե հետագայում ջնջեք պլագինը, բոլոր վիջեթները, վիճակագրությունը և կարգավորումները ընդմիշտ կհեռացվեն։ Սա հնարավոր չէ հետարկել։ Կարող եք ցանկացած պահի անջատել սա՝ մինչև ջնջելը։"
+
+#: assets/src/admin/screens/Settings.js:235
+msgid "Yes, enable"
+msgstr "Այո, միացնել"
+
+#: assets/src/admin/screens/Settings.js:63
+msgid "Settings saved."
+msgstr "Կարգավորումները պահպանվեցին։"
+
+#: assets/src/admin/screens/Settings.js:77
+msgid "Settings could not be loaded."
+msgstr "Չհաջողվեց բեռնել կարգավորումները։"
+
+#: assets/src/admin/screens/Settings.js:85
+msgid "General"
+msgstr "Ընդհանուր"
+
+#: assets/src/admin/screens/Settings.js:87
+msgid "Access"
+msgstr "Մուտք"
+
+#: assets/src/admin/screens/Settings.js:88
+msgid "Privacy & location"
+msgstr "Գաղտնիություն և տեղադրություն"
+
+#: assets/src/admin/screens/Settings.js:93
+msgid "Site-wide options for Bigloop Contact. Widget appearance and display rules are set per widget."
+msgstr "Bigloop Contact-ի ընդհանուր կայքի ընտրանքներ։ Վիջեթների տեսքը և ցուցադրման կանոնները կարգավորվում են յուրաքանչյուր վիջեթում առանձին։"
+
+#: assets/src/admin/screens/WidgetEditor.js:1009
+msgid "Menu layout"
+msgstr "Ընտրացանկի դասավորություն"
+
+#: assets/src/admin/screens/WidgetEditor.js:1028
+msgid "Menu animation: the Sunflower and Full screen layouts have their own opening and closing animation."
+msgstr "Ընտրացանկի անիմացիա․ Արևածաղիկ և Ամբողջ էկրան դասավորություններն ունեն բացման և փակման իրենց սեփական անիմացիան։"
+
+#: assets/src/admin/screens/WidgetEditor.js:1039
+msgid "Menu animation"
+msgstr "Ընտրացանկի անիմացիա"
+
+#: assets/src/admin/screens/WidgetEditor.js:1040
+msgid "How the options appear when the menu opens and leave when it closes."
+msgstr "Ինչպես են տարբերակները հայտնվում ընտրացանկը բացելիս և անհետանում փակելիս։"
+
+#: assets/src/admin/screens/WidgetEditor.js:189
+msgid "Widget saved."
+msgstr "Վիջեթը պահպանվեց։"
+
+#: assets/src/admin/screens/WidgetEditor.js:189
+msgid "Widget created."
+msgstr "Վիջեթը ստեղծվեց։"
+
+#: assets/src/admin/screens/WidgetEditor.js:211
+msgid "The widget could not be loaded."
+msgstr "Չհաջողվեց բեռնել վիջեթը։"
+
+#: assets/src/admin/screens/WidgetEditor.js:241
+msgid "has errors"
+msgstr "ունի սխալներ"
+
+#: assets/src/admin/screens/WidgetEditor.js:246
+msgid "Layout"
+msgstr "Դասավորություն"
+
+#: assets/src/admin/screens/WidgetEditor.js:247
+msgid "Colors"
+msgstr "Գույներ"
+
+#: assets/src/admin/screens/WidgetEditor.js:248
+msgid "Typography"
+msgstr "Տառատեսակ"
+
+#: assets/src/admin/screens/WidgetEditor.js:250
+msgid "Effects"
+msgstr "Էֆեկտներ"
+
+#: assets/src/admin/screens/WidgetEditor.js:251
+msgid "Position"
+msgstr "Դիրք"
+
+#: assets/src/admin/screens/WidgetEditor.js:252
+msgid "Scheduling"
+msgstr "Ժամանակացույց"
+
+#: assets/src/admin/screens/WidgetEditor.js:253
+msgid "Visibility"
+msgstr "Տեսանելիություն"
+
+#: assets/src/admin/screens/WidgetEditor.js:254
+msgid "Advanced"
+msgstr "Լրացուցիչ"
+
+#. translators: %s: device name
+#: assets/src/admin/screens/WidgetEditor.js:277
+#, php-format
+msgid "Editing %s sizes. Fields left empty use the larger screen's value. Switch devices in the preview."
+msgstr "Խմբագրվում են %s-ի չափերը։ Դատարկ դաշտերն օգտագործում են ավելի մեծ էկրանի արժեքը։ Սարքը փոխեք նախադիտման մեջ։"
+
+#: assets/src/admin/screens/WidgetEditor.js:291
+msgid "All widgets"
+msgstr "Բոլոր վիջեթները"
+
+#: assets/src/admin/screens/WidgetEditor.js:294
+msgid "Untitled widget"
+msgstr "Անանուն վիջեթ"
+
+#: assets/src/admin/screens/WidgetEditor.js:295
+msgid "Live"
+msgstr "Ակտիվ"
+
+#: assets/src/admin/screens/WidgetEditor.js:300
+msgid "Presets"
+msgstr "Նախադրվածքներ"
+
+#: assets/src/admin/screens/WidgetEditor.js:302
+msgid "Save first to preview on your site"
+msgstr "Նախ պահպանեք՝ ձեր կայքում նախադիտելու համար"
+
+#: assets/src/admin/screens/WidgetEditor.js:303
+msgid "View on site"
+msgstr "Դիտել կայքում"
+
+#: assets/src/admin/screens/WidgetEditor.js:318
+msgid "Please fix the highlighted fields before saving."
+msgstr "Պահպանելուց առաջ ուղղեք նշված դաշտերը։"
+
+#: assets/src/admin/screens/WidgetEditor.js:329
+msgid "Widget settings"
+msgstr "Վիջեթի կարգավորումներ"
+
+#: assets/src/admin/screens/WidgetEditor.js:334
+msgid "Widget name"
+msgstr "Վիջեթի անվանում"
+
+#: assets/src/admin/screens/WidgetEditor.js:334
+msgid "For your reference in the dashboard."
+msgstr "Վահանակում կողմնորոշվելու համար։"
+
+#: assets/src/admin/screens/WidgetEditor.js:334
+msgid "e.g. Main contact menu"
+msgstr "օր.՝ Կապի հիմնական ընտրացանկ"
+
+#: assets/src/admin/screens/WidgetEditor.js:336
+msgid "Widget type"
+msgstr "Վիջեթի տեսակ"
+
+#: assets/src/admin/screens/WidgetEditor.js:342
+msgid "One floating button for one action, e.g. \"Call us\"."
+msgstr "Մեկ լողացող կոճակ մեկ գործողության համար, օր.՝ \"Զանգահարեք մեզ\"։"
+
+#: assets/src/admin/screens/WidgetEditor.js:343
+msgid "A floating button that opens several contact options."
+msgstr "Լողացող կոճակ, որը բացում է կապի մի քանի տարբերակ։"
+
+#: assets/src/admin/screens/WidgetEditor.js:344
+msgid "A sticky bar across the top or bottom, ideal on mobile."
+msgstr "Ամրացված վահանակ վերևում կամ ներքևում, իդեալական է բջջայինի համար։"
+
+#: assets/src/admin/screens/WidgetEditor.js:350
+msgid "Button text"
+msgstr "Կոճակի տեքստ"
+
+#: assets/src/admin/screens/WidgetEditor.js:350
+msgid "Button text (optional)"
+msgstr "Կոճակի տեքստ (ըստ ցանկության)"
+
+#: assets/src/admin/screens/WidgetEditor.js:351
+msgid "Read by screen readers, and shown when \"Show text\" is on. Defaults to \"Contact us\"."
+msgstr "Կարդացվում է էկրանի ընթերցիչներով և ցուցադրվում է, երբ \"Ցույց տալ տեքստը\" միացված է։ Լռելյայն՝ \"Կապվեք մեզ հետ\"։"
+
+#: assets/src/admin/screens/WidgetEditor.js:351
+msgid "Defaults to the action's label."
+msgstr "Լռելյայն՝ գործողության պիտակը։"
+
+#: assets/src/admin/screens/WidgetEditor.js:360
+msgid "List name for screen readers"
+msgstr "Ցանկի անվանում էկրանի ընթերցիչների համար"
+
+#: assets/src/admin/screens/WidgetEditor.js:360
+msgid "Defaults to \"Contact options\"."
+msgstr "Լռելյայն՝ \"Կապի տարբերակներ\"։"
+
+#: assets/src/admin/screens/WidgetEditor.js:369
+msgid "A single button opens one action."
+msgstr "Մեկ կոճակը բացում է մեկ գործողություն։"
+
+#: assets/src/admin/screens/WidgetEditor.js:370
+msgid "Add the contact options to show, in order. Visitors see the first one closest to the button."
+msgstr "Ավելացրեք ցուցադրվող կապի տարբերակները՝ ըստ հերթականության։ Այցելուները առաջինը տեսնում են կոճակին ամենամոտը։"
+
+#: assets/src/admin/screens/WidgetEditor.js:374
+msgid "No actions in this widget yet"
+msgstr "Այս վիջեթում դեռ գործողություններ չկան"
+
+#: assets/src/admin/screens/WidgetEditor.js:376
+msgid "Choose from your action library below, or create a new one."
+msgstr "Ընտրեք ստորև գտնվող ձեր գործողությունների գրադարանից կամ ստեղծեք նորը։"
+
+#: assets/src/admin/screens/WidgetEditor.js:377
+msgid "Create your first action, such as a phone number or WhatsApp chat."
+msgstr "Ստեղծեք ձեր առաջին գործողությունը, օրինակ՝ հեռախոսահամար կամ WhatsApp զրույց։"
+
+#: assets/src/admin/screens/WidgetEditor.js:388
+msgid "Missing action"
+msgstr "Գործողությունը բացակայում է"
+
+#: assets/src/admin/screens/WidgetEditor.js:390
+msgid "Disabled: hidden from visitors"
+msgstr "Անջատված է՝ թաքցված այցելուներից"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/WidgetEditor.js:398
+#, php-format
+msgid "Label for %s in this widget"
+msgstr "%s-ի պիտակը այս վիջեթում"
+
+#: assets/src/admin/screens/WidgetEditor.js:403 assets/src/admin/screens/Widgets.js:279
+msgid "Move up"
+msgstr "Տեղափոխել վեր"
+
+#: assets/src/admin/screens/WidgetEditor.js:404 assets/src/admin/screens/Widgets.js:282
+msgid "Move down"
+msgstr "Տեղափոխել վար"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/WidgetEditor.js:405
+#, php-format
+msgid "Remove %s from this widget"
+msgstr "Հեռացնել %s-ը այս վիջեթից"
+
+#: assets/src/admin/screens/WidgetEditor.js:416
+msgid "Add an action from your library"
+msgstr "Ավելացնել գործողություն ձեր գրադարանից"
+
+#: assets/src/admin/screens/WidgetEditor.js:427
+msgid "Add from library…"
+msgstr "Ավելացնել գրադարանից…"
+
+#: assets/src/admin/screens/WidgetEditor.js:431 assets/src/block/index.js:33
+msgid "disabled"
+msgstr "անջատված"
+
+#: assets/src/admin/screens/WidgetEditor.js:438
+msgid "Create new action"
+msgstr "Ստեղծել նոր գործողություն"
+
+#: assets/src/admin/screens/WidgetEditor.js:451
+msgid "Shape"
+msgstr "Ձև"
+
+#: assets/src/admin/screens/WidgetEditor.js:452
+msgid "Corner radius"
+msgstr "Անկյունների շառավիղ"
+
+#: assets/src/admin/screens/WidgetEditor.js:454
+msgid "Button size"
+msgstr "Կոճակի չափը"
+
+#: assets/src/admin/screens/WidgetEditor.js:455
+msgid "Space between options"
+msgstr "Տարբերակների միջև հեռավորությունը"
+
+#: assets/src/admin/screens/WidgetEditor.js:457
+msgid "Size presets"
+msgstr "Չափերի նախադրվածքներ"
+
+#: assets/src/admin/screens/WidgetEditor.js:467
+msgid "Show text next to the icon"
+msgstr "Ցույց տալ տեքստը պատկերակի կողքին"
+
+#: assets/src/admin/screens/WidgetEditor.js:473
+msgid "Option labels in the open menu"
+msgstr "Տարբերակների պիտակները բաց ընտրացանկում"
+
+#: assets/src/admin/screens/WidgetEditor.js:477
+msgid "Show labels"
+msgstr "Ցույց տալ պիտակները"
+
+#: assets/src/admin/screens/WidgetEditor.js:478
+msgid "Icons only (tooltip on hover)"
+msgstr "Միայն պատկերակներ (հուշում՝ մկնիկը վրան պահելիս)"
+
+#: assets/src/admin/screens/WidgetEditor.js:487
+msgid "Placement"
+msgstr "Տեղադրություն"
+
+#: assets/src/admin/screens/WidgetEditor.js:487
+msgid "Bottom"
+msgstr "Ներքևում"
+
+#: assets/src/admin/screens/WidgetEditor.js:487
+msgid "Top"
+msgstr "Վերևում"
+
+#: assets/src/admin/screens/WidgetEditor.js:488
+msgid "Width"
+msgstr "Լայնություն"
+
+#: assets/src/admin/screens/WidgetEditor.js:488
+msgid "Full width"
+msgstr "Ամբողջ լայնությամբ"
+
+#: assets/src/admin/screens/WidgetEditor.js:488
+msgid "Floating pill"
+msgstr "Լողացող պղպջակ"
+
+#: assets/src/admin/screens/WidgetEditor.js:491
+msgid "Item layout"
+msgstr "Տարրերի դասավորություն"
+
+#: assets/src/admin/screens/WidgetEditor.js:495
+msgid "Icon above text"
+msgstr "Պատկերակը տեքստի վերևում"
+
+#: assets/src/admin/screens/WidgetEditor.js:496
+msgid "Icon beside text"
+msgstr "Պատկերակը տեքստի կողքին"
+
+#: assets/src/admin/screens/WidgetEditor.js:497
+msgid "Icons only"
+msgstr "Միայն պատկերակներ"
+
+#: assets/src/admin/screens/WidgetEditor.js:498
+msgid "Text only"
+msgstr "Միայն տեքստ"
+
+#: assets/src/admin/screens/WidgetEditor.js:503
+msgid "Bar height on mobile"
+msgstr "Վահանակի բարձրությունը բջջայինում"
+
+#: assets/src/admin/screens/WidgetEditor.js:503
+msgid "Empty uses the desktop height."
+msgstr "Դատարկ լինելու դեպքում օգտագործվում է համակարգչի բարձրությունը։"
+
+#: assets/src/admin/screens/WidgetEditor.js:505
+msgid "Bar height"
+msgstr "Վահանակի բարձրություն"
+
+#: assets/src/admin/screens/WidgetEditor.js:507
+msgid "Vertical padding"
+msgstr "Ուղղահայաց ներքին լուսանցք"
+
+#: assets/src/admin/screens/WidgetEditor.js:509
+msgid "Equal-width actions"
+msgstr "Հավասար լայնությամբ գործողություններ"
+
+#: assets/src/admin/screens/WidgetEditor.js:509
+msgid "Off: each action is only as wide as its content."
+msgstr "Անջատված՝ յուրաքանչյուր գործողություն այնքան լայն է, որքան դրա բովանդակությունը։"
+
+#: assets/src/admin/screens/WidgetEditor.js:510
+msgid "Dividers between actions"
+msgstr "Բաժանիչներ գործողությունների միջև"
+
+#: assets/src/admin/screens/WidgetEditor.js:511 assets/src/admin/screens/WidgetEditor.js:696
+msgid "Shadow"
+msgstr "Ստվեր"
+
+#: assets/src/admin/screens/WidgetEditor.js:512
+msgid "Keep page content clear of the bar"
+msgstr "Էջի բովանդակությունը պահել վահանակից ազատ"
+
+#: assets/src/admin/screens/WidgetEditor.js:512
+msgid "Adds space at the edge of the page so the bar never covers your footer or header."
+msgstr "Էջի եզրին տարածություն է ավելացնում, որպեսզի վահանակը երբեք չծածկի ձեր էջատակը կամ վերնագիրը։"
+
+#: assets/src/admin/screens/WidgetEditor.js:523
+msgid "Button style"
+msgstr "Կոճակի ոճ"
+
+#: assets/src/admin/screens/WidgetEditor.js:527
+msgid "Solid"
+msgstr "Միագույն"
+
+#: assets/src/admin/screens/WidgetEditor.js:528
+msgid "Gradient"
+msgstr "Գրադիենտ"
+
+#: assets/src/admin/screens/WidgetEditor.js:529
+msgid "Outline"
+msgstr "Եզրագիծ"
+
+#: assets/src/admin/screens/WidgetEditor.js:530
+msgid "Minimal"
+msgstr "Մինիմալ"
+
+#: assets/src/admin/screens/WidgetEditor.js:531
+msgid "Transparent"
+msgstr "Թափանցիկ"
+
+#: assets/src/admin/screens/WidgetEditor.js:535
+msgid "Button colour"
+msgstr "Կոճակի գույն"
+
+#: assets/src/admin/screens/WidgetEditor.js:535
+msgid "Accent colour"
+msgstr "Շեշտադրման գույն"
+
+#: assets/src/admin/screens/WidgetEditor.js:535
+msgid "Empty uses the action's colour."
+msgstr "Դատարկ լինելու դեպքում օգտագործվում է գործողության գույնը։"
+
+#: assets/src/admin/screens/WidgetEditor.js:540
+msgid "Gradient end colour"
+msgstr "Գրադիենտի վերջնական գույն"
+
+#: assets/src/admin/screens/WidgetEditor.js:541
+msgid "Gradient angle"
+msgstr "Գրադիենտի անկյուն"
+
+#: assets/src/admin/screens/WidgetEditor.js:544
+msgid "Hover & pressed"
+msgstr "Մկնիկը վրան պահելիս և սեղմելիս"
+
+#: assets/src/admin/screens/WidgetEditor.js:546
+msgid "Hover background"
+msgstr "Ֆոնը մկնիկը վրան պահելիս"
+
+#: assets/src/admin/screens/WidgetEditor.js:546
+msgid "Empty keeps the normal colour."
+msgstr "Դատարկ լինելու դեպքում պահպանվում է սովորական գույնը։"
+
+#: assets/src/admin/screens/WidgetEditor.js:547
+msgid "Hover icon & text"
+msgstr "Պատկերակ և տեքստ մկնիկը վրան պահելիս"
+
+#: assets/src/admin/screens/WidgetEditor.js:549
+msgid "Pressed background"
+msgstr "Ֆոնը սեղմելիս"
+
+#: assets/src/admin/screens/WidgetEditor.js:549
+msgid "Empty uses the hover colour."
+msgstr "Դատարկ լինելու դեպքում օգտագործվում է մկնիկը վրան պահելու գույնը։"
+
+#: assets/src/admin/screens/WidgetEditor.js:550
+msgid "Border"
+msgstr "Եզրագիծ"
+
+#: assets/src/admin/screens/WidgetEditor.js:552
+msgid "Border width"
+msgstr "Եզրագծի հաստություն"
+
+#: assets/src/admin/screens/WidgetEditor.js:553
+msgid "Border colour"
+msgstr "Եզրագծի գույն"
+
+#: assets/src/admin/screens/WidgetEditor.js:557
+msgid "Menu option labels"
+msgstr "Ընտրացանկի տարբերակների պիտակներ"
+
+#: assets/src/admin/screens/WidgetEditor.js:559
+msgid "Label background"
+msgstr "Պիտակի ֆոն"
+
+#: assets/src/admin/screens/WidgetEditor.js:56
+msgid "Stack"
+msgstr "Շարված"
+
+#: assets/src/admin/screens/WidgetEditor.js:56
+msgid "Options stack next to the button."
+msgstr "Տարբերակները շարվում են կոճակի կողքին։"
+
+#: assets/src/admin/screens/WidgetEditor.js:560
+msgid "Label text"
+msgstr "Պիտակի տեքստ"
+
+#: assets/src/admin/screens/WidgetEditor.js:564
+msgid "Tooltips"
+msgstr "Հուշումներ"
+
+#: assets/src/admin/screens/WidgetEditor.js:566
+msgid "Tooltip background"
+msgstr "Հուշման ֆոն"
+
+#: assets/src/admin/screens/WidgetEditor.js:567
+msgid "Tooltip text"
+msgstr "Հուշման տեքստ"
+
+#: assets/src/admin/screens/WidgetEditor.js:569
+msgid "Each action's own icon colour is set in the Actions library."
+msgstr "Յուրաքանչյուր գործողության պատկերակի գույնը սահմանվում է Գործողությունների գրադարանում։"
+
+#: assets/src/admin/screens/WidgetEditor.js:57
+msgid "Sunflower"
+msgstr "Արևածաղիկ"
+
+#: assets/src/admin/screens/WidgetEditor.js:57
+msgid "Options fan out around the button in two arcs."
+msgstr "Տարբերակները բացվում են կոճակի շուրջ երկու աղեղով։"
+
+#: assets/src/admin/screens/WidgetEditor.js:574
+msgid "Use each action's colour as the background"
+msgstr "Օգտագործել յուրաքանչյուր գործողության գույնը որպես ֆոն"
+
+#: assets/src/admin/screens/WidgetEditor.js:577
+msgid "Bar background"
+msgstr "Վահանակի ֆոն"
+
+#: assets/src/admin/screens/WidgetEditor.js:578
+msgid "Bar text colour"
+msgstr "Վահանակի տեքստի գույն"
+
+#: assets/src/admin/screens/WidgetEditor.js:58
+msgid "Full screen"
+msgstr "Ամբողջ էկրան"
+
+#: assets/src/admin/screens/WidgetEditor.js:58
+msgid "A frosted-glass screen with large buttons in the middle."
+msgstr "Փայլատ ապակե էկրան՝ մեջտեղում մեծ կոճակներով։"
+
+#: assets/src/admin/screens/WidgetEditor.js:581
+msgid "Divider colour"
+msgstr "Բաժանիչների գույն"
+
+#: assets/src/admin/screens/WidgetEditor.js:581
+msgid "Empty uses a faint tint of the text colour."
+msgstr "Դատարկ լինելու դեպքում օգտագործվում է տեքստի գույնի թույլ երանգը։"
+
+#: assets/src/admin/screens/WidgetEditor.js:592
+msgid "Font"
+msgstr "Տառատեսակ"
+
+#: assets/src/admin/screens/WidgetEditor.js:596
+msgid "System UI (fast, crisp)"
+msgstr "Համակարգային (արագ և հստակ)"
+
+#: assets/src/admin/screens/WidgetEditor.js:597
+msgid "Same as my theme"
+msgstr "Նույնը, ինչ իմ թեմայում"
+
+#: assets/src/admin/screens/WidgetEditor.js:599
+msgid "Serif"
+msgstr "Serif"
+
+#: assets/src/admin/screens/WidgetEditor.js:600
+msgid "Monospace"
+msgstr "Միալայն"
+
+#: assets/src/admin/screens/WidgetEditor.js:601
+msgid "Custom font name…"
+msgstr "Տառատեսակի հատուկ անուն…"
+
+#: assets/src/admin/screens/WidgetEditor.js:604
+msgid "Font family name"
+msgstr "Տառատեսակի ընտանիքի անուն"
+
+#: assets/src/admin/screens/WidgetEditor.js:604
+msgid "A font your theme already loads, e.g. Inter. No external fonts are loaded by this plugin."
+msgstr "Տառատեսակ, որն արդեն բեռնում է ձեր թեման, օր.՝ Inter։ Այս պլագինը արտաքին տառատեսակներ չի բեռնում։"
+
+#: assets/src/admin/screens/WidgetEditor.js:607
+msgid "Font size"
+msgstr "Տառաչափ"
+
+#: assets/src/admin/screens/WidgetEditor.js:609
+msgid "Font weight"
+msgstr "Տառի հաստություն"
+
+#: assets/src/admin/screens/WidgetEditor.js:613
+msgid "Regular"
+msgstr "Սովորական"
+
+#: assets/src/admin/screens/WidgetEditor.js:614 assets/src/admin/screens/WidgetEditor.js:702
+msgid "Medium"
+msgstr "Միջին"
+
+#: assets/src/admin/screens/WidgetEditor.js:615
+msgid "Semibold"
+msgstr "Կիսաթավ"
+
+#: assets/src/admin/screens/WidgetEditor.js:616
+msgid "Bold"
+msgstr "Թավ"
+
+#: assets/src/admin/screens/WidgetEditor.js:617
+msgid "Extra bold"
+msgstr "Շատ թավ"
+
+#: assets/src/admin/screens/WidgetEditor.js:622
+msgid "Line height"
+msgstr "Տողամիջոց"
+
+#: assets/src/admin/screens/WidgetEditor.js:623
+msgid "Letter spacing"
+msgstr "Տառամիջոց"
+
+#: assets/src/admin/screens/WidgetEditor.js:623
+msgid "In tenths of a pixel, e.g. 5 = 0.5px."
+msgstr "Պիքսելի տասնորդականներով, օր.՝ 5 = 0.5px։"
+
+#: assets/src/admin/screens/WidgetEditor.js:626
+msgid "Text case"
+msgstr "Տառաշար"
+
+#: assets/src/admin/screens/WidgetEditor.js:630
+msgid "As typed"
+msgstr "Ինչպես մուտքագրված է"
+
+#: assets/src/admin/screens/WidgetEditor.js:638
+msgid "Text alignment"
+msgstr "Տեքստի հավասարեցում"
+
+#: assets/src/admin/screens/WidgetEditor.js:643
+msgid "Centre"
+msgstr "Կենտրոն"
+
+#: assets/src/admin/screens/WidgetEditor.js:648
+msgid "Applies to button text, menu labels and contact bar labels. Labels, tooltips and screen-reader text are edited per action and in the Content tab."
+msgstr "Կիրառվում է կոճակի տեքստի, ընտրացանկի պիտակների և կոնտակտային վահանակի պիտակների վրա։ Պիտակները, հուշումները և էկրանի ընթերցիչների տեքստը խմբագրվում են յուրաքանչյուր գործողությունում և Բովանդակություն ներդիրում։"
+
+#: assets/src/admin/screens/WidgetEditor.js:658
+msgid "Button icon"
+msgstr "Կոճակի պատկերակ"
+
+#: assets/src/admin/screens/WidgetEditor.js:660
+msgid "Default (chat bubble)"
+msgstr "Լռելյայն (զրույցի պղպջակ)"
+
+#: assets/src/admin/screens/WidgetEditor.js:660
+msgid "Action's icon"
+msgstr "Գործողության պատկերակ"
+
+#: assets/src/admin/screens/WidgetEditor.js:666
+msgid "Close icon"
+msgstr "Փակելու պատկերակ"
+
+#: assets/src/admin/screens/WidgetEditor.js:676 assets/src/admin/screens/WidgetEditor.js:678
+msgid "Icon size"
+msgstr "Պատկերակի չափ"
+
+#: assets/src/admin/screens/WidgetEditor.js:681
+msgid "Rotate the icon when the menu opens"
+msgstr "Պտտել պատկերակը ընտրացանկը բացելիս"
+
+#: assets/src/admin/screens/WidgetEditor.js:683
+msgid "Each action's icon and colours are chosen in the Actions library."
+msgstr "Յուրաքանչյուր գործողության պատկերակն ու գույները ընտրվում են Գործողությունների գրադարանում։"
+
+#: assets/src/admin/screens/WidgetEditor.js:685
+msgid "Open Actions"
+msgstr "Բացել Գործողությունները"
+
+#: assets/src/admin/screens/WidgetEditor.js:700 assets/src/admin/screens/WidgetEditor.js:714 assets/src/admin/screens/WidgetEditor.js:723 assets/src/admin/screens/WidgetEditor.js:737 assets/src/admin/screens/Widgets.js:251
+msgid "None"
+msgstr "Չկա"
+
+#: assets/src/admin/screens/WidgetEditor.js:701
+msgid "Subtle"
+msgstr "Նուրբ"
+
+#: assets/src/admin/screens/WidgetEditor.js:703
+msgid "Strong"
+msgstr "Ուժեղ"
+
+#: assets/src/admin/screens/WidgetEditor.js:707
+msgid "Hover effect"
+msgstr "Էֆեկտ մկնիկը վրան պահելիս"
+
+#: assets/src/admin/screens/WidgetEditor.js:711
+msgid "Lift"
+msgstr "Բարձրացում"
+
+#: assets/src/admin/screens/WidgetEditor.js:712
+msgid "Grow"
+msgstr "Մեծացում"
+
+#: assets/src/admin/screens/WidgetEditor.js:713
+msgid "Glow"
+msgstr "Փայլ"
+
+#: assets/src/admin/screens/WidgetEditor.js:718
+msgid "Attention effect"
+msgstr "Ուշադրության էֆեկտ"
+
+#: assets/src/admin/screens/WidgetEditor.js:719
+msgid "Repeats gently every few seconds. Use sparingly."
+msgstr "Մեղմորեն կրկնվում է մի քանի վայրկյանը մեկ։ Օգտագործեք չափավոր։"
+
+#: assets/src/admin/screens/WidgetEditor.js:724
+msgid "Pulse"
+msgstr "Զարկ"
+
+#: assets/src/admin/screens/WidgetEditor.js:725 assets/src/admin/screens/WidgetEditor.js:741
+msgid "Bounce"
+msgstr "Ցատկոտում"
+
+#: assets/src/admin/screens/WidgetEditor.js:726
+msgid "Shake"
+msgstr "Թափահարում"
+
+#: assets/src/admin/screens/WidgetEditor.js:733
+msgid "Entrance animation"
+msgstr "Մուտքի անիմացիա"
+
+#: assets/src/admin/screens/WidgetEditor.js:738
+msgid "Fade"
+msgstr "Աստիճանական հայտնում"
+
+#: assets/src/admin/screens/WidgetEditor.js:739
+msgid "Slide up"
+msgstr "Սահում դեպի վեր"
+
+#: assets/src/admin/screens/WidgetEditor.js:740
+msgid "Zoom"
+msgstr "Մոտեցում"
+
+#: assets/src/admin/screens/WidgetEditor.js:744
+msgid "Enable animations"
+msgstr "Միացնել անիմացիաները"
+
+#: assets/src/admin/screens/WidgetEditor.js:744
+msgid "Turn off to remove all motion from this widget. Animations are always off for visitors who ask their device for reduced motion."
+msgstr "Անջատեք՝ այս վիջեթից ամբողջ շարժումը հեռացնելու համար։ Անիմացիաները միշտ անջատված են այն այցելուների համար, ովքեր իրենց սարքում ընտրել են շարժման նվազեցում։"
+
+#: assets/src/admin/screens/WidgetEditor.js:75
+msgid "Circle"
+msgstr "Շրջան"
+
+#: assets/src/admin/screens/WidgetEditor.js:759
+msgid "Custom tablet position"
+msgstr "Պլանշետի հատուկ դիրք"
+
+#: assets/src/admin/screens/WidgetEditor.js:759
+msgid "Off: tablets use the desktop position."
+msgstr "Անջատված՝ պլանշետներն օգտագործում են համակարգչի դիրքը։"
+
+#: assets/src/admin/screens/WidgetEditor.js:76
+msgid "Squircle"
+msgstr "Squircle"
+
+#. translators: %s: device
+#: assets/src/admin/screens/WidgetEditor.js:762
+#, php-format
+msgid "Screen position (%s)"
+msgstr "Դիրքը էկրանին (%s)"
+
+#: assets/src/admin/screens/WidgetEditor.js:763
+msgid "Side offset"
+msgstr "Կողային շեղում"
+
+#: assets/src/admin/screens/WidgetEditor.js:764
+msgid "Vertical offset"
+msgstr "Ուղղահայաց շեղում"
+
+#: assets/src/admin/screens/WidgetEditor.js:77 assets/src/admin/screens/WidgetEditor.js:598
+msgid "Rounded"
+msgstr "Կլորացված"
+
+#: assets/src/admin/screens/WidgetEditor.js:774
+msgid "Follow a schedule"
+msgstr "Հետևել ժամանակացույցին"
+
+#: assets/src/admin/screens/WidgetEditor.js:774
+msgid "Change what this widget shows depending on your business hours. Pages stay correct even when they are cached."
+msgstr "Փոխեք այն, ինչ ցուցադրում է այս վիջեթը՝ կախված ձեր աշխատանքային ժամերից։ Էջերը ճիշտ են աշխատում նույնիսկ քեշավորված լինելիս։"
+
+#: assets/src/admin/screens/WidgetEditor.js:778
+msgid "Create a schedule"
+msgstr "Ստեղծել ժամանակացույց"
+
+#: assets/src/admin/screens/WidgetEditor.js:779
+msgid "Set your opening hours once and reuse them in any widget."
+msgstr "Սահմանեք ձեր աշխատանքային ժամերը մեկ անգամ և օգտագործեք դրանք ցանկացած վիջեթում։"
+
+#: assets/src/admin/screens/WidgetEditor.js:78
+msgid "Square"
+msgstr "Քառակուսի"
+
+#: assets/src/admin/screens/WidgetEditor.js:784
+msgid "Schedule"
+msgstr "Ժամանակացույց"
+
+#: assets/src/admin/screens/WidgetEditor.js:788
+msgid "Choose a schedule…"
+msgstr "Ընտրեք ժամանակացույց…"
+
+#: assets/src/admin/screens/WidgetEditor.js:788
+msgid "open now"
+msgstr "հիմա բաց է"
+
+#: assets/src/admin/screens/WidgetEditor.js:788
+msgid "closed now"
+msgstr "հիմա փակ է"
+
+#: assets/src/admin/screens/WidgetEditor.js:79
+msgid "Pill"
+msgstr "Պղպջակ"
+
+#: assets/src/admin/screens/WidgetEditor.js:80
+msgid "Custom"
+msgstr "Հատուկ"
+
+#: assets/src/admin/screens/WidgetEditor.js:804
+msgid "Outside opening hours"
+msgstr "Աշխատանքային ժամերից դուրս"
+
+#: assets/src/admin/screens/WidgetEditor.js:808
+msgid "Show after-hours actions"
+msgstr "Ցույց տալ ոչ աշխատանքային ժամերի գործողությունները"
+
+#: assets/src/admin/screens/WidgetEditor.js:809
+msgid "Hide the widget"
+msgstr "Թաքցնել վիջեթը"
+
+#: assets/src/admin/screens/WidgetEditor.js:814
+msgid "When each action shows"
+msgstr "Երբ է ցուցադրվում յուրաքանչյուր գործողություն"
+
+#: assets/src/admin/screens/WidgetEditor.js:815
+msgid "Add actions on the Actions tab first."
+msgstr "Նախ ավելացրեք գործողություններ Գործողություններ ներդիրում։"
+
+#. translators: %s: action name
+#: assets/src/admin/screens/WidgetEditor.js:821
+#, php-format
+msgid "When to show %s"
+msgstr "Երբ ցույց տալ %s-ը"
+
+#: assets/src/admin/screens/WidgetEditor.js:822
+msgid "Always"
+msgstr "Միշտ"
+
+#: assets/src/admin/screens/WidgetEditor.js:823
+msgid "Only during opening hours"
+msgstr "Միայն աշխատանքային ժամերին"
+
+#: assets/src/admin/screens/WidgetEditor.js:824
+msgid "Only outside opening hours"
+msgstr "Միայն աշխատանքային ժամերից դուրս"
+
+#: assets/src/admin/screens/WidgetEditor.js:829
+msgid "No action shows during opening hours, so the widget will be hidden then."
+msgstr "Աշխատանքային ժամերին ոչ մի գործողություն չի ցուցադրվում, ուստի այդ ժամանակ վիջեթը կթաքցվի։"
+
+#: assets/src/admin/screens/WidgetEditor.js:830
+msgid "No action shows outside opening hours, so the widget will be hidden then."
+msgstr "Աշխատանքային ժամերից դուրս ոչ մի գործողություն չի ցուցադրվում, ուստի այդ ժամանակ վիջեթը կթաքցվի։"
+
+#: assets/src/admin/screens/WidgetEditor.js:831
+msgid "Example: show \"Call us\" only during opening hours and \"WhatsApp\" only outside them."
+msgstr "Օրինակ՝ ցույց տվեք \"Զանգահարեք մեզ\"-ը միայն աշխատանքային ժամերին, իսկ \"WhatsApp\"-ը՝ միայն դրանցից դուրս։"
+
+#: assets/src/admin/screens/WidgetEditor.js:834
+msgid "The preview always shows every action."
+msgstr "Նախադիտումը միշտ ցույց է տալիս բոլոր գործողությունները։"
+
+#: assets/src/admin/screens/WidgetEditor.js:842
+msgid "Choose the devices that show this widget."
+msgstr "Ընտրեք այն սարքերը, որոնցում ցուցադրվում է այս վիջեթը։"
+
+#: assets/src/admin/screens/WidgetEditor.js:844
+msgid "Screens wider than 1024px"
+msgstr "1024px-ից լայն էկրաններ"
+
+#: assets/src/admin/screens/WidgetEditor.js:845
+msgid "768–1024px"
+msgstr "768–1024px"
+
+#: assets/src/admin/screens/WidgetEditor.js:846
+msgid "Up to 767px"
+msgstr "Մինչև 767px"
+
+#: assets/src/admin/screens/WidgetEditor.js:848
+msgid "This widget is hidden on all devices."
+msgstr "Այս վիջեթը թաքցված է բոլոր սարքերում։"
+
+#. translators: %s: device
+#: assets/src/admin/screens/WidgetEditor.js:849
+#, php-format
+msgid "Hidden on %s, so the preview for this device is empty."
+msgstr "Թաքցված է %s-ում, ուստի այս սարքի նախադիտումը դատարկ է։"
+
+#: assets/src/admin/screens/WidgetEditor.js:851
+msgid "Pages"
+msgstr "Էջեր"
+
+#: assets/src/admin/screens/WidgetEditor.js:854
+msgid "When it appears"
+msgstr "Երբ է հայտնվում"
+
+#: assets/src/admin/screens/WidgetEditor.js:856
+msgid "After scrolling"
+msgstr "Ոլորելուց հետո"
+
+#: assets/src/admin/screens/WidgetEditor.js:857
+msgid "Unit"
+msgstr "Միավոր"
+
+#: assets/src/admin/screens/WidgetEditor.js:857
+msgid "% of page"
+msgstr "էջի %"
+
+#: assets/src/admin/screens/WidgetEditor.js:858
+msgid "After a delay"
+msgstr "Ուշացումով"
+
+#: assets/src/admin/screens/WidgetEditor.js:858
+msgid "sec"
+msgstr "վրկ"
+
+#: assets/src/admin/screens/WidgetEditor.js:860
+msgid "Leave both at 0 to show the widget straight away. Once shown, it stays visible."
+msgstr "Թողեք երկուսն էլ 0՝ վիջեթն անմիջապես ցուցադրելու համար։ Ցուցադրվելուց հետո այն մնում է տեսանելի։"
+
+#: assets/src/admin/screens/WidgetEditor.js:866
+msgid "Stacking order (z-index)"
+msgstr "Շերտերի կարգ (z-index)"
+
+#: assets/src/admin/screens/WidgetEditor.js:866
+msgid "Raise this if another element on your site covers the widget."
+msgstr "Մեծացրեք սա, եթե ձեր կայքի այլ տարր ծածկում է վիջեթը։"
+
+#: assets/src/admin/screens/WidgetEditor.js:867
+msgid "Extra CSS classes"
+msgstr "Լրացուցիչ CSS դասեր"
+
+#: assets/src/admin/screens/WidgetEditor.js:867
+msgid "Space-separated, for your own styling."
+msgstr "Բացատով բաժանված՝ ձեր սեփական ոճերի համար։"
+
+#: assets/src/admin/screens/WidgetEditor.js:870
+msgid "Embed this widget"
+msgstr "Ներդնել այս վիջեթը"
+
+#: assets/src/admin/screens/WidgetEditor.js:872
+msgid "Shows the actions as buttons inside a page. Add display=\"floating\" to show it floating on that page only. In the block editor, use the \"Contact Widget\" block."
+msgstr "Ցուցադրում է գործողությունները որպես կոճակներ էջի ներսում։ Ավելացրեք display=\"floating\"՝ այն միայն այդ էջում լողացող ցուցադրելու համար։ Բլոկների խմբագրիչում օգտագործեք \"Կոնտակտային վիջեթ\" բլոկը։"
+
+#: assets/src/admin/screens/WidgetEditor.js:927
+msgid "Discard unsaved changes?"
+msgstr "Չեղարկե՞լ չպահպանված փոփոխությունները"
+
+#: assets/src/admin/screens/WidgetEditor.js:928
+msgid "Your changes to this widget have not been saved."
+msgstr "Այս վիջեթի փոփոխությունները չեն պահպանվել։"
+
+#: assets/src/admin/screens/WidgetEditor.js:929
+msgid "Discard changes"
+msgstr "Չեղարկել փոփոխությունները"
+
+#: assets/src/admin/screens/WidgetEditor.js:930
+msgid "Keep editing"
+msgstr "Շարունակել խմբագրել"
+
+#: assets/src/admin/screens/WidgetEditor.js:943
+msgid "Switch to a single button?"
+msgstr "Անցնե՞լ մեկ կոճակի"
+
+#: assets/src/admin/screens/WidgetEditor.js:944
+msgid "A single button opens one action. Only the first action in this widget will be kept."
+msgstr "Մեկ կոճակը բացում է մեկ գործողություն։ Այս վիջեթում կպահպանվի միայն առաջին գործողությունը։"
+
+#: assets/src/admin/screens/WidgetEditor.js:945
+msgid "Keep first action"
+msgstr "Պահպանել առաջին գործողությունը"
+
+#. translators: 1: saved choice, 2: free choice
+#: assets/src/admin/screens/WidgetEditor.js:975
+#, php-format
+msgid "This widget is set to %1$s, which needs Bigloop Call Button Pro. Visitors see %2$s until Pro is active."
+msgstr "Այս վիջեթը կարգավորված է որպես %1$s, որի համար անհրաժեշտ է Bigloop Call Button Pro։ Մինչև Pro-ի ակտիվացումը այցելուները տեսնում են %2$s։"
+
+#: assets/src/admin/screens/WidgetEditor.js:982
+msgid "Choices marked Pro come with Bigloop Call Button Pro."
+msgstr "Pro նշումով տարբերակները հասանելի են Bigloop Call Button Pro-ում։"
+
+#: assets/src/admin/screens/Widgets.js:109
+msgid "Widget deleted."
+msgstr "Վիջեթը ջնջվեց։"
+
+#: assets/src/admin/screens/Widgets.js:141
+msgid "Floating buttons, expandable menus and contact bars. There is no limit on how many you create."
+msgstr "Լողացող կոճակներ, բացվող ընտրացանկեր և կոնտակտային վահանակներ։ Դրանց քանակը սահմանափակված չէ։"
+
+#: assets/src/admin/screens/Widgets.js:150
+msgid "Widgets could not be loaded."
+msgstr "Չհաջողվեց բեռնել վիջեթները։"
+
+#: assets/src/admin/screens/Widgets.js:160
+msgid "Search widgets"
+msgstr "Որոնել վիջեթներ"
+
+#: assets/src/admin/screens/Widgets.js:161
+msgid "Search widgets…"
+msgstr "Որոնել վիջեթներ…"
+
+#: assets/src/admin/screens/Widgets.js:17
+msgid "Single button"
+msgstr "Մեկ կոճակ"
+
+#: assets/src/admin/screens/Widgets.js:173
+msgid "Filter by status"
+msgstr "Զտել ըստ կարգավիճակի"
+
+#: assets/src/admin/screens/Widgets.js:175
+msgid "Any status"
+msgstr "Ցանկացած կարգավիճակ"
+
+#: assets/src/admin/screens/Widgets.js:18
+msgid "Expandable menu"
+msgstr "Բացվող ընտրացանկ"
+
+#: assets/src/admin/screens/Widgets.js:181
+msgid "Sort by"
+msgstr "Տեսակավորել ըստ"
+
+#: assets/src/admin/screens/Widgets.js:19
+msgid "Contact bar"
+msgstr "Կոնտակտային վահանակ"
+
+#: assets/src/admin/screens/Widgets.js:190
+msgid "Custom order"
+msgstr "Հատուկ հերթականություն"
+
+#: assets/src/admin/screens/Widgets.js:191
+msgid "Name A–Z"
+msgstr "Անուն Ա–Ֆ"
+
+#: assets/src/admin/screens/Widgets.js:192
+msgid "Newest first"
+msgstr "Նախ նորերը"
+
+#: assets/src/admin/screens/Widgets.js:193
+msgid "Oldest first"
+msgstr "Նախ հները"
+
+#: assets/src/admin/screens/Widgets.js:194
+msgid "Most clicks"
+msgstr "Ամենաշատ սեղմումներ"
+
+#: assets/src/admin/screens/Widgets.js:217
+msgid "Start with a floating call button, a WhatsApp button, a menu of several contact options, or a sticky contact bar for mobile."
+msgstr "Սկսեք լողացող զանգի կոճակից, WhatsApp կոճակից, կապի մի քանի տարբերակով ընտրացանկից կամ բջջայինի համար ամրացված կոնտակտային վահանակից։"
+
+#: assets/src/admin/screens/Widgets.js:228
+msgid "Shows on"
+msgstr "Ցուցադրվում է"
+
+#: assets/src/admin/screens/Widgets.js:230
+msgid "Created"
+msgstr "Ստեղծվել է"
+
+#: assets/src/admin/screens/Widgets.js:231
+msgid "Status"
+msgstr "Կարգավիճակ"
+
+#: assets/src/admin/screens/Widgets.js:232
+msgid "Manage"
+msgstr "Կառավարել"
+
+#: assets/src/admin/screens/Widgets.js:256
+msgid "Opening hours only"
+msgstr "Միայն աշխատանքային ժամերին"
+
+#: assets/src/admin/screens/Widgets.js:256
+msgid "Follows a schedule"
+msgstr "Հետևում է ժամանակացույցին"
+
+#. translators: %s: widget name
+#: assets/src/admin/screens/Widgets.js:280
+#, php-format
+msgid "Move %s up"
+msgstr "Տեղափոխել %s-ը վեր"
+
+#. translators: %s: widget name
+#: assets/src/admin/screens/Widgets.js:283
+#, php-format
+msgid "Move %s down"
+msgstr "Տեղափոխել %s-ը վար"
+
+#: assets/src/admin/screens/Widgets.js:290
+msgid "Preview on site"
+msgstr "Նախադիտել կայքում"
+
+#. translators: %s: widget name
+#: assets/src/admin/screens/Widgets.js:291
+#, php-format
+msgid "Preview %s on your site (opens in a new tab)"
+msgstr "Նախադիտել %s-ը ձեր կայքում (բացվում է նոր ներդիրում)"
+
+#: assets/src/admin/screens/Widgets.js:306
+msgid "No widgets match your filters."
+msgstr "Ձեր զտիչներին համապատասխանող վիջեթներ չկան։"
+
+#: assets/src/admin/screens/Widgets.js:316
+msgid "Pagination"
+msgstr "Էջավորում"
+
+#. translators: 1: current page, 2: total pages, 3: total widgets
+#: assets/src/admin/screens/Widgets.js:318
+#, php-format
+msgid "Page %1$d of %2$d · %3$d widgets"
+msgstr "Էջ %1$d՝ %2$d-ից · %3$d վիջեթ"
+
+#: assets/src/admin/screens/Widgets.js:32
+msgid "Entire site"
+msgstr "Ամբողջ կայքը"
+
+#: assets/src/admin/screens/Widgets.js:322
+msgid "Previous"
+msgstr "Նախորդ"
+
+#: assets/src/admin/screens/Widgets.js:325
+msgid "Next"
+msgstr "Հաջորդ"
+
+#: assets/src/admin/screens/Widgets.js:335
+msgid "The widget will be removed from your site. Its actions stay in your library. This cannot be undone."
+msgstr "Վիջեթը կհեռացվի ձեր կայքից։ Դրա գործողությունները կմնան ձեր գրադարանում։ Սա հնարավոր չէ հետարկել։"
+
+#: assets/src/admin/screens/Widgets.js:336
+msgid "Delete widget"
+msgstr "Ջնջել վիջեթը"
+
+#: assets/src/admin/screens/Widgets.js:35
+msgid "Pages matching 1 condition"
+msgstr "1 պայմանին համապատասխանող էջեր"
+
+#. translators: %d: number of conditions
+#: assets/src/admin/screens/Widgets.js:38
+#, php-format
+msgid "Pages matching any of %d conditions"
+msgstr "%d պայմաններից որևէ մեկին համապատասխանող էջեր"
+
+#. translators: %d: number of conditions
+#: assets/src/admin/screens/Widgets.js:39
+#, php-format
+msgid "Pages matching all %d conditions"
+msgstr "Բոլոր %d պայմաններին համապատասխանող էջեր"
+
+#: assets/src/admin/screens/Widgets.js:49
+msgid "All devices"
+msgstr "Բոլոր սարքերը"
+
+#: assets/src/admin/screens/Widgets.js:52
+msgid "No devices"
+msgstr "Ոչ մի սարք"
+
+#: assets/src/admin/screens/Widgets.js:88
+msgid "Widget enabled. It is now live on your site."
+msgstr "Վիջեթը միացվեց։ Այն արդեն գործում է ձեր կայքում։"
+
+#: assets/src/admin/screens/Widgets.js:88
+msgid "Widget disabled."
+msgstr "Վիջեթն անջատվեց։"
+
+#: assets/src/admin/screens/Widgets.js:99
+msgid "Widget duplicated. The copy is disabled until you enable it."
+msgstr "Վիջեթը կրկնօրինակվեց։ Պատճենն անջատված է, մինչև այն միացնեք։"
+
+#: assets/src/block/index.js:30
+msgid "Choose a widget…"
+msgstr "Ընտրեք վիջեթ…"
+
+#: assets/src/block/index.js:55
+msgid "Buttons in the content"
+msgstr "Կոճակներ բովանդակության մեջ"
+
+#: assets/src/block/index.js:56
+msgid "Floating widget on this page"
+msgstr "Լողացող վիջեթ այս էջում"
+
+#: assets/src/block/index.js:89
+msgid "Choose which contact widget to show."
+msgstr "Ընտրեք, թե որ կոնտակտային վիջեթը ցուցադրել։"
+
+#: assets/src/block/index.js:89
+msgid "You have no contact widgets yet. Create one under Bigloop Contact → Create Widget."
+msgstr "Դուք դեռ կոնտակտային վիջեթներ չունեք։ Ստեղծեք մեկը Bigloop Contact → Ստեղծել վիջեթ բաժնում։"
+
+#: assets/src/block/index.js:95
+msgid "This widget will float on the page when viewed on the site."
+msgstr "Կայքում դիտելիս այս վիջեթը կլողա էջի վրա։"
+
+#: assets/src/block/index.js:99
+msgid "This widget is disabled, so nothing will show on the site. Enable it under Bigloop Contact → Contact Widgets."
+msgstr "Այս վիջեթն անջատված է, ուստի կայքում ոչինչ չի ցուցադրվի։ Միացրեք այն Bigloop Contact → Կոնտակտային վիջեթներ բաժնում։"
+
+#: blocks/contact-widget/block.json
+msgctxt "block title"
+msgid "Contact Widget"
+msgstr "Կոնտակտային վիջեթ"
+
+#: blocks/contact-widget/block.json
+msgctxt "block description"
+msgid "Show one of your Bigloop contact widgets as buttons in the content, or as a floating widget on this page."
+msgstr "Ցուցադրեք Bigloop-ի ձեր կոնտակտային վիջեթներից մեկը որպես կոճակներ բովանդակության մեջ կամ որպես լողացող վիջեթ այս էջում։"
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "call"
+msgstr "զանգ"
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "phone"
+msgstr "հեռախոս"
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "whatsapp"
+msgstr "whatsapp"
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "contact"
+msgstr "կապ"
+
+#: blocks/contact-widget/block.json
+msgctxt "block keyword"
+msgid "button"
+msgstr "կոճակ"
+
+#: includes/Actions/ActionTypeRegistry.php:102 assets/src/admin/lib/labels.js:11
+msgid "Phone call"
+msgstr "Հեռախոսազանգ"
+
+#: includes/Actions/ActionTypeRegistry.php:103
+msgid "Starts a phone call on mobile devices and calling apps."
+msgstr "Զանգ է սկսում բջջային սարքերում և զանգերի հավելվածներում։"
+
+#: includes/Actions/ActionTypeRegistry.php:113 includes/Actions/ActionTypeRegistry.php:135
+msgid "Phone number"
+msgstr "Հեռախոսահամար"
+
+#: includes/Actions/ActionTypeRegistry.php:116
+msgid "Include the country code for visitors calling from abroad. Add an extension after a comma."
+msgstr "Ներառեք երկրի կոդը արտասահմանից զանգահարող այցելուների համար։ Ներքին համարը ավելացրեք ստորակետից հետո։"
+
+#: includes/Actions/ActionTypeRegistry.php:124 assets/src/admin/lib/labels.js:12
+msgid "SMS"
+msgstr "SMS"
+
+#: includes/Actions/ActionTypeRegistry.php:125
+msgid "Opens a new text message."
+msgstr "Բացում է նոր տեքստային հաղորդագրություն։"
+
+#: includes/Actions/ActionTypeRegistry.php:141 includes/Actions/ActionTypeRegistry.php:164
+msgid "Pre-filled message (optional)"
+msgstr "Նախապես լրացված հաղորդագրություն (ըստ ցանկության)"
+
+#: includes/Actions/ActionTypeRegistry.php:151 assets/src/admin/lib/labels.js:13 assets/src/admin/screens/Pro.js:119
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#: includes/Actions/ActionTypeRegistry.php:152
+msgid "Opens a WhatsApp chat with your number."
+msgstr "Բացում է WhatsApp զրույց ձեր համարով։"
+
+#: includes/Actions/ActionTypeRegistry.php:173 assets/src/admin/lib/labels.js:14 assets/src/admin/screens/Pro.js:120
+msgid "Email"
+msgstr "Էլ. փոստ"
+
+#: includes/Actions/ActionTypeRegistry.php:174
+msgid "Opens a new email in the visitor's mail app."
+msgstr "Բացում է նոր նամակ այցելուի էլ. փոստի հավելվածում։"
+
+#: includes/Actions/ActionTypeRegistry.php:184
+msgid "Email address"
+msgstr "Էլ. փոստի հասցե"
+
+#: includes/Actions/ActionTypeRegistry.php:190
+msgid "Subject (optional)"
+msgstr "Թեմա (ըստ ցանկության)"
+
+#: includes/Actions/ActionTypeRegistry.php:195
+msgid "Message (optional)"
+msgstr "Հաղորդագրություն (ըստ ցանկության)"
+
+#: includes/Actions/ActionTypeRegistry.php:209 assets/src/admin/lib/labels.js:15
+msgid "Map location"
+msgstr "Տեղադրությունը քարտեզում"
+
+#: includes/Actions/ActionTypeRegistry.php:210
+msgid "Shows your location in Google Maps."
+msgstr "Ցույց է տալիս ձեր տեղադրությունը Google Maps-ում։"
+
+#: includes/Actions/ActionTypeRegistry.php:221
+msgid "Address, place name or coordinates"
+msgstr "Հասցե, վայրի անվանում կամ կոորդինատներ"
+
+#: includes/Actions/ActionTypeRegistry.php:228
+msgid "Google Place ID (optional, for exact matching)"
+msgstr "Google Place ID (ըստ ցանկության՝ ճշգրիտ համընկնման համար)"
+
+#: includes/Actions/ActionTypeRegistry.php:242 assets/src/admin/lib/labels.js:16
+msgid "Directions"
+msgstr "Երթուղի"
+
+#: includes/Actions/ActionTypeRegistry.php:243
+msgid "Opens turn-by-turn directions to your location."
+msgstr "Բացում է քայլ առ քայլ երթուղի դեպի ձեր տեղադրությունը։"
+
+#: includes/Actions/ActionTypeRegistry.php:254
+msgid "Destination address or coordinates"
+msgstr "Նպատակակետի հասցե կամ կոորդինատներ"
+
+#: includes/Actions/ActionTypeRegistry.php:261
+msgid "Google Place ID (optional)"
+msgstr "Google Place ID (ըստ ցանկության)"
+
+#: includes/Actions/ActionTypeRegistry.php:275 assets/src/admin/lib/labels.js:18
+msgid "Appointment booking"
+msgstr "Այցի ամրագրում"
+
+#: includes/Actions/ActionTypeRegistry.php:276
+msgid "Links to your booking page or scheduling tool."
+msgstr "Հղում է ձեր ամրագրման էջին կամ ժամանակացույցի գործիքին։"
+
+#: includes/Actions/ActionTypeRegistry.php:287
+msgid "Booking page URL"
+msgstr "Ամրագրման էջի URL"
+
+#: includes/Actions/ActionTypeRegistry.php:297 assets/src/admin/lib/labels.js:17
+msgid "Website link"
+msgstr "Կայքի հղում"
+
+#: includes/Actions/ActionTypeRegistry.php:298
+msgid "Links to any web page, such as a contact form."
+msgstr "Հղում է ցանկացած վեբ էջի, օրինակ՝ հետադարձ կապի ձևի։"
+
+#: includes/Actions/ActionTypeRegistry.php:308
+msgid "Page URL"
+msgstr "Էջի URL"
+
+#: includes/Actions/ActionTypeRegistry.php:318
+msgid "Custom link"
+msgstr "Հատուկ հղում"
+
+#: includes/Actions/ActionTypeRegistry.php:319
+msgid "Any link, including app links such as skype: or facetime:."
+msgstr "Ցանկացած հղում, այդ թվում հավելվածների հղումներ, ինչպիսիք են skype:-ը կամ facetime:-ը։"
+
+#: includes/Actions/ActionTypeRegistry.php:329
+msgid "Link"
+msgstr "Հղում"
+
+#: includes/Actions/ActionTypeRegistry.php:339
+msgid "Telegram"
+msgstr "Telegram"
+
+#: includes/Actions/ActionTypeRegistry.php:340
+msgid "Opens a Telegram chat with your username."
+msgstr "Բացում է Telegram զրույց ձեր օգտանունով։"
+
+#: includes/Actions/ActionTypeRegistry.php:351
+msgid "Telegram username"
+msgstr "Telegram-ի օգտանուն"
+
+#: includes/Actions/ActionTypeRegistry.php:355
+msgid "Telegram usernames are 5–32 characters: letters, numbers and underscores, starting with a letter."
+msgstr "Telegram-ի օգտանունները 5–32 նիշ են՝ տառեր, թվեր և ընդգծման գծեր, և սկսվում են տառով։"
+
+#: includes/Actions/ActionTypeRegistry.php:363
+msgid "Messenger"
+msgstr "Messenger"
+
+#: includes/Actions/ActionTypeRegistry.php:364
+msgid "Opens a Facebook Messenger chat with your page."
+msgstr "Բացում է Facebook Messenger զրույց ձեր էջի հետ։"
+
+#: includes/Actions/ActionTypeRegistry.php:375
+msgid "Facebook page username"
+msgstr "Facebook էջի օգտանուն"
+
+#: includes/Actions/ActionTypeRegistry.php:379
+msgid "Use your page username (letters, numbers and dots), as in facebook.com/yourpage."
+msgstr "Օգտագործեք ձեր էջի օգտանունը (տառեր, թվեր և կետեր), ինչպես facebook.com/yourpage-ում։"
+
+#: includes/Actions/ActionTypeRegistry.php:387
+msgid "Viber"
+msgstr "Viber"
+
+#: includes/Actions/ActionTypeRegistry.php:388
+msgid "Opens a Viber chat with your number (Viber app required)."
+msgstr "Բացում է Viber զրույց ձեր համարով (անհրաժեշտ է Viber հավելվածը)։"
+
+#: includes/Actions/ActionTypeRegistry.php:401
+msgid "Signal"
+msgstr "Signal"
+
+#: includes/Actions/ActionTypeRegistry.php:402
+msgid "Opens a Signal chat with your number."
+msgstr "Բացում է Signal զրույց ձեր համարով։"
+
+#: includes/Actions/ActionTypeRegistry.php:416
+msgid "LINE"
+msgstr "LINE"
+
+#: includes/Actions/ActionTypeRegistry.php:417
+msgid "Opens your LINE account so visitors can add and message you."
+msgstr "Բացում է ձեր LINE հաշիվը, որպեսզի այցելուները կարողանան ավելացնել ձեզ և գրել։"
+
+#: includes/Actions/ActionTypeRegistry.php:428
+msgid "LINE Official Account ID"
+msgstr "LINE Official Account-ի ID"
+
+#: includes/Actions/ActionTypeRegistry.php:432
+msgid "Enter your LINE Official Account ID, as shown in LINE Official Account Manager (e.g. @yourshop)."
+msgstr "Մուտքագրեք ձեր LINE Official Account-ի ID-ն, ինչպես ցուցադրված է LINE Official Account Manager-ում (օր.՝ @yourshop)։"
+
+#: includes/Actions/ActionTypeRegistry.php:95
+msgid "Phone number (with country code)"
+msgstr "Հեռախոսահամար (երկրի կոդով)"
+
+#: includes/Actions/FieldValidator.php:110
+msgid "Phone numbers may contain digits, spaces, +, -, ( ) and an extension."
+msgstr "Հեռախոսահամարները կարող են պարունակել թվանշաններ, բացատներ, +, -, ( ) և ներքին համար։"
+
+#: includes/Actions/FieldValidator.php:115
+msgid "Enter a phone number with 3 to 17 digits."
+msgstr "Մուտքագրեք 3-ից 17 թվանշանից բաղկացած հեռախոսահամար։"
+
+#: includes/Actions/FieldValidator.php:45
+msgid "This field is required."
+msgstr "Այս դաշտը պարտադիր է։"
+
+#: includes/Actions/FieldValidator.php:48 includes/Domain/WidgetSanitizer.php:613
+msgid "Invalid value."
+msgstr "Անվավեր արժեք։"
+
+#: includes/Actions/FieldValidator.php:59
+msgid "Enter the full international number including the country code, e.g. +1 555 123 4567."
+msgstr "Մուտքագրեք ամբողջական միջազգային համարը երկրի կոդով, օր.՝ +1 555 123 4567։"
+
+#: includes/Actions/FieldValidator.php:65
+msgid "Enter a valid email address."
+msgstr "Մուտքագրեք վավեր էլ. փոստի հասցե։"
+
+#: includes/Actions/FieldValidator.php:71
+msgid "Enter a full web address starting with https:// or http://."
+msgstr "Մուտքագրեք ամբողջական վեբ հասցե, որը սկսվում է https://-ով կամ http://-ով։"
+
+#: includes/Actions/FieldValidator.php:75
+msgid "Enter a full link with an allowed protocol (for example https://, tel:, sms: or mailto:)."
+msgstr "Մուտքագրեք ամբողջական հղում թույլատրված արձանագրությամբ (օրինակ՝ https://, tel:, sms: կամ mailto:)։"
+
+#. translators: %d: max characters
+#: includes/Actions/FieldValidator.php:79 includes/Actions/FieldValidator.php:92 includes/Domain/WidgetSanitizer.php:599 includes/Domain/ActionSanitizer.php:78
+#, php-format
+msgid "Use %d characters or fewer."
+msgstr "Օգտագործեք առավելագույնը %d նիշ։"
+
+#: includes/Actions/FieldValidator.php:84
+msgid "Enter a valid username."
+msgstr "Մուտքագրեք վավեր օգտանուն։"
+
+#: includes/Actions/FieldValidator.php:87
+msgid "This does not look like a Google Place ID."
+msgstr "Սա Google Place ID-ի նման չէ։"
+
+#: includes/Admin/AdminApp.php:103
+msgid "Bigloop Contact admin assets are missing. If you installed from source, run \"npm run build\"."
+msgstr "Bigloop Contact-ի ադմինիստրատիվ ֆայլերը բացակայում են։ Եթե տեղադրել եք սկզբնական կոդից, գործարկեք \"npm run build\"։"
+
+#: includes/Admin/AdminApp.php:225
+msgid "Dashboard"
+msgstr "Վահանակ"
+
+#: includes/Admin/AdminApp.php:226 includes/Admin/Pages.php:59 includes/Admin/Pages.php:60 assets/src/admin/screens/Overview.js:54 assets/src/admin/screens/Settings.js:76 assets/src/admin/screens/Settings.js:93
+msgid "Settings"
+msgstr "Կարգավորումներ"
+
+#: includes/Admin/AdminApp.php:229 assets/src/admin/App.js:130
+msgid "Get Pro"
+msgstr "Ստանալ Pro"
+
+#: includes/Admin/AdminApp.php:41 includes/Admin/AdminApp.php:42 includes/Admin/AdminApp.php:53 includes/Admin/AdminApp.php:81 assets/src/admin/App.js:96
+msgid "Bigloop Contact"
+msgstr "Bigloop Contact"
+
+#: includes/Admin/AdminApp.php:82 assets/src/admin/screens/WidgetEditor.js:788
+msgid "Loading…"
+msgstr "Բեռնվում է…"
+
+#: includes/Admin/AdminApp.php:83
+msgid "Bigloop Contact needs JavaScript enabled in your browser to show its dashboard."
+msgstr "Bigloop Contact-ի վահանակը ցուցադրելու համար ձեր դիտարկիչում պետք է միացված լինի JavaScript-ը։"
+
+#: includes/Admin/Pages.php:29 includes/Admin/Pages.php:30 assets/src/admin/screens/Overview.js:36
+msgid "Overview"
+msgstr "Ակնարկ"
+
+#: includes/Admin/Pages.php:34 includes/Admin/Pages.php:35 assets/src/admin/screens/Widgets.js:140
+msgid "Contact Widgets"
+msgstr "Կոնտակտային վիջեթներ"
+
+#: includes/Admin/Pages.php:39 includes/Admin/Pages.php:40
+msgid "Create Widget"
+msgstr "Ստեղծել վիջեթ"
+
+#: includes/Admin/Pages.php:44 includes/Admin/Pages.php:45 assets/src/admin/screens/Actions.js:102 assets/src/admin/screens/Actions.js:165 assets/src/admin/screens/WidgetEditor.js:245 assets/src/admin/screens/Widgets.js:227
+msgid "Actions"
+msgstr "Գործողություններ"
+
+#: includes/Admin/Pages.php:49 includes/Admin/Pages.php:50 includes/PostTypes/PostTypes.php:34 assets/src/admin/screens/Schedules.js:235
+msgid "Schedules"
+msgstr "Ժամանակացույցեր"
+
+#: includes/Admin/Pages.php:54 includes/Admin/Pages.php:55 assets/src/admin/screens/Analytics.js:210 assets/src/admin/screens/Settings.js:86
+msgid "Analytics"
+msgstr "Վերլուծություն"
+
+#: includes/Admin/Pages.php:64 includes/Admin/Pages.php:65 assets/src/admin/screens/Help.js:11
+msgid "Help & Support"
+msgstr "Օգնություն և աջակցություն"
+
+#: includes/Admin/Pages.php:69 includes/Admin/Pages.php:70
+msgid "Pro & Licensing"
+msgstr "Pro և լիցենզիաներ"
+
+#: includes/Admin/PrivacyPolicy.php:26
+msgid "Bigloop Call Button & Contact Bar adds contact buttons (phone, WhatsApp, email and others) to this site. The text below describes what it stores. Adjust it to match your settings: remove the Google Analytics paragraph unless you turned on Google Analytics events, and the country paragraph unless you turned on country targeting."
+msgstr "Bigloop Call Button & Contact Bar-ը այս կայքին ավելացնում է կապի կոճակներ (հեռախոս, WhatsApp, էլ. փոստ և այլն)։ Ստորև բերված տեքստը նկարագրում է, թե ինչ է այն պահպանում։ Համապատասխանեցրեք այն ձեր կարգավորումներին․ հեռացրեք Google Analytics-ի պարբերությունը, եթե չեք միացրել Google Analytics-ի իրադարձությունները, և երկրի պարբերությունը, եթե չեք միացրել ըստ երկրի թիրախավորումը։"
+
+#: includes/Admin/PrivacyPolicy.php:27
+msgid "Suggested text:"
+msgstr "Առաջարկվող տեքստ՝"
+
+#: includes/Admin/PrivacyPolicy.php:28
+msgid "When you use one of the contact buttons on this site, we record anonymous usage statistics on our own server: which button was used, the type of device (desktop, tablet or mobile), the page and the time. We do not store your IP address, browser details, cookies or any information that identifies you, and these statistics are never shared with third parties."
+msgstr "Երբ օգտագործում եք այս կայքի կապի կոճակներից մեկը, մենք մեր սեփական սերվերում գրանցում ենք անանուն վիճակագրություն՝ որ կոճակն է օգտագործվել, սարքի տեսակը (համակարգիչ, պլանշետ կամ բջջային), էջը և ժամը։ Մենք չենք պահպանում ձեր IP հասցեն, դիտարկիչի տվյալները, cookie-ները կամ ձեզ նույնականացնող որևէ տեղեկություն, և այս վիճակագրությունը երբեք չի փոխանցվում երրորդ կողմերին։"
+
+#: includes/Admin/PrivacyPolicy.php:29
+msgid "If this site uses Google Analytics, a button click may also be reported to Google Analytics as an event, under Google's privacy policy."
+msgstr "Եթե այս կայքն օգտագործում է Google Analytics, կոճակի սեղմումը կարող է նաև որպես իրադարձություն հաղորդվել Google Analytics-ին՝ Google-ի գաղտնիության քաղաքականության համաձայն։"
+
+#: includes/Admin/PrivacyPolicy.php:30
+msgid "Some buttons may be shown or hidden depending on your country. The country is provided by our hosting or CDN provider and is not stored on our server; your browser keeps the two-letter country code in session storage until you close the tab, so it is not looked up on every page. Choosing a button opens the corresponding app or service (for example your phone app, WhatsApp or email), and that service's own privacy policy applies."
+msgstr "Որոշ կոճակներ կարող են ցուցադրվել կամ թաքցվել՝ կախված ձեր երկրից։ Երկիրը տրամադրում է մեր հոսթինգի կամ CDN-ի մատակարարը և այն չի պահպանվում մեր սերվերում․ ձեր դիտարկիչը երկտառ երկրի կոդը պահում է սեսիայի պահոցում մինչև ներդիրը փակելը, որպեսզի այն ամեն էջում չորոշվի։ Կոճակ ընտրելիս բացվում է համապատասխան հավելվածը կամ ծառայությունը (օրինակ՝ ձեր հեռախոսի հավելվածը, WhatsApp-ը կամ էլ. փոստը), և գործում է այդ ծառայության գաղտնիության քաղաքականությունը։"
+
+#: includes/Admin/PrivacyPolicy.php:32 assets/src/admin/screens/Overview.js:200
+msgid "Bigloop Call Button & Contact Bar"
+msgstr "Bigloop Call Button & Contact Bar"
+
+#: includes/Conditions/ConditionRegistry.php:151
+msgid "Choose a condition."
+msgstr "Ընտրեք պայման։"
+
+#: includes/Conditions/ConditionRegistry.php:155
+msgid "Choose how this condition should match."
+msgstr "Ընտրեք, թե ինչպես պետք է համընկնի այս պայմանը։"
+
+#: includes/Conditions/ConditionRegistry.php:193
+msgid "Choose a value for this condition."
+msgstr "Ընտրեք արժեք այս պայմանի համար։"
+
+#: includes/Conditions/ConditionRegistry.php:213 includes/Conditions/ConditionRegistry.php:351
+msgid "is"
+msgstr "է"
+
+#: includes/Conditions/ConditionRegistry.php:214
+msgid "is not"
+msgstr "չէ"
+
+#: includes/Conditions/ConditionRegistry.php:230
+msgid "Page"
+msgstr "Էջ"
+
+#: includes/Conditions/ConditionRegistry.php:231 includes/Conditions/ConditionRegistry.php:243 includes/Conditions/ConditionRegistry.php:255 includes/Conditions/ConditionRegistry.php:270 includes/Conditions/ConditionRegistry.php:285 assets/src/admin/screens/WidgetEditor.js:244
+msgid "Content"
+msgstr "Բովանդակություն"
+
+#: includes/Conditions/ConditionRegistry.php:242
+msgid "Post"
+msgstr "Գրառում"
+
+#: includes/Conditions/ConditionRegistry.php:254
+msgid "Post type"
+msgstr "Բովանդակության տեսակ"
+
+#: includes/Conditions/ConditionRegistry.php:269
+msgid "Category, tag or taxonomy"
+msgstr "Կատեգորիա, պիտակ կամ տաքսոնոմիա"
+
+#: includes/Conditions/ConditionRegistry.php:272
+msgid "has / is in"
+msgstr "ունի / ներառված է"
+
+#: includes/Conditions/ConditionRegistry.php:273
+msgid "does not have"
+msgstr "չունի"
+
+#: includes/Conditions/ConditionRegistry.php:284
+msgid "Special page"
+msgstr "Հատուկ էջ"
+
+#: includes/Conditions/ConditionRegistry.php:299
+msgid "URL path"
+msgstr "URL-ի ուղի"
+
+#: includes/Conditions/ConditionRegistry.php:300 includes/Conditions/ConditionRegistry.php:333
+msgid "Address"
+msgstr "Հասցե"
+
+#: includes/Conditions/ConditionRegistry.php:302
+msgid "contains"
+msgstr "պարունակում է"
+
+#: includes/Conditions/ConditionRegistry.php:303
+msgid "does not contain"
+msgstr "չի պարունակում"
+
+#: includes/Conditions/ConditionRegistry.php:304
+msgid "starts with"
+msgstr "սկսվում է"
+
+#: includes/Conditions/ConditionRegistry.php:305
+msgid "ends with"
+msgstr "ավարտվում է"
+
+#: includes/Conditions/ConditionRegistry.php:306
+msgid "is exactly"
+msgstr "ճշգրիտ հավասար է"
+
+#: includes/Conditions/ConditionRegistry.php:332
+msgid "URL parameter"
+msgstr "URL-ի պարամետր"
+
+#: includes/Conditions/ConditionRegistry.php:335
+msgid "is present"
+msgstr "առկա է"
+
+#: includes/Conditions/ConditionRegistry.php:336
+msgid "is not present"
+msgstr "բացակայում է"
+
+#: includes/Conditions/ConditionRegistry.php:337
+msgid "equals"
+msgstr "հավասար է"
+
+#: includes/Conditions/ConditionRegistry.php:341
+msgid "Checked in the visitor's browser, so it works with page caching (e.g. ?utm_source=google)."
+msgstr "Ստուգվում է այցելուի դիտարկիչում, ուստի աշխատում է էջերի քեշավորման հետ (օր.՝ ?utm_source=google)։"
+
+#: includes/Conditions/ConditionRegistry.php:349 includes/Conditions/ConditionRegistry.php:350 includes/Conditions/ConditionRegistry.php:364 includes/Conditions/ConditionRegistry.php:382
+msgid "Visitor"
+msgstr "Այցելու"
+
+#: includes/Conditions/ConditionRegistry.php:363
+msgid "Country"
+msgstr "Երկիր"
+
+#: includes/Conditions/ConditionRegistry.php:366 includes/Conditions/ConditionRegistry.php:384
+msgid "is one of"
+msgstr "մեկն է հետևյալներից"
+
+#: includes/Conditions/ConditionRegistry.php:367 includes/Conditions/ConditionRegistry.php:385
+msgid "is not one of"
+msgstr "հետևյալներից ոչ մեկը չէ"
+
+#: includes/Conditions/ConditionRegistry.php:372
+msgid "Needs country detection turned on in Settings → Privacy & location."
+msgstr "Պահանջում է միացնել երկրի որոշումը Կարգավորումներ → Գաղտնիություն և տեղադրություն բաժնում։"
+
+#: includes/Conditions/ConditionRegistry.php:381
+msgid "Language"
+msgstr "Լեզու"
+
+#: includes/Conditions/ConditionRegistry.php:393
+msgid "Uses the language chosen in WPML or Polylang, or the site language."
+msgstr "Օգտագործում է WPML-ում կամ Polylang-ում ընտրված լեզուն կամ կայքի լեզուն։"
+
+#: includes/Conditions/ConditionRegistry.php:403
+msgid "Product"
+msgstr "Ապրանք"
+
+#: includes/Conditions/ConditionRegistry.php:416
+msgid "Product category"
+msgstr "Ապրանքի կատեգորիա"
+
+#: includes/Conditions/ConditionRegistry.php:419
+msgid "is in"
+msgstr "ներառված է"
+
+#: includes/Conditions/ConditionRegistry.php:420
+msgid "is not in"
+msgstr "ներառված չէ"
+
+#: includes/Conditions/ConditionRegistry.php:432
+msgid "Shop page"
+msgstr "Խանութի էջ"
+
+#. translators: 1: required PHP version, 2: required WordPress version, 3: current PHP version, 4: current WordPress version.
+#: includes/Core/Requirements.php:44
+#, php-format
+msgid "Bigloop Call Button & Contact Bar requires PHP %1$s+ and WordPress %2$s+. This site runs PHP %3$s and WordPress %4$s. The plugin is inactive until the site is updated."
+msgstr "Bigloop Call Button & Contact Bar-ը պահանջում է PHP %1$s+ և WordPress %2$s+։ Այս կայքն աշխատում է PHP %3$s-ով և WordPress %4$s-ով։ Պլագինն անգործուն կմնա մինչև կայքի թարմացումը։"
+
+#: includes/Domain/ActionSanitizer.php:71
+msgid "Choose an action type."
+msgstr "Ընտրեք գործողության տեսակը։"
+
+#: includes/Domain/ScheduleSanitizer.php:101
+msgid "Choose the first closed day."
+msgstr "Ընտրեք փակ առաջին օրը։"
+
+#: includes/Domain/ScheduleSanitizer.php:109
+msgid "The last day must be on or after the first day."
+msgstr "Վերջին օրը պետք է լինի առաջին օրը կամ դրանից հետո։"
+
+#: includes/Domain/ScheduleSanitizer.php:123
+msgid "Choose a date."
+msgstr "Ընտրեք ամսաթիվ։"
+
+#: includes/Domain/ScheduleSanitizer.php:127
+msgid "This date already has special hours."
+msgstr "Այս ամսաթիվն արդեն ունի հատուկ ժամեր։"
+
+#: includes/Domain/ScheduleSanitizer.php:168
+msgid "Use times like 09:00 and 17:30."
+msgstr "Օգտագործեք ժամեր, օրինակ՝ 09:00 և 17:30։"
+
+#: includes/Domain/ScheduleSanitizer.php:172
+msgid "Opening and closing times must differ."
+msgstr "Բացման և փակման ժամերը պետք է տարբեր լինեն։"
+
+#: includes/Domain/ScheduleSanitizer.php:65
+msgid "Give the schedule a name, e.g. \"Office hours\"."
+msgstr "Անվանեք ժամանակացույցը, օր.՝ \"Աշխատանքային ժամեր\"։"
+
+#: includes/Domain/ScheduleSanitizer.php:71
+msgid "Choose a timezone from the list."
+msgstr "Ընտրեք ժամային գոտի ցանկից։"
+
+#: includes/Domain/ScheduleSanitizer.php:87 includes/Domain/ScheduleSanitizer.php:105
+msgid "Use a valid date."
+msgstr "Օգտագործեք վավեր ամսաթիվ։"
+
+#: includes/Domain/ScheduleSanitizer.php:93
+msgid "The end date must be on or after the start date."
+msgstr "Ավարտի ամսաթիվը պետք է լինի մեկնարկի ամսաթվին հավասար կամ դրանից հետո։"
+
+#: includes/Domain/WidgetSanitizer.php:383
+msgid "Choose a widget type."
+msgstr "Ընտրեք վիջեթի տեսակը։"
+
+#: includes/Domain/WidgetSanitizer.php:390
+msgid "Use 100 characters or fewer."
+msgstr "Օգտագործեք առավելագույնը 100 նիշ։"
+
+#: includes/Domain/WidgetSanitizer.php:393
+msgid "Give the widget a name so you can find it later."
+msgstr "Անվանեք վիջեթը, որպեսզի հետո հեշտությամբ գտնեք այն։"
+
+#: includes/Domain/WidgetSanitizer.php:398 includes/Domain/ActionSanitizer.php:112 includes/Domain/ActionSanitizer.php:118
+msgid "Must be true or false."
+msgstr "Պետք է լինի true կամ false։"
+
+#: includes/Domain/WidgetSanitizer.php:414
+msgid "This action no longer exists. Remove it from the widget."
+msgstr "Այս գործողությունն այլևս գոյություն չունի։ Հեռացրեք այն վիջեթից։"
+
+#: includes/Domain/WidgetSanitizer.php:423
+msgid "Use 60 characters or fewer."
+msgstr "Օգտագործեք առավելագույնը 60 նիշ։"
+
+#: includes/Domain/WidgetSanitizer.php:428
+msgid "Choose when this action is shown."
+msgstr "Ընտրեք, թե երբ է ցուցադրվում այս գործողությունը։"
+
+#: includes/Domain/WidgetSanitizer.php:441
+msgid "Choose a schedule."
+msgstr "Ընտրեք ժամանակացույց։"
+
+#: includes/Domain/WidgetSanitizer.php:444
+msgid "This schedule no longer exists. Choose another one."
+msgstr "Այս ժամանակացույցն այլևս գոյություն չունի։ Ընտրեք այլ մեկը։"
+
+#: includes/Domain/WidgetSanitizer.php:449
+msgid "Choose which schedule this widget follows."
+msgstr "Ընտրեք, թե որ ժամանակացույցով է աշխատում այս վիջեթը։"
+
+#: includes/Domain/WidgetSanitizer.php:460
+msgid "A single button opens one action. Choose \"Expandable menu\" or \"Contact bar\" to show several."
+msgstr "Մեկ կոճակը բացում է մեկ գործողություն։ Մի քանիսը ցուցադրելու համար ընտրեք \"Բացվող ընտրացանկ\" կամ \"Կոնտակտային վահանակ\"։"
+
+#: includes/Domain/WidgetSanitizer.php:463 includes/REST/WidgetsController.php:397
+msgid "Add at least one action before enabling this widget."
+msgstr "Այս վիջեթը միացնելուց առաջ ավելացրեք առնվազն մեկ գործողություն։"
+
+#: includes/Domain/WidgetSanitizer.php:601
+msgid "Enter a font family name only, e.g. Inter or Open Sans."
+msgstr "Մուտքագրեք միայն տառատեսակի ընտանիքի անունը, օր.՝ Inter կամ Open Sans։"
+
+#. translators: 1: minimum, 2: maximum
+#: includes/Domain/WidgetSanitizer.php:605
+#, php-format
+msgid "Enter a whole number between %1$d and %2$d."
+msgstr "Մուտքագրեք ամբողջ թիվ %1$d-ից %2$d միջակայքում։"
+
+#: includes/Domain/WidgetSanitizer.php:607 includes/Domain/ActionSanitizer.php:102
+msgid "Use a hex colour such as #1a73e8."
+msgstr "Օգտագործեք hex գույն, օրինակ՝ #1a73e8։"
+
+#: includes/Domain/WidgetSanitizer.php:609 includes/Domain/ActionSanitizer.php:94
+msgid "Choose an icon from the library."
+msgstr "Ընտրեք պատկերակ գրադարանից։"
+
+#: includes/Domain/WidgetSanitizer.php:611
+msgid "Choose one of the available options."
+msgstr "Ընտրեք հասանելի տարբերակներից մեկը։"
+
+#. translators: %s: widget name
+#: includes/Frontend/FrontendController.php:349
+#, php-format
+msgid "Preview: %s"
+msgstr "Նախադիտում՝ %s"
+
+#: includes/Integrations/Elementor/ContactWidget.php:106 assets/src/block/index.js:52
+msgid "Display"
+msgstr "Ցուցադրում"
+
+#: includes/Integrations/Elementor/ContactWidget.php:109
+msgid "Buttons in the page"
+msgstr "Կոճակներ էջում"
+
+#: includes/Integrations/Elementor/ContactWidget.php:110
+msgid "Floating on this page"
+msgstr "Լողացող այս էջում"
+
+#: includes/Integrations/Elementor/ContactWidget.php:118 assets/src/block/index.js:63
+msgid "Alignment"
+msgstr "Հավասարեցում"
+
+#: includes/Integrations/Elementor/ContactWidget.php:122 assets/src/admin/screens/WidgetEditor.js:642 assets/src/block/index.js:66
+msgid "Left"
+msgstr "Ձախ"
+
+#: includes/Integrations/Elementor/ContactWidget.php:126 assets/src/block/index.js:67
+msgid "Center"
+msgstr "Կենտրոն"
+
+#: includes/Integrations/Elementor/ContactWidget.php:130 assets/src/admin/screens/WidgetEditor.js:644 assets/src/block/index.js:68
+msgid "Right"
+msgstr "Աջ"
+
+#. translators: %s: link to the widgets screen
+#: includes/Integrations/Elementor/ContactWidget.php:144
+#, php-format
+msgid "Design the widget and its actions in %s."
+msgstr "Ձևավորեք վիջեթը և դրա գործողությունները %s-ում։"
+
+#: includes/Integrations/Elementor/ContactWidget.php:145
+msgid "Bigloop Contact → Contact Widgets"
+msgstr "Bigloop Contact → Կոնտակտային վիջեթներ"
+
+#: includes/Integrations/Elementor/ContactWidget.php:177
+msgid "Choose a contact widget in the panel."
+msgstr "Ընտրեք կոնտակտային վիջեթ վահանակում։"
+
+#: includes/Integrations/Elementor/ContactWidget.php:179
+msgid "This widget floats on the page. Preview the page to see it."
+msgstr "Այս վիջեթը լողում է էջի վրա։ Այն տեսնելու համար նախադիտեք էջը։"
+
+#: includes/Integrations/Elementor/ContactWidget.php:181
+msgid "This contact widget is disabled or has no active actions."
+msgstr "Այս կոնտակտային վիջեթն անջատված է կամ չունի ակտիվ գործողություններ։"
+
+#: includes/Integrations/Elementor/ContactWidget.php:37
+msgid "Contact Widget"
+msgstr "Կոնտակտային վիջեթ"
+
+#: includes/Integrations/Elementor/ContactWidget.php:73
+msgid "— Choose a widget —"
+msgstr "— Ընտրեք վիջեթ —"
+
+#. translators: %s: widget name
+#: includes/Integrations/Elementor/ContactWidget.php:79
+#, php-format
+msgid "%s (disabled)"
+msgstr "%s (անջատված)"
+
+#: includes/Integrations/Elementor/ContactWidget.php:92 assets/src/block/index.js:39
+msgid "Contact widget"
+msgstr "Կոնտակտային վիջեթ"
+
+#: includes/Integrations/Elementor/ContactWidget.php:97 assets/src/admin/screens/Widgets.js:226 assets/src/block/index.js:49
+msgid "Widget"
+msgstr "Վիջեթ"
+
+#: includes/PostTypes/PostTypes.php:32
+msgid "Contact widgets"
+msgstr "Կոնտակտային վիջեթներ"
+
+#: includes/PostTypes/PostTypes.php:33 assets/src/admin/screens/Overview.js:95
+msgid "Contact actions"
+msgstr "Կապի գործողություններ"
+
+#: includes/PostTypes/PostTypes.php:35 assets/src/admin/components/PresetsModal.js:107
+msgid "Design presets"
+msgstr "Դիզայնի նախադրվածքներ"
+
+#: includes/Presets/BuiltinPresets.php:100
+msgid "WhatsApp Green"
+msgstr "WhatsApp կանաչ"
+
+#: includes/Presets/BuiltinPresets.php:101
+msgid "WhatsApp-style green, darkened slightly so white text stays readable."
+msgstr "WhatsApp-ի ոճի կանաչ՝ մի փոքր մգեցված, որպեսզի սպիտակ տեքստը լավ ընթեռնելի մնա։"
+
+#: includes/Presets/BuiltinPresets.php:132
+msgid "Professional Business"
+msgstr "Պրոֆեսիոնալ բիզնես"
+
+#: includes/Presets/BuiltinPresets.php:133
+msgid "Navy squircle, refined type and a subtle border."
+msgstr "Մուգ կապույտ squircle, նրբագեղ տառատեսակ և նուրբ եզրագիծ։"
+
+#: includes/Presets/BuiltinPresets.php:168
+msgid "Medical Practice"
+msgstr "Բժշկական պրակտիկա"
+
+#: includes/Presets/BuiltinPresets.php:169
+msgid "Calm teal, soft rounded corners, reassuring and clear."
+msgstr "Հանգիստ փիրուզագույն, փափուկ կլորացված անկյուններ, վստահություն ներշնչող և պարզ։"
+
+#: includes/Presets/BuiltinPresets.php:202
+msgid "Restaurant"
+msgstr "Ռեստորան"
+
+#: includes/Presets/BuiltinPresets.php:203
+msgid "Warm terracotta pill with \"Reserve\" energy."
+msgstr "Ջերմ աղյուսագույն պղպջակաձև կոճակ՝ \"Ամրագրել\"-ի եռանդով։"
+
+#: includes/Presets/BuiltinPresets.php:237
+msgid "Real Estate"
+msgstr "Անշարժ գույք"
+
+#: includes/Presets/BuiltinPresets.php:238
+msgid "Charcoal and gold, premium and understated."
+msgstr "Մուգ մոխրագույն և ոսկեգույն՝ պրեմիում և զուսպ։"
+
+#: includes/Presets/BuiltinPresets.php:26
+msgid "Modern Minimal"
+msgstr "Ժամանակակից մինիմալ"
+
+#: includes/Presets/BuiltinPresets.php:27
+msgid "Squircle shape, frosted white button, quiet shadows."
+msgstr "Squircle ձև, փայլատ սպիտակ կոճակ, մեղմ ստվերներ։"
+
+#: includes/Presets/BuiltinPresets.php:275
+msgid "Service Business"
+msgstr "Ծառայությունների բիզնես"
+
+#: includes/Presets/BuiltinPresets.php:276
+msgid "Bold blue, big tap target, built for \"call now\"."
+msgstr "Վառ կապույտ, մեծ սեղմման տարածք՝ ստեղծված \"զանգել հիմա\"-ի համար։"
+
+#: includes/Presets/BuiltinPresets.php:309
+msgid "Dark Modern"
+msgstr "Ժամանակակից մուգ"
+
+#: includes/Presets/BuiltinPresets.php:310
+msgid "Near-black squircle with a soft glow on hover."
+msgstr "Գրեթե սև squircle՝ մկնիկը վրան պահելիս մեղմ փայլով։"
+
+#: includes/Presets/BuiltinPresets.php:347
+msgid "Colorful Contact Bar"
+msgstr "Գունավոր կոնտակտային վահանակ"
+
+#: includes/Presets/BuiltinPresets.php:348
+msgid "Each action in its own colour, edge to edge."
+msgstr "Յուրաքանչյուր գործողություն իր գույնով՝ եզրից եզր։"
+
+#: includes/Presets/BuiltinPresets.php:66
+msgid "Classic Call Button"
+msgstr "Դասական զանգի կոճակ"
+
+#: includes/Presets/BuiltinPresets.php:67
+msgid "The familiar green circle with a gentle pulse."
+msgstr "Ծանոթ կանաչ շրջան՝ մեղմ զարկով։"
+
+#: includes/Rendering/Renderer.php:182
+msgid "Contact us"
+msgstr "Կապվեք մեզ հետ"
+
+#: includes/Rendering/Renderer.php:183 includes/Rendering/Renderer.php:249
+msgid "Contact options"
+msgstr "Կապի տարբերակներ"
+
+#: includes/REST/ActionsController.php:406
+msgid "Action not found."
+msgstr "Գործողությունը չի գտնվել։"
+
+#: includes/REST/AnalyticsController.php:138
+msgid "You are not allowed to view these statistics."
+msgstr "Դուք իրավունք չունեք դիտելու այս վիճակագրությունը։"
+
+#: includes/REST/AnalyticsController.php:175
+msgid "Choose a valid date range."
+msgstr "Ընտրեք ամսաթվերի վավեր միջակայք։"
+
+#: includes/REST/AnalyticsController.php:179
+msgid "Choose a range of two years or less."
+msgstr "Ընտրեք առավելագույնը երկու տարվա միջակայք։"
+
+#: includes/REST/Controller.php:38
+msgid "You are not allowed to manage Bigloop Contact."
+msgstr "Դուք իրավունք չունեք կառավարելու Bigloop Contact-ը։"
+
+#: includes/REST/PresetsController.php:238
+msgid "Give the preset a name (up to 60 characters)."
+msgstr "Անվանեք նախադրվածքը (մինչև 60 նիշ)։"
+
+#: includes/REST/PresetsController.php:242
+msgid "Use 160 characters or fewer."
+msgstr "Օգտագործեք առավելագույնը 160 նիշ։"
+
+#: includes/REST/PresetsController.php:247
+msgid "A preset needs at least one style setting."
+msgstr "Նախադրվածքին անհրաժեշտ է առնվազն մեկ ոճի կարգավորում։"
+
+#: includes/REST/PresetsController.php:293
+msgid "Preset not found."
+msgstr "Նախադրվածքը չի գտնվել։"
+
+#. translators: %s: schedule name
+#: includes/REST/SchedulesController.php:266 includes/REST/PresetsController.php:216 includes/REST/ActionsController.php:326 includes/Repositories/WidgetRepository.php:61
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (պատճեն)"
+
+#: includes/REST/SchedulesController.php:381
+msgid "Schedule not found."
+msgstr "Ժամանակացույցը չի գտնվել։"
+
+#: includes/REST/SettingsController.php:79
+msgid "Some settings are invalid. Nothing was saved."
+msgstr "Որոշ կարգավորումներ անվավեր են։ Ոչինչ չի պահպանվել։"
+
+#: includes/REST/WidgetsController.php:412
+msgid "Provide the widget ids in order."
+msgstr "Նշեք վիջեթների ID-ները ըստ հերթականության։"
+
+#: includes/REST/WidgetsController.php:450 includes/Repositories/WidgetRepository.php:56
+msgid "Widget not found."
+msgstr "Վիջեթը չի գտնվել։"
+
+#: includes/REST/WidgetsController.php:462 includes/REST/SchedulesController.php:393 includes/REST/PresetsController.php:252 includes/REST/ActionsController.php:418 assets/src/admin/components/ActionEditor.js:201
+msgid "Please fix the highlighted fields."
+msgstr "Խնդրում ենք ուղղել նշված դաշտերը։"
+
+#: includes/Settings/Settings.php:80
+msgid "Use letters, numbers and underscores, starting with a letter."
+msgstr "Օգտագործեք տառեր, թվեր և ընդգծման գծեր՝ սկսելով տառով։"
+
+#: includes/Settings/Settings.php:98
+msgid "Use a server variable name containing GEO or COUNTRY, e.g. GEOIP_COUNTRY_CODE."
+msgstr "Օգտագործեք GEO կամ COUNTRY պարունակող սերվերի փոփոխականի անուն, օր.՝ GEOIP_COUNTRY_CODE։"

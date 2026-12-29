@@ -35,7 +35,7 @@ abstract class Controller {
 		}
 		return new \WP_Error(
 			'blcb_forbidden',
-			__( 'You are not allowed to manage Bigloop Contact.', 'bigloop-call-button' ),
+			__( 'You are not allowed to manage Bigloop Contact.', 'bigloop-call-button-contact-bar' ),
 			array( 'status' => rest_authorization_required_code() )
 		);
 	}

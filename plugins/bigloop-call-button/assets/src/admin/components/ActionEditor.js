@@ -1,3 +1,4 @@
+/* eslint-disable camelcase -- Pro helpers use snake_case names (project convention). */
 /**
  * Create / edit a library action in a modal. Step 1 (new only): choose the type. Step 2: details.
  */
@@ -8,12 +9,14 @@ import { ExternalLink, ArrowLeft } from 'lucide-react';
 import { post, put, parseError } from '../lib/api';
 import { LibIcon } from '../lib/icons';
 import IconPicker from './IconPicker';
+import { open_pro } from '../lib/pro';
+import { ProBadge } from './ProLock';
 
 const CATEGORY_LABELS = () => ( {
-	contact: __( 'Call, text & email', 'bigloop-call-button' ),
-	messaging: __( 'Messaging apps', 'bigloop-call-button' ),
-	location: __( 'Location', 'bigloop-call-button' ),
-	web: __( 'Links & booking', 'bigloop-call-button' ),
+	contact: __( 'Call, text & email', 'bigloop-call-button-contact-bar' ),
+	messaging: __( 'Messaging apps', 'bigloop-call-button-contact-bar' ),
+	location: __( 'Location', 'bigloop-call-button-contact-bar' ),
+	web: __( 'Links & booking', 'bigloop-call-button-contact-bar' ),
 } );
 
 export function emptyAction( type ) {
@@ -102,7 +105,7 @@ export default function ActionEditor( { types, lib, doc, onSaved, onClose } ) {
 		setSaving( true );
 		( isNew ? post( '/actions', draft ) : put( `/actions/${ doc.id }`, draft ) )
 			.then( ( saved ) => {
-				toast.success( isNew ? __( 'Action created.', 'bigloop-call-button' ) : __( 'Action saved.', 'bigloop-call-button' ) );
+				toast.success( isNew ? __( 'Action created.', 'bigloop-call-button-contact-bar' ) : __( 'Action saved.', 'bigloop-call-button-contact-bar' ) );
 				onSaved( saved );
 			} )
 			.catch( ( e ) => {
@@ -117,7 +120,7 @@ export default function ActionEditor( { types, lib, doc, onSaved, onClose } ) {
 	if ( ! draft ) {
 		const groups = CATEGORY_LABELS();
 		return (
-			<Modal title={ __( 'New contact action', 'bigloop-call-button' ) } description={ __( 'What should happen when a visitor taps this action?', 'bigloop-call-button' ) } onClose={ onClose } size="lg" closeLabel={ __( 'Close', 'bigloop-call-button' ) }>
+			<Modal title={ __( 'New contact action', 'bigloop-call-button-contact-bar' ) } description={ __( 'What should happen when a visitor taps this action?', 'bigloop-call-button-contact-bar' ) } onClose={ onClose } size="lg" closeLabel={ __( 'Close', 'bigloop-call-button-contact-bar' ) }>
 				{ Object.keys( groups ).map( ( cat ) => {
 					const list = types.filter( ( t ) => t.category === cat );
 					if ( ! list.length ) {
@@ -138,6 +141,26 @@ export default function ActionEditor( { types, lib, doc, onSaved, onClose } ) {
 										</span>
 									</button>
 								) ) }
+								{ cat === 'contact' && ! types.some( ( t ) => t.id === 'callback' ) && (
+									<button
+										type="button"
+										className="blcb-typecard is-locked"
+										onClick={ () => {
+											onClose();
+											open_pro( 'callback' );
+										} }
+									>
+										<span className="blcb-typecard__icon" style={ { background: '#0f766e', color: '#fff' } }>
+											<LibIcon lib={ lib } id="phone-incoming" size={ 20 } />
+										</span>
+										<span className="blcb-typecard__text">
+											<strong>
+												{ __( 'Callback request', 'bigloop-call-button-contact-bar' ) } <ProBadge feature="callback" isStatic />
+											</strong>
+											<span>{ __( 'Visitors leave their number in a short form and you call them back.', 'bigloop-call-button-contact-bar' ) }</span>
+										</span>
+									</button>
+								) }
 							</div>
 						</div>
 					);
@@ -153,35 +176,35 @@ export default function ActionEditor( { types, lib, doc, onSaved, onClose } ) {
 
 	return (
 		<Modal
-			title={ isNew ? sprintf( /* translators: %s: action type */ __( 'New %s action', 'bigloop-call-button' ), type ? type.label : '' ) : __( 'Edit action', 'bigloop-call-button' ) }
+			title={ isNew ? sprintf( /* translators: %s: action type */ __( 'New %s action', 'bigloop-call-button-contact-bar' ), type ? type.label : '' ) : __( 'Edit action', 'bigloop-call-button-contact-bar' ) }
 			onClose={ onClose }
 			size="lg"
-			closeLabel={ __( 'Close', 'bigloop-call-button' ) }
+			closeLabel={ __( 'Close', 'bigloop-call-button-contact-bar' ) }
 			footer={
 				<>
 					{ isNew && (
 						<Button variant="ghost" icon={ <ArrowLeft /> } onClick={ () => setDraft( null ) } className="blcb-modal-back">
-							{ __( 'Change type', 'bigloop-call-button' ) }
+							{ __( 'Change type', 'bigloop-call-button-contact-bar' ) }
 						</Button>
 					) }
 					<Button variant="secondary" onClick={ onClose }>
-						{ __( 'Cancel', 'bigloop-call-button' ) }
+						{ __( 'Cancel', 'bigloop-call-button-contact-bar' ) }
 					</Button>
 					<Button variant="primary" onClick={ save } busy={ saving }>
-						{ isNew ? __( 'Create action', 'bigloop-call-button' ) : __( 'Save action', 'bigloop-call-button' ) }
+						{ isNew ? __( 'Create action', 'bigloop-call-button-contact-bar' ) : __( 'Save action', 'bigloop-call-button-contact-bar' ) }
 					</Button>
 				</>
 			}
 		>
 			{ errorCount > 0 && (
 				<div style={ { marginBottom: 16 } }>
-					<Notice tone="danger" title={ __( 'Please fix the highlighted fields.', 'bigloop-call-button' ) } />
+					<Notice tone="danger" title={ __( 'Please fix the highlighted fields.', 'bigloop-call-button-contact-bar' ) } />
 				</div>
 			) }
 
 			<div className="blcb-action-editor">
 				<div className="blcb-action-editor__main">
-					<h3 className="blcb-section-title">{ __( 'Destination', 'bigloop-call-button' ) }</h3>
+					<h3 className="blcb-section-title">{ __( 'Destination', 'bigloop-call-button-contact-bar' ) }</h3>
 					{ type &&
 						type.fields.map( ( f ) => {
 							const common = {
@@ -202,31 +225,31 @@ export default function ActionEditor( { types, lib, doc, onSaved, onClose } ) {
 						} ) }
 
 					<div className={ cx( 'blcb-linkcheck', href ? 'is-ok' : 'is-empty' ) } aria-live="polite">
-						<span className="blcb-linkcheck__label">{ __( 'Link visitors will open', 'bigloop-call-button' ) }</span>
+						<span className="blcb-linkcheck__label">{ __( 'Link visitors will open', 'bigloop-call-button-contact-bar' ) }</span>
 						{ href ? (
 							<span className="blcb-linkcheck__row">
 								<code className="blcb-linkcheck__href">{ href }</code>
 								{ /^https?:/.test( href ) && (
 									<a href={ href } target="_blank" rel="noopener noreferrer" className="blcb-linkcheck__test">
-										<ExternalLink size={ 14 } aria-hidden="true" /> { __( 'Test', 'bigloop-call-button' ) }
-										<span className="bl-visually-hidden">{ __( '(opens in a new tab)', 'bigloop-call-button' ) }</span>
+										<ExternalLink size={ 14 } aria-hidden="true" /> { __( 'Test', 'bigloop-call-button-contact-bar' ) }
+										<span className="bl-visually-hidden">{ __( '(opens in a new tab)', 'bigloop-call-button-contact-bar' ) }</span>
 									</a>
 								) }
 							</span>
 						) : (
-							<span className="bl-muted">{ __( 'Fill in the required fields to see the link.', 'bigloop-call-button' ) }</span>
+							<span className="bl-muted">{ __( 'Fill in the required fields to see the link.', 'bigloop-call-button-contact-bar' ) }</span>
 						) }
 					</div>
 
-					<h3 className="blcb-section-title">{ __( 'Text', 'bigloop-call-button' ) }</h3>
-					<TextField label={ __( 'Button label', 'bigloop-call-button' ) } help={ __( 'Shown next to the icon in menus and contact bars.', 'bigloop-call-button' ) } value={ draft.label } onChange={ ( v ) => set( 'label', v ) } error={ errors.label } maxLength={ 60 } placeholder={ type ? type.label : '' } />
-					<TextField label={ __( 'Tooltip (optional)', 'bigloop-call-button' ) } help={ __( 'Appears on hover on desktop, e.g. "Mon–Fri, 9am–5pm".', 'bigloop-call-button' ) } value={ draft.tooltip } onChange={ ( v ) => set( 'tooltip', v ) } error={ errors.tooltip } maxLength={ 100 } />
-					<TextField label={ __( 'Screen reader label (optional)', 'bigloop-call-button' ) } help={ __( 'Read aloud instead of the label, e.g. "Call our office on 555 123 4567".', 'bigloop-call-button' ) } value={ draft.aria_label } onChange={ ( v ) => set( 'aria_label', v ) } error={ errors.aria_label } maxLength={ 150 } />
-					<TextField label={ __( 'Internal name', 'bigloop-call-button' ) } help={ __( 'Only shown in the dashboard, to tell similar actions apart.', 'bigloop-call-button' ) } value={ draft.title } onChange={ ( v ) => set( 'title', v ) } error={ errors.title } maxLength={ 100 } placeholder={ draft.label || ( type ? type.label : '' ) } />
+					<h3 className="blcb-section-title">{ __( 'Text', 'bigloop-call-button-contact-bar' ) }</h3>
+					<TextField label={ __( 'Button label', 'bigloop-call-button-contact-bar' ) } help={ __( 'Shown next to the icon in menus and contact bars.', 'bigloop-call-button-contact-bar' ) } value={ draft.label } onChange={ ( v ) => set( 'label', v ) } error={ errors.label } maxLength={ 60 } placeholder={ type ? type.label : '' } />
+					<TextField label={ __( 'Tooltip (optional)', 'bigloop-call-button-contact-bar' ) } help={ __( 'Appears on hover on desktop, e.g. "Mon–Fri, 9am–5pm".', 'bigloop-call-button-contact-bar' ) } value={ draft.tooltip } onChange={ ( v ) => set( 'tooltip', v ) } error={ errors.tooltip } maxLength={ 100 } />
+					<TextField label={ __( 'Screen reader label (optional)', 'bigloop-call-button-contact-bar' ) } help={ __( 'Read aloud instead of the label, e.g. "Call our office on 555 123 4567".', 'bigloop-call-button-contact-bar' ) } value={ draft.aria_label } onChange={ ( v ) => set( 'aria_label', v ) } error={ errors.aria_label } maxLength={ 150 } />
+					<TextField label={ __( 'Internal name', 'bigloop-call-button-contact-bar' ) } help={ __( 'Only shown in the dashboard, to tell similar actions apart.', 'bigloop-call-button-contact-bar' ) } value={ draft.title } onChange={ ( v ) => set( 'title', v ) } error={ errors.title } maxLength={ 100 } placeholder={ draft.label || ( type ? type.label : '' ) } />
 				</div>
 
 				<aside className="blcb-action-editor__side">
-					<h3 className="blcb-section-title">{ __( 'Look', 'bigloop-call-button' ) }</h3>
+					<h3 className="blcb-section-title">{ __( 'Look', 'bigloop-call-button-contact-bar' ) }</h3>
 					<div className="blcb-action-preview" aria-hidden="true">
 						<span className="blcb-action-preview__icon" style={ { background: bg, color: fg } }>
 							<LibIcon lib={ lib } id={ iconId } size={ 24 } />
@@ -234,26 +257,26 @@ export default function ActionEditor( { types, lib, doc, onSaved, onClose } ) {
 						<span className="blcb-action-preview__label">{ draft.label || ( type ? type.label : '' ) }</span>
 					</div>
 					<div className="bl-field">
-						<span className="bl-field__label">{ __( 'Icon', 'bigloop-call-button' ) }</span>
+						<span className="bl-field__label">{ __( 'Icon', 'bigloop-call-button-contact-bar' ) }</span>
 						<Button onClick={ () => setPicking( true ) } icon={ <LibIcon lib={ lib } id={ iconId } size={ 16 } /> }>
-							{ draft.icon ? lib?.icons[ draft.icon ]?.label || draft.icon : __( 'Default icon', 'bigloop-call-button' ) }
+							{ draft.icon ? lib?.icons[ draft.icon ]?.label || draft.icon : __( 'Default icon', 'bigloop-call-button-contact-bar' ) }
 						</Button>
 						{ errors.icon && <p className="bl-field__error">{ errors.icon }</p> }
 					</div>
-					<ColorField label={ __( 'Background colour', 'bigloop-call-button' ) } value={ draft.colors.bg } fallback={ type ? type.colors.bg : '' } onChange={ ( v ) => setColor( 'bg', v ) } error={ errors[ 'colors.bg' ] } resetLabel={ __( 'Reset', 'bigloop-call-button' ) } />
-					<ColorField label={ __( 'Icon & text colour', 'bigloop-call-button' ) } value={ draft.colors.fg } fallback={ type ? type.colors.fg : '' } onChange={ ( v ) => setColor( 'fg', v ) } error={ errors[ 'colors.fg' ] } resetLabel={ __( 'Reset', 'bigloop-call-button' ) } />
+					<ColorField label={ __( 'Background colour', 'bigloop-call-button-contact-bar' ) } value={ draft.colors.bg } fallback={ type ? type.colors.bg : '' } onChange={ ( v ) => setColor( 'bg', v ) } error={ errors[ 'colors.bg' ] } resetLabel={ __( 'Reset', 'bigloop-call-button-contact-bar' ) } />
+					<ColorField label={ __( 'Icon & text colour', 'bigloop-call-button-contact-bar' ) } value={ draft.colors.fg } fallback={ type ? type.colors.fg : '' } onChange={ ( v ) => setColor( 'fg', v ) } error={ errors[ 'colors.fg' ] } resetLabel={ __( 'Reset', 'bigloop-call-button-contact-bar' ) } />
 					<SelectField
-						label={ __( 'Open in a new tab', 'bigloop-call-button' ) }
-						help={ __( 'Phone, SMS and email links always open in the visitor\'s app.', 'bigloop-call-button' ) }
+						label={ __( 'Open in a new tab', 'bigloop-call-button-contact-bar' ) }
+						help={ __( 'Phone, SMS and email links always open in the visitor\'s app.', 'bigloop-call-button-contact-bar' ) }
 						value={ draft.new_tab === null ? 'default' : draft.new_tab ? 'yes' : 'no' }
 						onChange={ ( v ) => set( 'new_tab', v === 'default' ? null : v === 'yes' ) }
 						options={ [
-							{ value: 'default', label: type && type.new_tab ? __( 'Default (yes)', 'bigloop-call-button' ) : __( 'Default (no)', 'bigloop-call-button' ) },
-							{ value: 'yes', label: __( 'Yes', 'bigloop-call-button' ) },
-							{ value: 'no', label: __( 'No', 'bigloop-call-button' ) },
+							{ value: 'default', label: type && type.new_tab ? __( 'Default (yes)', 'bigloop-call-button-contact-bar' ) : __( 'Default (no)', 'bigloop-call-button-contact-bar' ) },
+							{ value: 'yes', label: __( 'Yes', 'bigloop-call-button-contact-bar' ) },
+							{ value: 'no', label: __( 'No', 'bigloop-call-button-contact-bar' ) },
 						] }
 					/>
-					<Toggle label={ __( 'Enabled', 'bigloop-call-button' ) } help={ __( 'Disabled actions are hidden from every widget.', 'bigloop-call-button' ) } checked={ draft.enabled } onChange={ ( v ) => set( 'enabled', v ) } />
+					<Toggle label={ __( 'Enabled', 'bigloop-call-button-contact-bar' ) } help={ __( 'Disabled actions are hidden from every widget.', 'bigloop-call-button-contact-bar' ) } checked={ draft.enabled } onChange={ ( v ) => set( 'enabled', v ) } />
 				</aside>
 			</div>
 
